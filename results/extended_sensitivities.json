@@ -1,0 +1,1428 @@
+{
+  "layerA_ext": {
+    "fdaaa_audit_in_186": {
+      "is_fda_regulated_true": 143,
+      "is_fda_regulated_false": 22,
+      "is_fda_regulated_missing": 21,
+      "no_us_site": 34,
+      "phase1_only": 18
+    },
+    "schoenfeld_ph_py": {
+      "is_basket_group": {
+        "stat": 9.455,
+        "p": 0.00211
+      },
+      "is_industry": {
+        "stat": 5.929,
+        "p": 0.01489
+      },
+      "is_randomized": {
+        "stat": 0.377,
+        "p": 0.53938
+      },
+      "log1p_enroll": {
+        "stat": 0.247,
+        "p": 0.61936
+      },
+      "start_year_c": {
+        "stat": 1.495,
+        "p": 0.22141
+      }
+    },
+    "registry_hier_ncts": [
+      "NCT03697304",
+      "NCT04283526"
+    ],
+    "registry_false_positives_excluded": [
+      "NCT03872427",
+      "NCT04262388",
+      "NCT05061017",
+      "NCT07523555"
+    ],
+    "validation_50trial": {
+      "n_sampled_published_trials": 50,
+      "n_oa_fulltext": 31,
+      "all50_reg_expanded_any": 7,
+      "all50_reg_narrow_any": 7,
+      "all50_pub_any": 11,
+      "all50_pub_hier_borrowing": 1,
+      "all50_pub_exnex": 0,
+      "ft31_reg_expanded_any": 6,
+      "ft31_reg_narrow_any": 6,
+      "ft31_pub_any": 10,
+      "ft31_pub_hier_borrowing": 1,
+      "ft31_pub_bayesian_other": 7,
+      "ft31_pub_simon": 2,
+      "ft31_pub_exnex": 0,
+      "ft31_concordant_both": 5,
+      "ft31_missed_by_reg_expanded": 5,
+      "ft31_reg_only_discordant": 1,
+      "ft31_neither": 20,
+      "ft31_pub_only_ncts": [
+        "NCT03013998",
+        "NCT03193190",
+        "NCT03386721",
+        "NCT04447755",
+        "NCT05327530"
+      ],
+      "ft31_reg_only_ncts": [
+        "NCT04229004"
+      ],
+      "hier_borrowing_nct": [
+        "NCT03193190"
+      ]
+    }
+  },
+  "layerB_ext": {
+    "etacs_audit": {
+      "pembro_msih": {
+        "k_named": 20,
+        "k_ge5": 19,
+        "k_ge5_orr20": 10,
+        "pct_ge5_orr20": 52.6,
+        "meets_etacs": false
+      },
+      "pembro_tmbh": {
+        "k_named": 16,
+        "k_ge5": 16,
+        "k_ge5_orr20": 13,
+        "pct_ge5_orr20": 81.2,
+        "meets_etacs": true
+      },
+      "dostar_dmmr": {
+        "k_named": 15,
+        "k_ge5": 4,
+        "k_ge5_orr20": 4,
+        "pct_ge5_orr20": 100.0,
+        "meets_etacs": true
+      },
+      "laro_ntrk": {
+        "k_named": 26,
+        "k_ge5": 11,
+        "k_ge5_orr20": 10,
+        "pct_ge5_orr20": 90.9,
+        "meets_etacs": true
+      },
+      "entre_ntrk": {
+        "k_named": 10,
+        "k_ge5": 5,
+        "k_ge5_orr20": 5,
+        "pct_ge5_orr20": 100.0,
+        "meets_etacs": true
+      },
+      "repo_ntrk": {
+        "k_named": 9,
+        "k_ge5": 2,
+        "k_ge5_orr20": 2,
+        "pct_ge5_orr20": 100.0,
+        "meets_etacs": false
+      },
+      "dabtram_braf": {
+        "k_named": 13,
+        "k_ge5": 4,
+        "k_ge5_orr20": 4,
+        "pct_ge5_orr20": 100.0,
+        "meets_etacs": true
+      },
+      "selper_ret": {
+        "k_named": 19,
+        "k_ge5": 5,
+        "k_ge5_orr20": 5,
+        "pct_ge5_orr20": 100.0,
+        "meets_etacs": true
+      },
+      "tdxd_her2": {
+        "k_named": 16,
+        "k_ge5": 9,
+        "k_ge5_orr20": 8,
+        "pct_ge5_orr20": 88.9,
+        "meets_etacs": true
+      },
+      "zeno_nrg1_restricted": {
+        "k_named": 3,
+        "k_ge5": 3,
+        "k_ge5_orr20": 3,
+        "pct_ge5_orr20": 100.0,
+        "meets_etacs": false
+      },
+      "vebasket_braf_neg": {
+        "k_named": 9,
+        "k_ge5": 8,
+        "k_ge5_orr20": 6,
+        "pct_ge5_orr20": 75.0,
+        "meets_etacs": true
+      }
+    },
+    "etacs_pass_count_fda9": 7,
+    "dor_spl_audit": {
+      "pembro_msih": {
+        "spl_table": "KEYTRUDA Table 84 (N=504, n_resp=168)",
+        "median_dor_mo": "63.2 (1.9+ to 63.9+)",
+        "dor_ge6m_pct": null,
+        "dor_ge12m_pct": 77.0,
+        "dor_other": "≥36 mo: 39%",
+        "verified_in_spl": true
+      },
+      "pembro_tmbh": {
+        "spl_table": "KEYTRUDA Table 105 (N=220, n_resp=79)",
+        "median_dor_mo": "NR (1.9+ to 112.8+)",
+        "dor_ge6m_pct": null,
+        "dor_ge12m_pct": 58.0,
+        "dor_other": "≥24 mo: 32%",
+        "verified_in_spl": true
+      },
+      "dostar_dmmr": {
+        "spl_table": "JEMPERLI Table 14 (N=209, n_resp=87)",
+        "median_dor_mo": "34.7 (2.6 to 35.8+)",
+        "dor_ge6m_pct": 95.4,
+        "dor_ge12m_pct": null,
+        "dor_other": "Med f/u 17.5 mo",
+        "verified_in_spl": true
+      },
+      "laro_ntrk": {
+        "spl_table": "VITRAKVI Table 5 (N=339, n_resp=204)",
+        "median_dor_mo": "43.3 (0.0+ to 73.7+)",
+        "dor_ge6m_pct": null,
+        "dor_ge12m_pct": 64.0,
+        "dor_other": ">24 mo: 45%",
+        "verified_in_spl": true
+      },
+      "entre_ntrk": {
+        "spl_table": "ROZLYTREK Table 13 (N=54, n_resp=32)",
+        "median_dor_mo": "NR (range 2.8 to 47.8+)",
+        "dor_ge6m_pct": 72.0,
+        "dor_ge12m_pct": 56.0,
+        "dor_other": "≥9 mo: 66%",
+        "verified_in_spl": true
+      },
+      "repo_ntrk": {
+        "spl_table": "AUGTYRO Table 6 (TKI-naive N=40, n_resp=23)",
+        "median_dor_mo": "NE (3.7+ to 43.9+)",
+        "dor_ge6m_pct": 87.0,
+        "dor_ge12m_pct": 83.0,
+        "dor_other": "TKI-pretr. ≥12m: 42%",
+        "verified_in_spl": true
+      },
+      "dabtram_braf": {
+        "spl_table": "TAFINLAR Table 25 (N=131; by-cohort mDoR)",
+        "median_dor_mo": "BTC 9.8; HGG 13.6 (range 1.8+ to 44)",
+        "dor_ge6m_pct": null,
+        "dor_ge12m_pct": null,
+        "dor_other": "ATC prior cohort ≥6m 68%, ≥12m 53%",
+        "verified_in_spl": true
+      },
+      "selper_ret": {
+        "spl_table": "RETEVMO Table 26 (N=75, n_resp=35)",
+        "median_dor_mo": "24.5 (11.2 to 49.1)",
+        "dor_ge6m_pct": null,
+        "dor_ge12m_pct": 54.0,
+        "dor_other": "≥24 mo: 34%",
+        "verified_in_spl": true
+      },
+      "tdxd_her2": {
+        "spl_table": "ENHERTU Table 36 (N=192 across 3 trials)",
+        "median_dor_mo": "PanTumor02 19.4; Lung01 6.9; CRC02 5.5",
+        "dor_ge6m_pct": null,
+        "dor_ge12m_pct": null,
+        "dor_other": "No pooled ≥6/12m row in SPL",
+        "verified_in_spl": true
+      },
+      "zeno_nrg1_restricted": {
+        "spl_table": "BIZENGRI Tables 9/11/13 (N=113)",
+        "median_dor_mo": "NSCLC 7.4; PDAC 3.7–16.6; CCA 2.8–12.9",
+        "dor_ge6m_pct": 47.5,
+        "dor_ge12m_pct": null,
+        "dor_other": "NSCLC 43%, PDAC 67%, CCA 28.6%",
+        "verified_in_spl": true
+      }
+    },
+    "dl_tau2_zero_progs": [
+      "pembro_tmbh",
+      "dostar_dmmr",
+      "entre_ntrk",
+      "repo_ntrk",
+      "dabtram_braf",
+      "selper_ret",
+      "tdxd_her2"
+    ],
+    "glmm_singular_progs": [
+      "pembro_tmbh",
+      "dostar_dmmr",
+      "entre_ntrk",
+      "dabtram_braf",
+      "selper_ret",
+      "tdxd_her2"
+    ],
+    "exnex_ex_lt15_progs": [
+      "pembro_msih",
+      "dostar_dmmr",
+      "laro_ntrk",
+      "repo_ntrk",
+      "dabtram_braf",
+      "selper_ret"
+    ],
+    "overlap_glmm_sing_and_ex15": [
+      "dabtram_braf",
+      "dostar_dmmr",
+      "selper_ret"
+    ],
+    "zenocutuzumab_df1_note": {
+      "k": 3,
+      "df": 1,
+      "t_crit_df1": 12.7062,
+      "dl_ci_lo": 27.2,
+      "dl_ci_hi": 44.7,
+      "dl_pi_lo_df1": 4.3,
+      "dl_pi_hi_df1": 87.1
+    },
+    "exnex_nex_prior_sensitivity": {
+      "nex_10pct": {
+        "p_null": 0.1,
+        "m0_nex": -2.1972,
+        "n_focal_zero_ge3": 6,
+        "median_exnex_post_pct": 11.49,
+        "median_paired_diff_pp": 34.78,
+        "median_full_mix_pi_lo_pct": 1.0,
+        "range_full_mix_pi_lo_pct": [
+          1.0,
+          1.0
+        ],
+        "focal_cohorts": {
+          "pembro_msih||Mesothelioma": {
+            "post_mean": 8.87,
+            "cri_lo": 0.5,
+            "cri_hi": 34.9,
+            "p_ex": 0.162,
+            "paired_diff_pp": 24.53
+          },
+          "dostar_dmmr||Pancreatic carcinoma": {
+            "post_mean": 12.58,
+            "cri_lo": 0.5,
+            "cri_hi": 46.9,
+            "p_ex": 0.164,
+            "paired_diff_pp": 29.04
+          },
+          "laro_ntrk||Cholangiocarcinoma": {
+            "post_mean": 10.4,
+            "cri_lo": 0.5,
+            "cri_hi": 45.0,
+            "p_ex": 0.102,
+            "paired_diff_pp": 49.78
+          },
+          "laro_ntrk||Gastric": {
+            "post_mean": 12.79,
+            "cri_lo": 0.6,
+            "cri_hi": 56.2,
+            "p_ex": 0.136,
+            "paired_diff_pp": 47.39
+          },
+          "dabtram_braf||Adenocarcinoma pancreas": {
+            "post_mean": 15.07,
+            "cri_lo": 0.6,
+            "cri_hi": 52.5,
+            "p_ex": 0.218,
+            "paired_diff_pp": 26.15
+          },
+          "tdxd_her2||Pancreatic Cancer": {
+            "post_mean": 9.49,
+            "cri_lo": 0.5,
+            "cri_hi": 47.5,
+            "p_ex": 0.058,
+            "paired_diff_pp": 40.51
+          }
+        }
+      },
+      "nex_15pct": {
+        "p_null": 0.15,
+        "m0_nex": -1.7346,
+        "n_focal_zero_ge3": 6,
+        "median_exnex_post_pct": 13.53,
+        "median_paired_diff_pp": 32.8,
+        "median_full_mix_pi_lo_pct": 1.51,
+        "range_full_mix_pi_lo_pct": [
+          1.48,
+          1.51
+        ],
+        "focal_cohorts": {
+          "pembro_msih||Mesothelioma": {
+            "post_mean": 10.44,
+            "cri_lo": 0.7,
+            "cri_hi": 35.4,
+            "p_ex": 0.219,
+            "paired_diff_pp": 22.96
+          },
+          "dostar_dmmr||Pancreatic carcinoma": {
+            "post_mean": 14.65,
+            "cri_lo": 0.7,
+            "cri_hi": 48.1,
+            "p_ex": 0.189,
+            "paired_diff_pp": 26.98
+          },
+          "laro_ntrk||Cholangiocarcinoma": {
+            "post_mean": 12.42,
+            "cri_lo": 0.7,
+            "cri_hi": 48.1,
+            "p_ex": 0.124,
+            "paired_diff_pp": 47.76
+          },
+          "laro_ntrk||Gastric": {
+            "post_mean": 15.15,
+            "cri_lo": 0.8,
+            "cri_hi": 58.7,
+            "p_ex": 0.16,
+            "paired_diff_pp": 45.03
+          },
+          "dabtram_braf||Adenocarcinoma pancreas": {
+            "post_mean": 17.31,
+            "cri_lo": 0.8,
+            "cri_hi": 53.7,
+            "p_ex": 0.249,
+            "paired_diff_pp": 23.91
+          },
+          "tdxd_her2||Pancreatic Cancer": {
+            "post_mean": 11.38,
+            "cri_lo": 0.7,
+            "cri_hi": 48.8,
+            "p_ex": 0.07,
+            "paired_diff_pp": 38.62
+          }
+        }
+      },
+      "nex_25pct": {
+        "p_null": 0.25,
+        "m0_nex": -1.0986,
+        "n_focal_zero_ge3": 6,
+        "median_exnex_post_pct": 16.82,
+        "median_paired_diff_pp": 29.57,
+        "median_full_mix_pi_lo_pct": 2.73,
+        "range_full_mix_pi_lo_pct": [
+          2.47,
+          2.73
+        ],
+        "focal_cohorts": {
+          "pembro_msih||Mesothelioma": {
+            "post_mean": 12.56,
+            "cri_lo": 1.0,
+            "cri_hi": 36.0,
+            "p_ex": 0.347,
+            "paired_diff_pp": 20.84
+          },
+          "dostar_dmmr||Pancreatic carcinoma": {
+            "post_mean": 17.99,
+            "cri_lo": 1.2,
+            "cri_hi": 50.0,
+            "p_ex": 0.245,
+            "paired_diff_pp": 23.63
+          },
+          "laro_ntrk||Cholangiocarcinoma": {
+            "post_mean": 15.64,
+            "cri_lo": 1.1,
+            "cri_hi": 52.5,
+            "p_ex": 0.188,
+            "paired_diff_pp": 44.54
+          },
+          "laro_ntrk||Gastric": {
+            "post_mean": 18.88,
+            "cri_lo": 1.2,
+            "cri_hi": 61.1,
+            "p_ex": 0.225,
+            "paired_diff_pp": 41.3
+          },
+          "dabtram_braf||Adenocarcinoma pancreas": {
+            "post_mean": 20.71,
+            "cri_lo": 1.3,
+            "cri_hi": 56.2,
+            "p_ex": 0.315,
+            "paired_diff_pp": 20.52
+          },
+          "tdxd_her2||Pancreatic Cancer": {
+            "post_mean": 14.49,
+            "cri_lo": 1.0,
+            "cri_hi": 51.2,
+            "p_ex": 0.101,
+            "paired_diff_pp": 35.51
+          }
+        }
+      },
+      "nex_40pct": {
+        "p_null": 0.4,
+        "m0_nex": -0.4055,
+        "n_focal_zero_ge3": 6,
+        "median_exnex_post_pct": 20.61,
+        "median_paired_diff_pp": 25.46,
+        "median_full_mix_pi_lo_pct": 4.97,
+        "range_full_mix_pi_lo_pct": [
+          3.64,
+          5.22
+        ],
+        "focal_cohorts": {
+          "pembro_msih||Mesothelioma": {
+            "post_mean": 14.14,
+            "cri_lo": 1.6,
+            "cri_hi": 36.0,
+            "p_ex": 0.543,
+            "paired_diff_pp": 19.26
+          },
+          "dostar_dmmr||Pancreatic carcinoma": {
+            "post_mean": 22.12,
+            "cri_lo": 1.9,
+            "cri_hi": 53.1,
+            "p_ex": 0.345,
+            "paired_diff_pp": 19.51
+          },
+          "laro_ntrk||Cholangiocarcinoma": {
+            "post_mean": 19.1,
+            "cri_lo": 1.6,
+            "cri_hi": 55.6,
+            "p_ex": 0.348,
+            "paired_diff_pp": 41.08
+          },
+          "laro_ntrk||Gastric": {
+            "post_mean": 22.55,
+            "cri_lo": 1.8,
+            "cri_hi": 62.2,
+            "p_ex": 0.378,
+            "paired_diff_pp": 37.63
+          },
+          "dabtram_braf||Adenocarcinoma pancreas": {
+            "post_mean": 24.34,
+            "cri_lo": 2.0,
+            "cri_hi": 58.1,
+            "p_ex": 0.423,
+            "paired_diff_pp": 16.88
+          },
+          "tdxd_her2||Pancreatic Cancer": {
+            "post_mean": 18.59,
+            "cri_lo": 1.6,
+            "cri_hi": 53.7,
+            "p_ex": 0.164,
+            "paired_diff_pp": 31.41
+          }
+        }
+      }
+    },
+    "exnex_heldout_lobo_ge3": {
+      "median_diff_pp": -0.25,
+      "cohorts": [
+        {
+          "program_id": "pembro_msih",
+          "histology_raw": "Mesothelioma",
+          "n": 7,
+          "named_crude_orr": 33.4,
+          "heldout_exnex_pred": 35.49,
+          "diff_pp": -2.09
+        },
+        {
+          "program_id": "dostar_dmmr",
+          "histology_raw": "Pancreatic carcinoma",
+          "n": 4,
+          "named_crude_orr": 41.63,
+          "heldout_exnex_pred": 44.67,
+          "diff_pp": -3.04
+        },
+        {
+          "program_id": "laro_ntrk",
+          "histology_raw": "Cholangiocarcinoma",
+          "n": 4,
+          "named_crude_orr": 60.18,
+          "heldout_exnex_pred": 47.92,
+          "diff_pp": 12.25
+        },
+        {
+          "program_id": "laro_ntrk",
+          "histology_raw": "Gastric",
+          "n": 3,
+          "named_crude_orr": 60.18,
+          "heldout_exnex_pred": 47.81,
+          "diff_pp": 12.36
+        },
+        {
+          "program_id": "dabtram_braf",
+          "histology_raw": "Adenocarcinoma pancreas",
+          "n": 3,
+          "named_crude_orr": 41.22,
+          "heldout_exnex_pred": 43.79,
+          "diff_pp": -2.57
+        },
+        {
+          "program_id": "tdxd_her2",
+          "histology_raw": "Pancreatic Cancer",
+          "n": 5,
+          "named_crude_orr": 50.0,
+          "heldout_exnex_pred": 48.42,
+          "diff_pp": 1.58
+        }
+      ]
+    }
+  },
+  "layerC_ext": {
+    "inframe_9prog_msk50k": {
+      "ntrk_inframe_total_n": 93,
+      "ret_inframe_total_n": 144,
+      "ret_inframe_novel_n": 13,
+      "median_jsd": 0.17,
+      "median_norow_pct": 10.75,
+      "median_pure_sparse_pct": 10.73,
+      "median_combined_lt5_pct": 31.05,
+      "median_obs_delta_pp": -1.29,
+      "median_obs_vs_novel_pp": -0.67,
+      "median_stress10_pp": -4.5,
+      "median_stress10_vs_novel_pp": -4.5,
+      "by_program": {
+        "pembro_msih": {
+          "trial_mapped_n": 485,
+          "novel_trial_n": 485,
+          "novel_trial_r": 161,
+          "novel_crude_orr_pct": 33.1959,
+          "genomic_pos_n": 1267,
+          "jsd_bits": 0.150287,
+          "dkl_nats": 0.537245,
+          "zero_enrolled_gap_pct": 4.3409629044988165,
+          "no_separate_row_gap_pct": 4.3409629044988165,
+          "pure_sparse_1to4_gap_pct": 0.23677979479084454,
+          "sparse_lt5_gap_pct": 4.577742699289661,
+          "crude_orr_pct": 33.40122199592668,
+          "orr_reweight_obs_pct": 37.08754264382516,
+          "delta_reweight_obs_pp": 3.6863206478984765,
+          "delta_obs_vs_novel_pp": 3.8916663551653627,
+          "orr_full_unrep10_pct": 35.911682465916414,
+          "delta_full_unrep10_pp": 2.510460469989731,
+          "delta_unrep10_vs_novel_pp": 2.715806177256617,
+          "orr_full_unrep5_pct": 35.694634320691485,
+          "delta_full_unrep5_pp": 2.2934123247648017,
+          "orr_full_unrep15_pct": 36.128730611141364,
+          "delta_full_unrep15_pp": 2.7275086152146812,
+          "orr_full_exnex_pct": 36.973485803685016,
+          "delta_full_exnex_pp": 3.5722638077583326,
+          "top_zero_enrolled_histologies": [
+            [
+              "Cancer of Unknown Primary",
+              2.8,
+              35
+            ],
+            [
+              "Non-Melanoma Skin",
+              1.1,
+              14
+            ]
+          ]
+        },
+        "pembro_tmbh": {
+          "trial_mapped_n": 189,
+          "novel_trial_n": 189,
+          "novel_trial_r": 71,
+          "novel_crude_orr_pct": 37.5661,
+          "genomic_pos_n": 2873,
+          "jsd_bits": 0.326613,
+          "dkl_nats": 1.285728,
+          "zero_enrolled_gap_pct": 12.14758092586147,
+          "no_separate_row_gap_pct": 12.14758092586147,
+          "pure_sparse_1to4_gap_pct": 0.0,
+          "sparse_lt5_gap_pct": 12.14758092586147,
+          "crude_orr_pct": 37.185929648241206,
+          "orr_reweight_obs_pct": 33.66953487567604,
+          "delta_reweight_obs_pp": -3.516394772565164,
+          "delta_obs_vs_novel_pp": -3.8966026904615205,
+          "orr_full_unrep10_pct": 30.79425897187829,
+          "delta_full_unrep10_pp": -6.391670676362917,
+          "delta_unrep10_vs_novel_pp": -6.771878594259274,
+          "orr_full_unrep5_pct": 30.186879925585217,
+          "delta_full_unrep5_pp": -6.99904972265599,
+          "orr_full_unrep15_pct": 31.40163801817136,
+          "delta_full_unrep15_pp": -5.784291630069845,
+          "orr_full_exnex_pct": 34.412678441067555,
+          "delta_full_exnex_pp": -2.773251207173651,
+          "top_zero_enrolled_histologies": [
+            [
+              "Prostate",
+              3.5,
+              100
+            ],
+            [
+              "CNS / Glioma",
+              3.4,
+              97
+            ],
+            [
+              "Ovarian",
+              1.5,
+              42
+            ],
+            [
+              "Pancreatic",
+              1.4,
+              39
+            ]
+          ]
+        },
+        "dostar_dmmr": {
+          "trial_mapped_n": 105,
+          "novel_trial_n": 106,
+          "novel_trial_r": 41,
+          "novel_crude_orr_pct": 38.6792,
+          "genomic_pos_n": 979,
+          "jsd_bits": 0.165243,
+          "dkl_nats": 0.484682,
+          "zero_enrolled_gap_pct": 20.326864147088866,
+          "no_separate_row_gap_pct": 20.326864147088866,
+          "pure_sparse_1to4_gap_pct": 10.725229826353424,
+          "sparse_lt5_gap_pct": 31.052093973442286,
+          "crude_orr_pct": 41.6267942583732,
+          "orr_reweight_obs_pct": 40.33677071720551,
+          "delta_reweight_obs_pp": -1.2900235411676917,
+          "delta_obs_vs_novel_pp": 1.6575254341866454,
+          "orr_full_unrep10_pct": 34.1702565469053,
+          "delta_full_unrep10_pp": -7.456537711467902,
+          "delta_unrep10_vs_novel_pp": -4.508988736113565,
+          "orr_full_unrep5_pct": 33.15391333955086,
+          "delta_full_unrep5_pp": -8.47288091882234,
+          "orr_full_unrep15_pct": 35.186599754259746,
+          "delta_full_unrep15_pp": -6.440194504113457,
+          "orr_full_exnex_pct": 41.038433577190204,
+          "delta_full_exnex_pp": -0.5883606811829978,
+          "top_zero_enrolled_histologies": [
+            [
+              "Prostate",
+              6.5,
+              64
+            ],
+            [
+              "Bladder / Urothelial",
+              5.0,
+              49
+            ],
+            [
+              "NSCLC",
+              2.1,
+              21
+            ],
+            [
+              "Non-Melanoma Skin",
+              1.4,
+              14
+            ],
+            [
+              "Thyroid",
+              1.1,
+              11
+            ]
+          ]
+        },
+        "laro_ntrk": {
+          "trial_mapped_n": 339,
+          "novel_trial_n": 339,
+          "novel_trial_r": 204,
+          "novel_crude_orr_pct": 60.177,
+          "genomic_pos_n": 93,
+          "jsd_bits": 0.165536,
+          "dkl_nats": 0.50682,
+          "zero_enrolled_gap_pct": 0.0,
+          "no_separate_row_gap_pct": 0.0,
+          "pure_sparse_1to4_gap_pct": 2.1505376344086025,
+          "sparse_lt5_gap_pct": 2.1505376344086025,
+          "crude_orr_pct": 60.176991150442475,
+          "orr_reweight_obs_pct": 58.29698466158425,
+          "delta_reweight_obs_pp": -1.8800064888582284,
+          "delta_obs_vs_novel_pp": -1.8800064888582284,
+          "orr_full_unrep10_pct": 58.296984661584254,
+          "delta_full_unrep10_pp": -1.8800064888582213,
+          "delta_unrep10_vs_novel_pp": -1.8800064888582213,
+          "orr_full_unrep5_pct": 58.296984661584254,
+          "delta_full_unrep5_pp": -1.8800064888582213,
+          "orr_full_unrep15_pct": 58.296984661584254,
+          "delta_full_unrep15_pp": -1.8800064888582213,
+          "orr_full_exnex_pct": 58.296984661584254,
+          "delta_full_exnex_pp": -1.8800064888582213,
+          "top_zero_enrolled_histologies": []
+        },
+        "entre_ntrk": {
+          "trial_mapped_n": 52,
+          "novel_trial_n": 54,
+          "novel_trial_r": 32,
+          "novel_crude_orr_pct": 59.2593,
+          "genomic_pos_n": 93,
+          "jsd_bits": 0.170227,
+          "dkl_nats": 0.748419,
+          "zero_enrolled_gap_pct": 10.752688172043012,
+          "no_separate_row_gap_pct": 10.752688172043012,
+          "pure_sparse_1to4_gap_pct": 20.43010752688172,
+          "sparse_lt5_gap_pct": 31.182795698924732,
+          "crude_orr_pct": 59.25925925925926,
+          "orr_reweight_obs_pct": 67.79977051061388,
+          "delta_reweight_obs_pp": 8.540511251354623,
+          "delta_obs_vs_novel_pp": 8.540511251354623,
+          "orr_full_unrep10_pct": 61.5847414234511,
+          "delta_full_unrep10_pp": 2.3254821641918397,
+          "delta_unrep10_vs_novel_pp": 2.3254821641918397,
+          "orr_full_unrep5_pct": 61.047107014848955,
+          "delta_full_unrep5_pp": 1.787847755589695,
+          "orr_full_unrep15_pct": 62.12237583205325,
+          "delta_full_unrep15_pp": 2.8631165727939916,
+          "orr_full_exnex_pct": 65.96701451486754,
+          "delta_full_exnex_pp": 6.707755255608284,
+          "top_zero_enrolled_histologies": [
+            [
+              "CNS / Glioma",
+              6.5,
+              6
+            ],
+            [
+              "Melanoma",
+              2.2,
+              2
+            ],
+            [
+              "Esophagogastric",
+              1.1,
+              1
+            ],
+            [
+              "Cancer of Unknown Primary",
+              1.1,
+              1
+            ]
+          ]
+        },
+        "repo_ntrk": {
+          "trial_mapped_n": 38,
+          "novel_trial_n": 38,
+          "novel_trial_r": 23,
+          "novel_crude_orr_pct": 60.5263,
+          "genomic_pos_n": 93,
+          "jsd_bits": 0.355169,
+          "dkl_nats": 1.548418,
+          "zero_enrolled_gap_pct": 13.978494623655916,
+          "no_separate_row_gap_pct": 13.978494623655916,
+          "pure_sparse_1to4_gap_pct": 69.89247311827957,
+          "sparse_lt5_gap_pct": 83.87096774193549,
+          "crude_orr_pct": 60.526315789473685,
+          "orr_reweight_obs_pct": 53.42261904761905,
+          "delta_reweight_obs_pp": -7.103696741854634,
+          "delta_obs_vs_novel_pp": -7.103696741854634,
+          "orr_full_unrep10_pct": 47.35279057859702,
+          "delta_full_unrep10_pp": -13.173525210876662,
+          "delta_unrep10_vs_novel_pp": -13.173525210876662,
+          "orr_full_unrep5_pct": 46.65386584741423,
+          "delta_full_unrep5_pp": -13.872449942059454,
+          "orr_full_unrep15_pct": 48.05171530977982,
+          "delta_full_unrep15_pp": -12.474600479693862,
+          "orr_full_exnex_pct": 52.64296999671433,
+          "delta_full_exnex_pp": -7.883345792759357,
+          "top_zero_enrolled_histologies": [
+            [
+              "Pancreatic",
+              9.7,
+              9
+            ],
+            [
+              "Melanoma",
+              2.2,
+              2
+            ],
+            [
+              "Esophagogastric",
+              1.1,
+              1
+            ],
+            [
+              "Cancer of Unknown Primary",
+              1.1,
+              1
+            ]
+          ]
+        },
+        "dabtram_braf": {
+          "trial_mapped_n": 131,
+          "novel_trial_n": 131,
+          "novel_trial_r": 54,
+          "novel_crude_orr_pct": 41.2214,
+          "genomic_pos_n": 206,
+          "jsd_bits": 0.281641,
+          "dkl_nats": 0.747172,
+          "zero_enrolled_gap_pct": 33.495145631067956,
+          "no_separate_row_gap_pct": 33.495145631067956,
+          "pure_sparse_1to4_gap_pct": 16.019417475728154,
+          "sparse_lt5_gap_pct": 49.5145631067961,
+          "crude_orr_pct": 41.221374045801525,
+          "orr_reweight_obs_pct": 37.49117023781493,
+          "delta_reweight_obs_pp": -3.730203807986598,
+          "delta_obs_vs_novel_pp": -3.730203807986598,
+          "orr_full_unrep10_pct": 28.282962730974006,
+          "delta_full_unrep10_pp": -12.938411314827519,
+          "delta_unrep10_vs_novel_pp": -12.938411314827519,
+          "orr_full_unrep5_pct": 26.608205449420606,
+          "delta_full_unrep5_pp": -14.61316859638092,
+          "orr_full_unrep15_pct": 29.957720012527403,
+          "delta_full_unrep15_pp": -11.263654033274122,
+          "orr_full_exnex_pct": 39.210059964741916,
+          "delta_full_exnex_pp": -2.0113140810596093,
+          "top_zero_enrolled_histologies": [
+            [
+              "Cancer of Unknown Primary",
+              19.4,
+              40
+            ],
+            [
+              "Breast",
+              3.4,
+              7
+            ],
+            [
+              "Neuroblastoma / PNS",
+              2.9,
+              6
+            ],
+            [
+              "Bladder / Urothelial",
+              1.5,
+              3
+            ],
+            [
+              "Non-Melanoma Skin",
+              1.5,
+              3
+            ]
+          ]
+        },
+        "selper_ret": {
+          "trial_mapped_n": 74,
+          "novel_trial_n": 74,
+          "novel_trial_r": 35,
+          "novel_crude_orr_pct": 47.2973,
+          "genomic_pos_n": 13,
+          "jsd_bits": 0.391009,
+          "dkl_nats": 3.295732,
+          "zero_enrolled_gap_pct": 7.6923076923076925,
+          "no_separate_row_gap_pct": 7.6923076923076925,
+          "pure_sparse_1to4_gap_pct": 46.15384615384615,
+          "sparse_lt5_gap_pct": 53.846153846153854,
+          "crude_orr_pct": 46.666666666666664,
+          "orr_reweight_obs_pct": 47.69119769119769,
+          "delta_reweight_obs_pp": 1.0245310245310222,
+          "delta_obs_vs_novel_pp": 0.3939003939003882,
+          "orr_full_unrep10_pct": 44.7918747918748,
+          "delta_full_unrep10_pp": -1.8747918747918675,
+          "delta_unrep10_vs_novel_pp": -2.5054225054225014,
+          "orr_full_unrep5_pct": 44.40725940725941,
+          "delta_full_unrep5_pp": -2.2594072594072543,
+          "orr_full_unrep15_pct": 45.17649017649018,
+          "delta_full_unrep15_pp": -1.4901764901764878,
+          "orr_full_exnex_pct": 47.46693586823032,
+          "delta_full_exnex_pp": 0.8002692015636583,
+          "top_zero_enrolled_histologies": [
+            [
+              "Renal",
+              7.7,
+              1
+            ]
+          ]
+        },
+        "tdxd_her2": {
+          "trial_mapped_n": 189,
+          "novel_trial_n": 190,
+          "novel_trial_r": 95,
+          "novel_crude_orr_pct": 50.0,
+          "genomic_pos_n": 935,
+          "jsd_bits": 0.100194,
+          "dkl_nats": 0.250286,
+          "zero_enrolled_gap_pct": 9.732620320855615,
+          "no_separate_row_gap_pct": 9.732620320855615,
+          "pure_sparse_1to4_gap_pct": 2.245989304812834,
+          "sparse_lt5_gap_pct": 11.97860962566845,
+          "crude_orr_pct": 50.0,
+          "orr_reweight_obs_pct": 49.326353659492426,
+          "delta_reweight_obs_pp": -0.6736463405075739,
+          "delta_obs_vs_novel_pp": -0.6736463405075739,
+          "orr_full_unrep10_pct": 45.49886897177711,
+          "delta_full_unrep10_pp": -4.501131028222893,
+          "delta_unrep10_vs_novel_pp": -4.501131028222893,
+          "orr_full_unrep5_pct": 45.01223795573434,
+          "delta_full_unrep5_pp": -4.987762044265658,
+          "orr_full_unrep15_pct": 45.98549998781989,
+          "delta_full_unrep15_pp": -4.0145000121801075,
+          "orr_full_exnex_pct": 49.20218421718328,
+          "delta_full_exnex_pp": -0.7978157828167198,
+          "top_zero_enrolled_histologies": [
+            [
+              "Cancer of Unknown Primary",
+              6.0,
+              56
+            ]
+          ]
+        }
+      }
+    },
+    "tmb2020_vs_2026": {
+      "n_total": 102,
+      "r_total": 30,
+      "k_baskets": 9,
+      "crude_orr_pct": 29.41,
+      "sparse_lt5_baskets_n": 3,
+      "sparse_lt5_baskets_pct": 33.3,
+      "dl_orr_pct": 31.46,
+      "dl_i2": 3.8,
+      "dl_pi_lo": 19.3,
+      "dl_pi_hi": 46.9,
+      "exnex_ex_pi_lo": 5.3,
+      "msk50k_tmb10_novel_scope": {
+        "trial_mapped_n": 102,
+        "novel_trial_n": 102,
+        "novel_trial_r": 30,
+        "novel_crude_orr_pct": 29.4118,
+        "genomic_pos_n": 3838,
+        "jsd_bits": 0.652357,
+        "dkl_nats": 2.142645,
+        "zero_enrolled_gap_pct": 73.50182386659718,
+        "no_separate_row_gap_pct": 73.50182386659718,
+        "pure_sparse_1to4_gap_pct": 1.1464304325169359,
+        "sparse_lt5_gap_pct": 74.64825429911413,
+        "crude_orr_pct": 29.41176470588235,
+        "orr_reweight_obs_pct": 42.746847018059924,
+        "delta_reweight_obs_pp": 13.335082312177573,
+        "delta_obs_vs_novel_pp": 13.335082312177573,
+        "orr_full_unrep10_pct": 18.677317200981488,
+        "delta_full_unrep10_pp": -10.734447504900864,
+        "delta_unrep10_vs_novel_pp": -10.734447504900864,
+        "orr_full_unrep5_pct": 15.002226007651627,
+        "delta_full_unrep5_pp": -14.409538698230724,
+        "orr_full_unrep15_pct": 22.352408394311343,
+        "delta_full_unrep15_pp": -7.059356311571008,
+        "orr_full_exnex_pct": 38.84963169301702,
+        "delta_full_exnex_pp": 9.437866987134665,
+        "top_zero_enrolled_histologies": [
+          [
+            "Colorectal",
+            27.5,
+            1057
+          ],
+          [
+            "Breast",
+            11.4,
+            439
+          ],
+          [
+            "Cancer of Unknown Primary",
+            7.9,
+            303
+          ],
+          [
+            "Esophagogastric",
+            6.3,
+            241
+          ],
+          [
+            "Non-Melanoma Skin",
+            5.1,
+            195
+          ]
+        ]
+      },
+      "vs_2026_tmb13_msk50k": {
+        "no_row_2020_pct": 73.5,
+        "no_row_2026_tmb13_pct": 12.1,
+        "no_row_2026_tmb10_pct": 12.0,
+        "combined_lt5_2020_pct": 74.6,
+        "combined_lt5_2026_tmb13_pct": 12.1,
+        "obs_delta_2020_pp": 13.3,
+        "stress10_delta_2020_pp": -10.7
+      }
+    },
+    "footnote_aware_audit_msk50k": {
+      "per_program": {
+        "pembro_msih": {
+          "tot_genomic": 1267,
+          "sep_row_missing_n": 55,
+          "sep_row_missing_pct": 4.34,
+          "footnote_zero_n": 16,
+          "footnote_zero_pct": 1.26,
+          "footnote_recovered_lineages": {
+            "Cancer of Unknown Primary": 35,
+            "Anal": 1,
+            "Germ Cell Tumor": 3
+          },
+          "remaining_zero_lineages": {
+            "Non-Melanoma Skin": 14,
+            "Thymic": 1,
+            "Other Rare / Unspecified Solid": 1
+          },
+          "footnote_aware_stress10_pp": 3.15
+        },
+        "pembro_tmbh": {
+          "tot_genomic": 2873,
+          "sep_row_missing_n": 349,
+          "sep_row_missing_pct": 12.15,
+          "footnote_zero_n": 32,
+          "footnote_zero_pct": 1.11,
+          "footnote_recovered_lineages": {
+            "Ovarian": 42,
+            "Small Intestine": 12,
+            "Pancreatic": 39,
+            "Prostate": 100,
+            "CNS / Glioma": 97,
+            "Thyroid": 17,
+            "Adrenocortical": 10
+          },
+          "remaining_zero_lineages": {
+            "Renal": 11,
+            "Mesothelioma": 6,
+            "Germ Cell Tumor": 4,
+            "Neuroblastoma / PNS": 1,
+            "Thymic": 1,
+            "Other Rare / Unspecified Solid": 9
+          },
+          "footnote_aware_stress10_pp": -4.87
+        },
+        "repo_ntrk": {
+          "tot_genomic": 213,
+          "sep_row_missing_n": 72,
+          "sep_row_missing_pct": 33.8,
+          "footnote_zero_n": 58,
+          "footnote_zero_pct": 27.23,
+          "footnote_recovered_lineages": {
+            "Esophagogastric": 14
+          },
+          "remaining_zero_lineages": {
+            "SCLC": 1,
+            "Endometrial": 7,
+            "Ovarian": 6,
+            "Small Intestine": 2,
+            "Pancreatic": 13,
+            "Bladder / Urothelial": 8,
+            "Prostate": 8,
+            "Melanoma": 6,
+            "Cancer of Unknown Primary": 4,
+            "Anal": 1,
+            "Mesothelioma": 2
+          },
+          "footnote_aware_stress10_pp": -30.9
+        }
+      },
+      "median_9prog_no_sep_row_pct": 20.33,
+      "median_9prog_footnote_zero_pct": 20.33,
+      "median_9prog_footnote_stress10_pp": -8.84
+    },
+    "msk50k_1pat_dedup": {
+      "unique_patients_total": 48179,
+      "unique_solid_patients": 48175,
+      "median_jsd": 0.266,
+      "median_norow_pct": 17.78,
+      "median_pure_sparse_pct": 13.79,
+      "median_combined_lt5_pct": 27.63,
+      "median_obs_delta_pp": -1.88,
+      "median_stress10_pp": -10.36,
+      "median_stress5_pp": -11.61
+    },
+    "matched5_msk_vs_origimed": {
+      "programs": [
+        "laro_ntrk",
+        "entre_ntrk",
+        "repo_ntrk",
+        "dabtram_braf",
+        "tdxd_her2"
+      ],
+      "msk_median_jsd": 0.247,
+      "msk_median_norow_pct": 32.86,
+      "msk_median_pure_sparse_pct": 17.84,
+      "msk_median_combined_lt5_pct": 49.51,
+      "msk_median_obs_pp": -3.73,
+      "msk_median_stress10_pp": -12.94,
+      "msk_median_stress5_pp": -14.61,
+      "om_median_jsd": 0.325,
+      "om_median_norow_pct": 22.22,
+      "om_median_pure_sparse_pct": 19.77,
+      "om_median_combined_lt5_pct": 38.89,
+      "om_median_obs_pp": -5.21,
+      "om_median_stress10_pp": -15.06,
+      "om_median_stress5_pp": -16.46
+    },
+    "exclusion_boundary_sensitivities": {
+      "dostar_keep_ec_msk50k": {
+        "trial_mapped_n": 208,
+        "novel_trial_n": 209,
+        "novel_trial_r": 87,
+        "novel_crude_orr_pct": 41.6268,
+        "genomic_pos_n": 1343,
+        "jsd_bits": 0.134909,
+        "dkl_nats": 0.354257,
+        "zero_enrolled_gap_pct": 14.817572598659718,
+        "no_separate_row_gap_pct": 14.817572598659718,
+        "pure_sparse_1to4_gap_pct": 7.818317200297842,
+        "sparse_lt5_gap_pct": 22.635889798957557,
+        "crude_orr_pct": 41.6267942583732,
+        "orr_reweight_obs_pct": 41.71240545369923,
+        "delta_reweight_obs_pp": 0.08561119532603101,
+        "delta_obs_vs_novel_pp": 0.08561119532603101,
+        "orr_full_unrep10_pct": 37.01339675281604,
+        "delta_full_unrep10_pp": -4.61339750555716,
+        "delta_unrep10_vs_novel_pp": -4.61339750555716,
+        "orr_full_unrep5_pct": 36.272518122883056,
+        "delta_full_unrep5_pp": -5.354276135490146,
+        "orr_full_unrep15_pct": 37.754275382749036,
+        "delta_full_unrep15_pp": -3.8725188756241664,
+        "orr_full_exnex_pct": 42.02005744726796,
+        "delta_full_exnex_pp": 0.39326318889475687,
+        "top_zero_enrolled_histologies": [
+          [
+            "Prostate",
+            4.8,
+            64
+          ],
+          [
+            "Bladder / Urothelial",
+            3.6,
+            49
+          ],
+          [
+            "NSCLC",
+            1.6,
+            21
+          ],
+          [
+            "Non-Melanoma Skin",
+            1.0,
+            14
+          ]
+        ]
+      },
+      "pembro_msih_keep_bladder": {
+        "trial_mapped_n": 491,
+        "novel_trial_n": 491,
+        "novel_trial_r": 164,
+        "novel_crude_orr_pct": 33.4012,
+        "genomic_pos_n": 1316,
+        "jsd_bits": 0.151277,
+        "dkl_nats": 0.541636,
+        "zero_enrolled_gap_pct": 4.179331306990881,
+        "no_separate_row_gap_pct": 4.179331306990881,
+        "pure_sparse_1to4_gap_pct": 0.22796352583586624,
+        "sparse_lt5_gap_pct": 4.407294832826747,
+        "crude_orr_pct": 33.40122199592668,
+        "orr_reweight_obs_pct": 37.589295546642425,
+        "delta_reweight_obs_pp": 4.1880735507157425,
+        "delta_obs_vs_novel_pp": 4.1880735507157425,
+        "orr_full_unrep10_pct": 36.43624748048336,
+        "delta_full_unrep10_pp": 3.0350254845566766,
+        "delta_unrep10_vs_novel_pp": 3.0350254845566766,
+        "orr_full_unrep5_pct": 36.22728091513382,
+        "delta_full_unrep5_pp": 2.826058919207135,
+        "orr_full_unrep15_pct": 36.6452140458329,
+        "delta_full_unrep15_pp": 3.2439920499062183,
+        "orr_full_exnex_pct": 37.45851558759037,
+        "delta_full_exnex_pp": 4.0572935916636865,
+        "top_zero_enrolled_histologies": [
+          [
+            "Cancer of Unknown Primary",
+            2.7,
+            35
+          ],
+          [
+            "Non-Melanoma Skin",
+            1.1,
+            14
+          ]
+        ]
+      },
+      "pembro_tmbh_keep_bladder": {
+        "trial_mapped_n": 199,
+        "novel_trial_n": 199,
+        "novel_trial_r": 74,
+        "novel_crude_orr_pct": 37.1859,
+        "genomic_pos_n": 3637,
+        "jsd_bits": 0.324092,
+        "dkl_nats": 1.320554,
+        "zero_enrolled_gap_pct": 9.595820731372012,
+        "no_separate_row_gap_pct": 9.595820731372012,
+        "pure_sparse_1to4_gap_pct": 0.0,
+        "sparse_lt5_gap_pct": 9.595820731372012,
+        "crude_orr_pct": 37.185929648241206,
+        "orr_reweight_obs_pct": 32.81688139483161,
+        "delta_reweight_obs_pp": -4.369048253409595,
+        "delta_obs_vs_novel_pp": -4.369048253409595,
+        "orr_full_unrep10_pct": 30.62741435969379,
+        "delta_full_unrep10_pp": -6.558515288547415,
+        "delta_unrep10_vs_novel_pp": -6.558515288547415,
+        "orr_full_unrep5_pct": 30.147623323125195,
+        "delta_full_unrep5_pp": -7.038306325116011,
+        "orr_full_unrep15_pct": 31.107205396262398,
+        "delta_full_unrep15_pp": -6.078724251978809,
+        "orr_full_exnex_pct": 33.48573691536626,
+        "delta_full_exnex_pp": -3.700192732874946,
+        "top_zero_enrolled_histologies": [
+          [
+            "Prostate",
+            2.7,
+            100
+          ],
+          [
+            "CNS / Glioma",
+            2.7,
+            97
+          ],
+          [
+            "Ovarian",
+            1.2,
+            42
+          ],
+          [
+            "Pancreatic",
+            1.1,
+            39
+          ]
+        ]
+      },
+      "pembro_tmbh_excl_sclc": {
+        "trial_mapped_n": 164,
+        "novel_trial_n": 164,
+        "novel_trial_r": 62,
+        "novel_crude_orr_pct": 37.8049,
+        "genomic_pos_n": 2781,
+        "jsd_bits": 0.32735,
+        "dkl_nats": 1.376433,
+        "zero_enrolled_gap_pct": 12.549442646530023,
+        "no_separate_row_gap_pct": 12.549442646530023,
+        "pure_sparse_1to4_gap_pct": 0.0,
+        "sparse_lt5_gap_pct": 12.549442646530023,
+        "crude_orr_pct": 37.185929648241206,
+        "orr_reweight_obs_pct": 33.58137583314405,
+        "delta_reweight_obs_pp": -3.6045538150971552,
+        "delta_obs_vs_novel_pp": -4.223502215636437,
+        "orr_full_unrep10_pct": 30.622044597700945,
+        "delta_full_unrep10_pp": -6.563885050540261,
+        "delta_unrep10_vs_novel_pp": -7.182833451079542,
+        "orr_full_unrep5_pct": 29.994572465374446,
+        "delta_full_unrep5_pp": -7.19135718286676,
+        "orr_full_unrep15_pct": 31.249516730027445,
+        "delta_full_unrep15_pp": -5.936412918213762,
+        "orr_full_exnex_pct": 34.36016726400112,
+        "delta_full_exnex_pp": -2.825762384240086,
+        "top_zero_enrolled_histologies": [
+          [
+            "Prostate",
+            3.6,
+            100
+          ],
+          [
+            "CNS / Glioma",
+            3.5,
+            97
+          ],
+          [
+            "Ovarian",
+            1.5,
+            42
+          ],
+          [
+            "Pancreatic",
+            1.4,
+            39
+          ]
+        ]
+      }
+    },
+    "bootstrap_95cis": {
+      "msk50k_jsd": {
+        "median": 0.247,
+        "ci_lo": 0.15,
+        "ci_hi": 0.327,
+        "iqr_lo": 0.165,
+        "iqr_hi": 0.31
+      },
+      "msk50k_no_sep_row_pct": {
+        "median": 20.327,
+        "ci_lo": 4.695,
+        "ci_hi": 33.495,
+        "iqr_lo": 9.733,
+        "iqr_hi": 32.864
+      },
+      "msk50k_pure_sparse_1to4_pct": {
+        "median": 16.019,
+        "ci_lo": 0.237,
+        "ci_hi": 33.333,
+        "iqr_lo": 2.246,
+        "iqr_hi": 20.188
+      },
+      "msk50k_combined_lt5_pct": {
+        "median": 31.052,
+        "ci_lo": 11.979,
+        "ci_hi": 59.524,
+        "iqr_lo": 12.148,
+        "iqr_hi": 50.704
+      },
+      "msk50k_obs_delta_pp": {
+        "median": -1.29,
+        "ci_lo": -14.297,
+        "ci_hi": 3.686,
+        "iqr_lo": -3.73,
+        "iqr_hi": 1.037
+      },
+      "msk50k_obs_vs_novel_pp": {
+        "median": -0.674,
+        "ci_lo": -14.297,
+        "ci_hi": 3.892,
+        "iqr_lo": -3.897,
+        "iqr_hi": 1.658
+      },
+      "msk50k_stress10_pp": {
+        "median": -8.838,
+        "ci_lo": -15.982,
+        "ci_hi": -4.501,
+        "iqr_lo": -12.938,
+        "iqr_hi": -6.392
+      },
+      "msk50k_stress10_vs_novel_pp": {
+        "median": -9.468,
+        "ci_lo": -15.982,
+        "ci_hi": -4.501,
+        "iqr_lo": -12.938,
+        "iqr_hi": -4.509
+      },
+      "msk50k_inframe_stress10_pp": {
+        "median": -4.501,
+        "ci_lo": -12.938,
+        "ci_hi": 2.325,
+        "iqr_lo": -7.457,
+        "iqr_hi": -1.875
+      },
+      "msk50k_inframe_combined_lt5_pct": {
+        "median": 31.052,
+        "ci_lo": 4.578,
+        "ci_hi": 53.846,
+        "iqr_lo": 11.979,
+        "iqr_hi": 49.515
+      },
+      "tcga32_stress10_pp": {
+        "median": -4.376,
+        "ci_lo": -17.9,
+        "ci_hi": -1.653,
+        "iqr_lo": -12.2,
+        "iqr_hi": -1.938
+      },
+      "exnex_zero_ge3_paired_diff_pp": {
+        "median": 25.46,
+        "ci_lo": 18.07,
+        "ci_hi": 39.355,
+        "iqr_lo": 19.323,
+        "iqr_hi": 36.075
+      }
+    },
+    "multiverse_drift_ranges": {
+      "all_specs_map": {
+        "S01_MSK50K_10": -8.84,
+        "S02_TCGA32_10": -4.38,
+        "S03_OrigiMed_10": -15.06,
+        "S04_PCAWG_10": -20.7,
+        "S05_POG570_10": 3.73,
+        "S06_MSK50K_Obs": -1.29,
+        "S07_MSK50K_5": -10.15,
+        "S08_MSK50K_15": -7.53,
+        "S09_MSK50K_EXNEX": -0.8,
+        "S23_MSK50K_InFrame_10": -4.5,
+        "S27_MSK50K_1PatDedup_10": -10.36
+      },
+      "msk50k_only_min_pp": -10.36,
+      "msk50k_only_max_pp": -0.8,
+      "all_cohorts_min_pp": -20.7,
+      "all_cohorts_max_pp": 3.73
+    }
+  }
+}

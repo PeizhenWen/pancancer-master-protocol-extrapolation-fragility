@@ -1,0 +1,1086 @@
+cohort_id,biomarker,canonical_histology,n_solid_in_histology,n_biomarker_pos,within_histology_prev_pct,share_of_all_pos_pct
+MSK50K,TMB-H_10,NSCLC,7867,1843,23.427,24.098
+MSK50K,TMB-H_10,SCLC,466,149,31.974,1.948
+MSK50K,TMB-H_10,Colorectal,5735,1057,18.431,13.821
+MSK50K,TMB-H_10,Breast,6846,439,6.413,5.74
+MSK50K,TMB-H_10,Endometrial,2789,729,26.138,9.532
+MSK50K,TMB-H_10,Ovarian,2168,76,3.506,0.994
+MSK50K,TMB-H_10,Cervical,351,44,12.536,0.575
+MSK50K,TMB-H_10,Esophagogastric,1834,241,13.141,3.151
+MSK50K,TMB-H_10,Small Intestine,134,17,12.687,0.222
+MSK50K,TMB-H_10,Pancreatic,2851,61,2.14,0.798
+MSK50K,TMB-H_10,Hepatobiliary,1436,79,5.501,1.033
+MSK50K,TMB-H_10,Bladder / Urothelial,2526,1042,41.251,13.624
+MSK50K,TMB-H_10,Prostate,3324,117,3.52,1.53
+MSK50K,TMB-H_10,Renal,1278,14,1.095,0.183
+MSK50K,TMB-H_10,CNS / Glioma,2677,107,3.997,1.399
+MSK50K,TMB-H_10,Soft Tissue / Bone Sarcoma,3681,75,2.037,0.981
+MSK50K,TMB-H_10,Thyroid,870,23,2.644,0.301
+MSK50K,TMB-H_10,Melanoma,1831,810,44.238,10.591
+MSK50K,TMB-H_10,Non-Melanoma Skin,455,195,42.857,2.55
+MSK50K,TMB-H_10,Salivary Gland,411,15,3.65,0.196
+MSK50K,TMB-H_10,Head & Neck (Non-Salivary),657,115,17.504,1.504
+MSK50K,TMB-H_10,Neuroendocrine,246,13,5.285,0.17
+MSK50K,TMB-H_10,Cancer of Unknown Primary,1581,303,19.165,3.962
+MSK50K,TMB-H_10,Anal,143,27,18.881,0.353
+MSK50K,TMB-H_10,Vulvar / Vaginal,57,11,19.298,0.144
+MSK50K,TMB-H_10,Mesothelioma,408,6,1.471,0.078
+MSK50K,TMB-H_10,Adrenocortical,91,10,10.989,0.131
+MSK50K,TMB-H_10,Germ Cell Tumor,725,8,1.103,0.105
+MSK50K,TMB-H_10,Neuroblastoma / PNS,421,7,1.663,0.092
+MSK50K,TMB-H_10,Thymic,80,1,1.25,0.013
+MSK50K,TMB-H_10,Other Rare / Unspecified Solid,388,14,3.608,0.183
+MSK50K,TMB-H_13,NSCLC,7867,1192,15.152,21.259
+MSK50K,TMB-H_13,SCLC,466,92,19.742,1.641
+MSK50K,TMB-H_13,Colorectal,5735,744,12.973,13.269
+MSK50K,TMB-H_13,Breast,6846,272,3.973,4.851
+MSK50K,TMB-H_13,Endometrial,2789,649,23.27,11.575
+MSK50K,TMB-H_13,Ovarian,2168,42,1.937,0.749
+MSK50K,TMB-H_13,Cervical,351,28,7.977,0.499
+MSK50K,TMB-H_13,Esophagogastric,1834,166,9.051,2.961
+MSK50K,TMB-H_13,Small Intestine,134,12,8.955,0.214
+MSK50K,TMB-H_13,Pancreatic,2851,39,1.368,0.696
+MSK50K,TMB-H_13,Hepatobiliary,1436,54,3.76,0.963
+MSK50K,TMB-H_13,Bladder / Urothelial,2526,764,30.245,13.626
+MSK50K,TMB-H_13,Prostate,3324,100,3.008,1.783
+MSK50K,TMB-H_13,Renal,1278,11,0.861,0.196
+MSK50K,TMB-H_13,CNS / Glioma,2677,97,3.623,1.73
+MSK50K,TMB-H_13,Soft Tissue / Bone Sarcoma,3681,63,1.711,1.124
+MSK50K,TMB-H_13,Thyroid,870,17,1.954,0.303
+MSK50K,TMB-H_13,Melanoma,1831,708,38.667,12.627
+MSK50K,TMB-H_13,Non-Melanoma Skin,455,186,40.879,3.317
+MSK50K,TMB-H_13,Salivary Gland,411,11,2.676,0.196
+MSK50K,TMB-H_13,Head & Neck (Non-Salivary),657,70,10.654,1.248
+MSK50K,TMB-H_13,Neuroendocrine,246,5,2.033,0.089
+MSK50K,TMB-H_13,Cancer of Unknown Primary,1581,232,14.674,4.138
+MSK50K,TMB-H_13,Anal,143,18,12.587,0.321
+MSK50K,TMB-H_13,Vulvar / Vaginal,57,4,7.018,0.071
+MSK50K,TMB-H_13,Mesothelioma,408,6,1.471,0.107
+MSK50K,TMB-H_13,Adrenocortical,91,10,10.989,0.178
+MSK50K,TMB-H_13,Germ Cell Tumor,725,4,0.552,0.071
+MSK50K,TMB-H_13,Neuroblastoma / PNS,421,1,0.238,0.018
+MSK50K,TMB-H_13,Thymic,80,1,1.25,0.018
+MSK50K,TMB-H_13,Other Rare / Unspecified Solid,388,9,2.32,0.161
+MSK50K,ERBB2_amp2,NSCLC,7867,129,1.64,6.299
+MSK50K,ERBB2_amp2,SCLC,466,1,0.215,0.049
+MSK50K,ERBB2_amp2,Colorectal,5735,159,2.772,7.764
+MSK50K,ERBB2_amp2,Breast,6846,819,11.963,39.99
+MSK50K,ERBB2_amp2,Endometrial,2789,140,5.02,6.836
+MSK50K,ERBB2_amp2,Ovarian,2168,80,3.69,3.906
+MSK50K,ERBB2_amp2,Cervical,351,15,4.274,0.732
+MSK50K,ERBB2_amp2,Esophagogastric,1834,294,16.031,14.355
+MSK50K,ERBB2_amp2,Small Intestine,134,4,2.985,0.195
+MSK50K,ERBB2_amp2,Pancreatic,2851,29,1.017,1.416
+MSK50K,ERBB2_amp2,Hepatobiliary,1436,53,3.691,2.588
+MSK50K,ERBB2_amp2,Bladder / Urothelial,2526,184,7.284,8.984
+MSK50K,ERBB2_amp2,Prostate,3324,7,0.211,0.342
+MSK50K,ERBB2_amp2,Renal,1278,0,0.0,0.0
+MSK50K,ERBB2_amp2,CNS / Glioma,2677,0,0.0,0.0
+MSK50K,ERBB2_amp2,Soft Tissue / Bone Sarcoma,3681,3,0.081,0.146
+MSK50K,ERBB2_amp2,Thyroid,870,0,0.0,0.0
+MSK50K,ERBB2_amp2,Melanoma,1831,9,0.492,0.439
+MSK50K,ERBB2_amp2,Non-Melanoma Skin,455,10,2.198,0.488
+MSK50K,ERBB2_amp2,Salivary Gland,411,34,8.273,1.66
+MSK50K,ERBB2_amp2,Head & Neck (Non-Salivary),657,10,1.522,0.488
+MSK50K,ERBB2_amp2,Neuroendocrine,246,0,0.0,0.0
+MSK50K,ERBB2_amp2,Cancer of Unknown Primary,1581,56,3.542,2.734
+MSK50K,ERBB2_amp2,Anal,143,1,0.699,0.049
+MSK50K,ERBB2_amp2,Vulvar / Vaginal,57,1,1.754,0.049
+MSK50K,ERBB2_amp2,Mesothelioma,408,0,0.0,0.0
+MSK50K,ERBB2_amp2,Adrenocortical,91,0,0.0,0.0
+MSK50K,ERBB2_amp2,Germ Cell Tumor,725,1,0.138,0.049
+MSK50K,ERBB2_amp2,Neuroblastoma / PNS,421,9,2.138,0.439
+MSK50K,ERBB2_amp2,Thymic,80,0,0.0,0.0
+MSK50K,ERBB2_amp2,Other Rare / Unspecified Solid,388,0,0.0,0.0
+MSK50K,MSI-H/dMMR,NSCLC,7867,21,0.267,1.564
+MSK50K,MSI-H/dMMR,SCLC,466,5,1.073,0.372
+MSK50K,MSI-H/dMMR,Colorectal,5735,565,9.852,42.07
+MSK50K,MSI-H/dMMR,Breast,6846,11,0.161,0.819
+MSK50K,MSI-H/dMMR,Endometrial,2789,364,13.051,27.103
+MSK50K,MSI-H/dMMR,Ovarian,2168,21,0.969,1.564
+MSK50K,MSI-H/dMMR,Cervical,351,4,1.14,0.298
+MSK50K,MSI-H/dMMR,Esophagogastric,1834,104,5.671,7.744
+MSK50K,MSI-H/dMMR,Small Intestine,134,6,4.478,0.447
+MSK50K,MSI-H/dMMR,Pancreatic,2851,14,0.491,1.042
+MSK50K,MSI-H/dMMR,Hepatobiliary,1436,17,1.184,1.266
+MSK50K,MSI-H/dMMR,Bladder / Urothelial,2526,49,1.94,3.649
+MSK50K,MSI-H/dMMR,Prostate,3324,64,1.925,4.765
+MSK50K,MSI-H/dMMR,Renal,1278,3,0.235,0.223
+MSK50K,MSI-H/dMMR,CNS / Glioma,2677,9,0.336,0.67
+MSK50K,MSI-H/dMMR,Soft Tissue / Bone Sarcoma,3681,8,0.217,0.596
+MSK50K,MSI-H/dMMR,Thyroid,870,11,1.264,0.819
+MSK50K,MSI-H/dMMR,Melanoma,1831,1,0.055,0.074
+MSK50K,MSI-H/dMMR,Non-Melanoma Skin,455,14,3.077,1.042
+MSK50K,MSI-H/dMMR,Salivary Gland,411,0,0.0,0.0
+MSK50K,MSI-H/dMMR,Head & Neck (Non-Salivary),657,5,0.761,0.372
+MSK50K,MSI-H/dMMR,Neuroendocrine,246,2,0.813,0.149
+MSK50K,MSI-H/dMMR,Cancer of Unknown Primary,1581,35,2.214,2.606
+MSK50K,MSI-H/dMMR,Anal,143,1,0.699,0.074
+MSK50K,MSI-H/dMMR,Vulvar / Vaginal,57,0,0.0,0.0
+MSK50K,MSI-H/dMMR,Mesothelioma,408,3,0.735,0.223
+MSK50K,MSI-H/dMMR,Adrenocortical,91,1,1.099,0.074
+MSK50K,MSI-H/dMMR,Germ Cell Tumor,725,3,0.414,0.223
+MSK50K,MSI-H/dMMR,Neuroblastoma / PNS,421,0,0.0,0.0
+MSK50K,MSI-H/dMMR,Thymic,80,1,1.25,0.074
+MSK50K,MSI-H/dMMR,Other Rare / Unspecified Solid,388,1,0.258,0.074
+MSK50K,MSI-H_score10,NSCLC,7867,24,0.305,1.725
+MSK50K,MSI-H_score10,SCLC,466,5,1.073,0.359
+MSK50K,MSI-H_score10,Colorectal,5735,568,9.904,40.834
+MSK50K,MSI-H_score10,Breast,6846,20,0.292,1.438
+MSK50K,MSI-H_score10,Endometrial,2789,366,13.123,26.312
+MSK50K,MSI-H_score10,Ovarian,2168,26,1.199,1.869
+MSK50K,MSI-H_score10,Cervical,351,4,1.14,0.288
+MSK50K,MSI-H_score10,Esophagogastric,1834,104,5.671,7.477
+MSK50K,MSI-H_score10,Small Intestine,134,7,5.224,0.503
+MSK50K,MSI-H_score10,Pancreatic,2851,15,0.526,1.078
+MSK50K,MSI-H_score10,Hepatobiliary,1436,18,1.253,1.294
+MSK50K,MSI-H_score10,Bladder / Urothelial,2526,51,2.019,3.666
+MSK50K,MSI-H_score10,Prostate,3324,67,2.016,4.817
+MSK50K,MSI-H_score10,Renal,1278,3,0.235,0.216
+MSK50K,MSI-H_score10,CNS / Glioma,2677,14,0.523,1.006
+MSK50K,MSI-H_score10,Soft Tissue / Bone Sarcoma,3681,10,0.272,0.719
+MSK50K,MSI-H_score10,Thyroid,870,13,1.494,0.935
+MSK50K,MSI-H_score10,Melanoma,1831,2,0.109,0.144
+MSK50K,MSI-H_score10,Non-Melanoma Skin,455,14,3.077,1.006
+MSK50K,MSI-H_score10,Salivary Gland,411,0,0.0,0.0
+MSK50K,MSI-H_score10,Head & Neck (Non-Salivary),657,5,0.761,0.359
+MSK50K,MSI-H_score10,Neuroendocrine,246,2,0.813,0.144
+MSK50K,MSI-H_score10,Cancer of Unknown Primary,1581,37,2.34,2.66
+MSK50K,MSI-H_score10,Anal,143,1,0.699,0.072
+MSK50K,MSI-H_score10,Vulvar / Vaginal,57,0,0.0,0.0
+MSK50K,MSI-H_score10,Mesothelioma,408,3,0.735,0.216
+MSK50K,MSI-H_score10,Adrenocortical,91,1,1.099,0.072
+MSK50K,MSI-H_score10,Germ Cell Tumor,725,8,1.103,0.575
+MSK50K,MSI-H_score10,Neuroblastoma / PNS,421,0,0.0,0.0
+MSK50K,MSI-H_score10,Thymic,80,1,1.25,0.072
+MSK50K,MSI-H_score10,Other Rare / Unspecified Solid,388,2,0.515,0.144
+MSK50K,NTRK_fusion,NSCLC,7867,11,0.14,5.164
+MSK50K,NTRK_fusion,SCLC,466,1,0.215,0.469
+MSK50K,NTRK_fusion,Colorectal,5735,18,0.314,8.451
+MSK50K,NTRK_fusion,Breast,6846,31,0.453,14.554
+MSK50K,NTRK_fusion,Endometrial,2789,7,0.251,3.286
+MSK50K,NTRK_fusion,Ovarian,2168,6,0.277,2.817
+MSK50K,NTRK_fusion,Cervical,351,0,0.0,0.0
+MSK50K,NTRK_fusion,Esophagogastric,1834,14,0.763,6.573
+MSK50K,NTRK_fusion,Small Intestine,134,2,1.493,0.939
+MSK50K,NTRK_fusion,Pancreatic,2851,13,0.456,6.103
+MSK50K,NTRK_fusion,Hepatobiliary,1436,7,0.487,3.286
+MSK50K,NTRK_fusion,Bladder / Urothelial,2526,8,0.317,3.756
+MSK50K,NTRK_fusion,Prostate,3324,8,0.241,3.756
+MSK50K,NTRK_fusion,Renal,1278,0,0.0,0.0
+MSK50K,NTRK_fusion,CNS / Glioma,2677,11,0.411,5.164
+MSK50K,NTRK_fusion,Soft Tissue / Bone Sarcoma,3681,25,0.679,11.737
+MSK50K,NTRK_fusion,Thyroid,870,16,1.839,7.512
+MSK50K,NTRK_fusion,Melanoma,1831,6,0.328,2.817
+MSK50K,NTRK_fusion,Non-Melanoma Skin,455,0,0.0,0.0
+MSK50K,NTRK_fusion,Salivary Gland,411,22,5.353,10.329
+MSK50K,NTRK_fusion,Head & Neck (Non-Salivary),657,0,0.0,0.0
+MSK50K,NTRK_fusion,Neuroendocrine,246,0,0.0,0.0
+MSK50K,NTRK_fusion,Cancer of Unknown Primary,1581,4,0.253,1.878
+MSK50K,NTRK_fusion,Anal,143,1,0.699,0.469
+MSK50K,NTRK_fusion,Vulvar / Vaginal,57,0,0.0,0.0
+MSK50K,NTRK_fusion,Mesothelioma,408,2,0.49,0.939
+MSK50K,NTRK_fusion,Adrenocortical,91,0,0.0,0.0
+MSK50K,NTRK_fusion,Germ Cell Tumor,725,0,0.0,0.0
+MSK50K,NTRK_fusion,Neuroblastoma / PNS,421,0,0.0,0.0
+MSK50K,NTRK_fusion,Thymic,80,0,0.0,0.0
+MSK50K,NTRK_fusion,Other Rare / Unspecified Solid,388,0,0.0,0.0
+MSK50K,RET_fusion,NSCLC,7867,133,1.691,60.731
+MSK50K,RET_fusion,SCLC,466,1,0.215,0.457
+MSK50K,RET_fusion,Colorectal,5735,11,0.192,5.023
+MSK50K,RET_fusion,Breast,6846,6,0.088,2.74
+MSK50K,RET_fusion,Endometrial,2789,1,0.036,0.457
+MSK50K,RET_fusion,Ovarian,2168,0,0.0,0.0
+MSK50K,RET_fusion,Cervical,351,0,0.0,0.0
+MSK50K,RET_fusion,Esophagogastric,1834,4,0.218,1.826
+MSK50K,RET_fusion,Small Intestine,134,0,0.0,0.0
+MSK50K,RET_fusion,Pancreatic,2851,2,0.07,0.913
+MSK50K,RET_fusion,Hepatobiliary,1436,2,0.139,0.913
+MSK50K,RET_fusion,Bladder / Urothelial,2526,2,0.079,0.913
+MSK50K,RET_fusion,Prostate,3324,4,0.12,1.826
+MSK50K,RET_fusion,Renal,1278,1,0.078,0.457
+MSK50K,RET_fusion,CNS / Glioma,2677,1,0.037,0.457
+MSK50K,RET_fusion,Soft Tissue / Bone Sarcoma,3681,2,0.054,0.913
+MSK50K,RET_fusion,Thyroid,870,44,5.057,20.091
+MSK50K,RET_fusion,Melanoma,1831,0,0.0,0.0
+MSK50K,RET_fusion,Non-Melanoma Skin,455,0,0.0,0.0
+MSK50K,RET_fusion,Salivary Gland,411,0,0.0,0.0
+MSK50K,RET_fusion,Head & Neck (Non-Salivary),657,1,0.152,0.457
+MSK50K,RET_fusion,Neuroendocrine,246,1,0.407,0.457
+MSK50K,RET_fusion,Cancer of Unknown Primary,1581,2,0.127,0.913
+MSK50K,RET_fusion,Anal,143,0,0.0,0.0
+MSK50K,RET_fusion,Vulvar / Vaginal,57,0,0.0,0.0
+MSK50K,RET_fusion,Mesothelioma,408,0,0.0,0.0
+MSK50K,RET_fusion,Adrenocortical,91,0,0.0,0.0
+MSK50K,RET_fusion,Germ Cell Tumor,725,0,0.0,0.0
+MSK50K,RET_fusion,Neuroblastoma / PNS,421,1,0.238,0.457
+MSK50K,RET_fusion,Thymic,80,0,0.0,0.0
+MSK50K,RET_fusion,Other Rare / Unspecified Solid,388,0,0.0,0.0
+MSK50K,BRAF_V600E,NSCLC,7867,88,1.119,6.25
+MSK50K,BRAF_V600E,SCLC,466,0,0.0,0.0
+MSK50K,BRAF_V600E,Colorectal,5735,414,7.219,29.403
+MSK50K,BRAF_V600E,Breast,6846,7,0.102,0.497
+MSK50K,BRAF_V600E,Endometrial,2789,2,0.072,0.142
+MSK50K,BRAF_V600E,Ovarian,2168,21,0.969,1.491
+MSK50K,BRAF_V600E,Cervical,351,0,0.0,0.0
+MSK50K,BRAF_V600E,Esophagogastric,1834,0,0.0,0.0
+MSK50K,BRAF_V600E,Small Intestine,134,3,2.239,0.213
+MSK50K,BRAF_V600E,Pancreatic,2851,14,0.491,0.994
+MSK50K,BRAF_V600E,Hepatobiliary,1436,18,1.253,1.278
+MSK50K,BRAF_V600E,Bladder / Urothelial,2526,3,0.119,0.213
+MSK50K,BRAF_V600E,Prostate,3324,1,0.03,0.071
+MSK50K,BRAF_V600E,Renal,1278,0,0.0,0.0
+MSK50K,BRAF_V600E,CNS / Glioma,2677,65,2.428,4.616
+MSK50K,BRAF_V600E,Soft Tissue / Bone Sarcoma,3681,6,0.163,0.426
+MSK50K,BRAF_V600E,Thyroid,870,358,41.149,25.426
+MSK50K,BRAF_V600E,Melanoma,1831,342,18.678,24.29
+MSK50K,BRAF_V600E,Non-Melanoma Skin,455,3,0.659,0.213
+MSK50K,BRAF_V600E,Salivary Gland,411,3,0.73,0.213
+MSK50K,BRAF_V600E,Head & Neck (Non-Salivary),657,0,0.0,0.0
+MSK50K,BRAF_V600E,Neuroendocrine,246,10,4.065,0.71
+MSK50K,BRAF_V600E,Cancer of Unknown Primary,1581,40,2.53,2.841
+MSK50K,BRAF_V600E,Anal,143,0,0.0,0.0
+MSK50K,BRAF_V600E,Vulvar / Vaginal,57,0,0.0,0.0
+MSK50K,BRAF_V600E,Mesothelioma,408,0,0.0,0.0
+MSK50K,BRAF_V600E,Adrenocortical,91,0,0.0,0.0
+MSK50K,BRAF_V600E,Germ Cell Tumor,725,1,0.138,0.071
+MSK50K,BRAF_V600E,Neuroblastoma / PNS,421,6,1.425,0.426
+MSK50K,BRAF_V600E,Thymic,80,0,0.0,0.0
+MSK50K,BRAF_V600E,Other Rare / Unspecified Solid,388,3,0.773,0.213
+MSK50K,NRG1_fusion,NSCLC,7867,8,0.102,50.0
+MSK50K,NRG1_fusion,SCLC,466,0,0.0,0.0
+MSK50K,NRG1_fusion,Colorectal,5735,0,0.0,0.0
+MSK50K,NRG1_fusion,Breast,6846,4,0.058,25.0
+MSK50K,NRG1_fusion,Endometrial,2789,0,0.0,0.0
+MSK50K,NRG1_fusion,Ovarian,2168,0,0.0,0.0
+MSK50K,NRG1_fusion,Cervical,351,0,0.0,0.0
+MSK50K,NRG1_fusion,Esophagogastric,1834,0,0.0,0.0
+MSK50K,NRG1_fusion,Small Intestine,134,0,0.0,0.0
+MSK50K,NRG1_fusion,Pancreatic,2851,0,0.0,0.0
+MSK50K,NRG1_fusion,Hepatobiliary,1436,0,0.0,0.0
+MSK50K,NRG1_fusion,Bladder / Urothelial,2526,0,0.0,0.0
+MSK50K,NRG1_fusion,Prostate,3324,2,0.06,12.5
+MSK50K,NRG1_fusion,Renal,1278,0,0.0,0.0
+MSK50K,NRG1_fusion,CNS / Glioma,2677,0,0.0,0.0
+MSK50K,NRG1_fusion,Soft Tissue / Bone Sarcoma,3681,0,0.0,0.0
+MSK50K,NRG1_fusion,Thyroid,870,0,0.0,0.0
+MSK50K,NRG1_fusion,Melanoma,1831,0,0.0,0.0
+MSK50K,NRG1_fusion,Non-Melanoma Skin,455,0,0.0,0.0
+MSK50K,NRG1_fusion,Salivary Gland,411,0,0.0,0.0
+MSK50K,NRG1_fusion,Head & Neck (Non-Salivary),657,0,0.0,0.0
+MSK50K,NRG1_fusion,Neuroendocrine,246,0,0.0,0.0
+MSK50K,NRG1_fusion,Cancer of Unknown Primary,1581,2,0.127,12.5
+MSK50K,NRG1_fusion,Anal,143,0,0.0,0.0
+MSK50K,NRG1_fusion,Vulvar / Vaginal,57,0,0.0,0.0
+MSK50K,NRG1_fusion,Mesothelioma,408,0,0.0,0.0
+MSK50K,NRG1_fusion,Adrenocortical,91,0,0.0,0.0
+MSK50K,NRG1_fusion,Germ Cell Tumor,725,0,0.0,0.0
+MSK50K,NRG1_fusion,Neuroblastoma / PNS,421,0,0.0,0.0
+MSK50K,NRG1_fusion,Thymic,80,0,0.0,0.0
+MSK50K,NRG1_fusion,Other Rare / Unspecified Solid,388,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,NSCLC,2039,343,16.822,31.382
+OrigiMed,TMB-H_origimed_topdecile_sens,SCLC,220,68,30.909,6.221
+OrigiMed,TMB-H_origimed_topdecile_sens,Colorectal,1282,205,15.991,18.756
+OrigiMed,TMB-H_origimed_topdecile_sens,Breast,323,17,5.263,1.555
+OrigiMed,TMB-H_origimed_topdecile_sens,Endometrial,165,27,16.364,2.47
+OrigiMed,TMB-H_origimed_topdecile_sens,Ovarian,261,9,3.448,0.823
+OrigiMed,TMB-H_origimed_topdecile_sens,Cervical,0,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Esophagogastric,1476,159,10.772,14.547
+OrigiMed,TMB-H_origimed_topdecile_sens,Small Intestine,0,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Pancreatic,498,14,2.811,1.281
+OrigiMed,TMB-H_origimed_topdecile_sens,Hepatobiliary,2279,168,7.372,15.371
+OrigiMed,TMB-H_origimed_topdecile_sens,Bladder / Urothelial,96,29,30.208,2.653
+OrigiMed,TMB-H_origimed_topdecile_sens,Prostate,0,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Renal,308,7,2.273,0.64
+OrigiMed,TMB-H_origimed_topdecile_sens,CNS / Glioma,0,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Soft Tissue / Bone Sarcoma,754,18,2.387,1.647
+OrigiMed,TMB-H_origimed_topdecile_sens,Thyroid,32,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Melanoma,59,4,6.78,0.366
+OrigiMed,TMB-H_origimed_topdecile_sens,Non-Melanoma Skin,0,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Salivary Gland,0,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Head & Neck (Non-Salivary),175,7,4.0,0.64
+OrigiMed,TMB-H_origimed_topdecile_sens,Neuroendocrine,74,3,4.054,0.274
+OrigiMed,TMB-H_origimed_topdecile_sens,Cancer of Unknown Primary,120,14,11.667,1.281
+OrigiMed,TMB-H_origimed_topdecile_sens,Anal,0,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Vulvar / Vaginal,0,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Mesothelioma,0,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Adrenocortical,0,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Germ Cell Tumor,0,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Neuroblastoma / PNS,0,0,0.0,0.0
+OrigiMed,TMB-H_origimed_topdecile_sens,Thymic,33,1,3.03,0.091
+OrigiMed,TMB-H_origimed_topdecile_sens,Other Rare / Unspecified Solid,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,NSCLC,2039,27,1.324,8.738
+OrigiMed,ERBB2_amp2,SCLC,220,3,1.364,0.971
+OrigiMed,ERBB2_amp2,Colorectal,1282,30,2.34,9.709
+OrigiMed,ERBB2_amp2,Breast,323,77,23.839,24.919
+OrigiMed,ERBB2_amp2,Endometrial,165,5,3.03,1.618
+OrigiMed,ERBB2_amp2,Ovarian,261,5,1.916,1.618
+OrigiMed,ERBB2_amp2,Cervical,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Esophagogastric,1476,87,5.894,28.155
+OrigiMed,ERBB2_amp2,Small Intestine,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Pancreatic,498,4,0.803,1.294
+OrigiMed,ERBB2_amp2,Hepatobiliary,2279,52,2.282,16.828
+OrigiMed,ERBB2_amp2,Bladder / Urothelial,96,8,8.333,2.589
+OrigiMed,ERBB2_amp2,Prostate,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Renal,308,0,0.0,0.0
+OrigiMed,ERBB2_amp2,CNS / Glioma,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Soft Tissue / Bone Sarcoma,754,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Thyroid,32,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Melanoma,59,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Non-Melanoma Skin,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Salivary Gland,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Head & Neck (Non-Salivary),175,3,1.714,0.971
+OrigiMed,ERBB2_amp2,Neuroendocrine,74,1,1.351,0.324
+OrigiMed,ERBB2_amp2,Cancer of Unknown Primary,120,6,5.0,1.942
+OrigiMed,ERBB2_amp2,Anal,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Vulvar / Vaginal,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Mesothelioma,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Adrenocortical,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Germ Cell Tumor,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Neuroblastoma / PNS,0,0,0.0,0.0
+OrigiMed,ERBB2_amp2,Thymic,33,1,3.03,0.324
+OrigiMed,ERBB2_amp2,Other Rare / Unspecified Solid,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,NSCLC,2039,19,0.932,16.667
+OrigiMed,BRAF_V600E,SCLC,220,0,0.0,0.0
+OrigiMed,BRAF_V600E,Colorectal,1282,54,4.212,47.368
+OrigiMed,BRAF_V600E,Breast,323,0,0.0,0.0
+OrigiMed,BRAF_V600E,Endometrial,165,0,0.0,0.0
+OrigiMed,BRAF_V600E,Ovarian,261,0,0.0,0.0
+OrigiMed,BRAF_V600E,Cervical,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,Esophagogastric,1476,2,0.136,1.754
+OrigiMed,BRAF_V600E,Small Intestine,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,Pancreatic,498,1,0.201,0.877
+OrigiMed,BRAF_V600E,Hepatobiliary,2279,11,0.483,9.649
+OrigiMed,BRAF_V600E,Bladder / Urothelial,96,1,1.042,0.877
+OrigiMed,BRAF_V600E,Prostate,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,Renal,308,0,0.0,0.0
+OrigiMed,BRAF_V600E,CNS / Glioma,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,Soft Tissue / Bone Sarcoma,754,2,0.265,1.754
+OrigiMed,BRAF_V600E,Thyroid,32,15,46.875,13.158
+OrigiMed,BRAF_V600E,Melanoma,59,8,13.559,7.018
+OrigiMed,BRAF_V600E,Non-Melanoma Skin,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,Salivary Gland,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,Head & Neck (Non-Salivary),175,0,0.0,0.0
+OrigiMed,BRAF_V600E,Neuroendocrine,74,0,0.0,0.0
+OrigiMed,BRAF_V600E,Cancer of Unknown Primary,120,1,0.833,0.877
+OrigiMed,BRAF_V600E,Anal,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,Vulvar / Vaginal,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,Mesothelioma,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,Adrenocortical,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,Germ Cell Tumor,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,Neuroblastoma / PNS,0,0,0.0,0.0
+OrigiMed,BRAF_V600E,Thymic,33,0,0.0,0.0
+OrigiMed,BRAF_V600E,Other Rare / Unspecified Solid,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,NSCLC,2039,11,0.539,12.791
+OrigiMed,NTRK_fusion,SCLC,220,4,1.818,4.651
+OrigiMed,NTRK_fusion,Colorectal,1282,10,0.78,11.628
+OrigiMed,NTRK_fusion,Breast,323,3,0.929,3.488
+OrigiMed,NTRK_fusion,Endometrial,165,0,0.0,0.0
+OrigiMed,NTRK_fusion,Ovarian,261,3,1.149,3.488
+OrigiMed,NTRK_fusion,Cervical,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,Esophagogastric,1476,13,0.881,15.116
+OrigiMed,NTRK_fusion,Small Intestine,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,Pancreatic,498,2,0.402,2.326
+OrigiMed,NTRK_fusion,Hepatobiliary,2279,11,0.483,12.791
+OrigiMed,NTRK_fusion,Bladder / Urothelial,96,1,1.042,1.163
+OrigiMed,NTRK_fusion,Prostate,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,Renal,308,0,0.0,0.0
+OrigiMed,NTRK_fusion,CNS / Glioma,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,Soft Tissue / Bone Sarcoma,754,24,3.183,27.907
+OrigiMed,NTRK_fusion,Thyroid,32,1,3.125,1.163
+OrigiMed,NTRK_fusion,Melanoma,59,0,0.0,0.0
+OrigiMed,NTRK_fusion,Non-Melanoma Skin,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,Salivary Gland,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,Head & Neck (Non-Salivary),175,2,1.143,2.326
+OrigiMed,NTRK_fusion,Neuroendocrine,74,0,0.0,0.0
+OrigiMed,NTRK_fusion,Cancer of Unknown Primary,120,1,0.833,1.163
+OrigiMed,NTRK_fusion,Anal,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,Vulvar / Vaginal,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,Mesothelioma,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,Adrenocortical,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,Germ Cell Tumor,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,Neuroblastoma / PNS,0,0,0.0,0.0
+OrigiMed,NTRK_fusion,Thymic,33,0,0.0,0.0
+OrigiMed,NTRK_fusion,Other Rare / Unspecified Solid,0,0,0.0,0.0
+OrigiMed,RET_fusion,NSCLC,2039,36,1.766,72.0
+OrigiMed,RET_fusion,SCLC,220,0,0.0,0.0
+OrigiMed,RET_fusion,Colorectal,1282,2,0.156,4.0
+OrigiMed,RET_fusion,Breast,323,2,0.619,4.0
+OrigiMed,RET_fusion,Endometrial,165,0,0.0,0.0
+OrigiMed,RET_fusion,Ovarian,261,0,0.0,0.0
+OrigiMed,RET_fusion,Cervical,0,0,0.0,0.0
+OrigiMed,RET_fusion,Esophagogastric,1476,1,0.068,2.0
+OrigiMed,RET_fusion,Small Intestine,0,0,0.0,0.0
+OrigiMed,RET_fusion,Pancreatic,498,0,0.0,0.0
+OrigiMed,RET_fusion,Hepatobiliary,2279,2,0.088,4.0
+OrigiMed,RET_fusion,Bladder / Urothelial,96,0,0.0,0.0
+OrigiMed,RET_fusion,Prostate,0,0,0.0,0.0
+OrigiMed,RET_fusion,Renal,308,0,0.0,0.0
+OrigiMed,RET_fusion,CNS / Glioma,0,0,0.0,0.0
+OrigiMed,RET_fusion,Soft Tissue / Bone Sarcoma,754,0,0.0,0.0
+OrigiMed,RET_fusion,Thyroid,32,6,18.75,12.0
+OrigiMed,RET_fusion,Melanoma,59,1,1.695,2.0
+OrigiMed,RET_fusion,Non-Melanoma Skin,0,0,0.0,0.0
+OrigiMed,RET_fusion,Salivary Gland,0,0,0.0,0.0
+OrigiMed,RET_fusion,Head & Neck (Non-Salivary),175,0,0.0,0.0
+OrigiMed,RET_fusion,Neuroendocrine,74,0,0.0,0.0
+OrigiMed,RET_fusion,Cancer of Unknown Primary,120,0,0.0,0.0
+OrigiMed,RET_fusion,Anal,0,0,0.0,0.0
+OrigiMed,RET_fusion,Vulvar / Vaginal,0,0,0.0,0.0
+OrigiMed,RET_fusion,Mesothelioma,0,0,0.0,0.0
+OrigiMed,RET_fusion,Adrenocortical,0,0,0.0,0.0
+OrigiMed,RET_fusion,Germ Cell Tumor,0,0,0.0,0.0
+OrigiMed,RET_fusion,Neuroblastoma / PNS,0,0,0.0,0.0
+OrigiMed,RET_fusion,Thymic,33,0,0.0,0.0
+OrigiMed,RET_fusion,Other Rare / Unspecified Solid,0,0,0.0,0.0
+TCGA32,MSI-H/dMMR,NSCLC,1053,6,0.57,1.456
+TCGA32,MSI-H/dMMR,SCLC,0,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Colorectal,594,89,14.983,21.602
+TCGA32,MSI-H/dMMR,Breast,1084,16,1.476,3.883
+TCGA32,MSI-H/dMMR,Endometrial,586,170,29.01,41.262
+TCGA32,MSI-H/dMMR,Ovarian,585,7,1.197,1.699
+TCGA32,MSI-H/dMMR,Cervical,297,8,2.694,1.942
+TCGA32,MSI-H/dMMR,Esophagogastric,622,86,13.826,20.874
+TCGA32,MSI-H/dMMR,Small Intestine,0,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Pancreatic,184,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Hepatobiliary,408,3,0.735,0.728
+TCGA32,MSI-H/dMMR,Bladder / Urothelial,411,3,0.73,0.728
+TCGA32,MSI-H/dMMR,Prostate,494,3,0.607,0.728
+TCGA32,MSI-H/dMMR,Renal,860,5,0.581,1.214
+TCGA32,MSI-H/dMMR,CNS / Glioma,1106,3,0.271,0.728
+TCGA32,MSI-H/dMMR,Soft Tissue / Bone Sarcoma,255,2,0.784,0.485
+TCGA32,MSI-H/dMMR,Thyroid,500,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Melanoma,528,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Non-Melanoma Skin,0,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Salivary Gland,0,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Head & Neck (Non-Salivary),523,4,0.765,0.971
+TCGA32,MSI-H/dMMR,Neuroendocrine,178,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Cancer of Unknown Primary,0,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Anal,0,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Vulvar / Vaginal,0,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Mesothelioma,87,2,2.299,0.485
+TCGA32,MSI-H/dMMR,Adrenocortical,92,4,4.348,0.971
+TCGA32,MSI-H/dMMR,Germ Cell Tumor,149,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Neuroblastoma / PNS,0,0,0.0,0.0
+TCGA32,MSI-H/dMMR,Thymic,123,1,0.813,0.243
+TCGA32,MSI-H/dMMR,Other Rare / Unspecified Solid,0,0,0.0,0.0
+TCGA32,MSI-H_msisensor,NSCLC,1053,6,0.57,1.389
+TCGA32,MSI-H_msisensor,SCLC,0,0,0.0,0.0
+TCGA32,MSI-H_msisensor,Colorectal,594,88,14.815,20.37
+TCGA32,MSI-H_msisensor,Breast,1084,14,1.292,3.241
+TCGA32,MSI-H_msisensor,Endometrial,586,167,28.498,38.657
+TCGA32,MSI-H_msisensor,Ovarian,585,12,2.051,2.778
+TCGA32,MSI-H_msisensor,Cervical,297,7,2.357,1.62
+TCGA32,MSI-H_msisensor,Esophagogastric,622,85,13.666,19.676
+TCGA32,MSI-H_msisensor,Small Intestine,0,0,0.0,0.0
+TCGA32,MSI-H_msisensor,Pancreatic,184,11,5.978,2.546
+TCGA32,MSI-H_msisensor,Hepatobiliary,408,2,0.49,0.463
+TCGA32,MSI-H_msisensor,Bladder / Urothelial,411,2,0.487,0.463
+TCGA32,MSI-H_msisensor,Prostate,494,3,0.607,0.694
+TCGA32,MSI-H_msisensor,Renal,860,15,1.744,3.472
+TCGA32,MSI-H_msisensor,CNS / Glioma,1106,5,0.452,1.157
+TCGA32,MSI-H_msisensor,Soft Tissue / Bone Sarcoma,255,3,1.176,0.694
+TCGA32,MSI-H_msisensor,Thyroid,500,0,0.0,0.0
+TCGA32,MSI-H_msisensor,Melanoma,528,0,0.0,0.0
+TCGA32,MSI-H_msisensor,Non-Melanoma Skin,0,0,0.0,0.0
+TCGA32,MSI-H_msisensor,Salivary Gland,0,0,0.0,0.0
+TCGA32,MSI-H_msisensor,Head & Neck (Non-Salivary),523,6,1.147,1.389
+TCGA32,MSI-H_msisensor,Neuroendocrine,178,0,0.0,0.0
+TCGA32,MSI-H_msisensor,Cancer of Unknown Primary,0,0,0.0,0.0
+TCGA32,MSI-H_msisensor,Anal,0,0,0.0,0.0
+TCGA32,MSI-H_msisensor,Vulvar / Vaginal,0,0,0.0,0.0
+TCGA32,MSI-H_msisensor,Mesothelioma,87,1,1.149,0.231
+TCGA32,MSI-H_msisensor,Adrenocortical,92,4,4.348,0.926
+TCGA32,MSI-H_msisensor,Germ Cell Tumor,149,0,0.0,0.0
+TCGA32,MSI-H_msisensor,Neuroblastoma / PNS,0,0,0.0,0.0
+TCGA32,MSI-H_msisensor,Thymic,123,1,0.813,0.231
+TCGA32,MSI-H_msisensor,Other Rare / Unspecified Solid,0,0,0.0,0.0
+TCGA32,TMB-H_10,NSCLC,1053,365,34.663,27.526
+TCGA32,TMB-H_10,SCLC,0,0,0.0,0.0
+TCGA32,TMB-H_10,Colorectal,594,83,13.973,6.259
+TCGA32,TMB-H_10,Breast,1084,29,2.675,2.187
+TCGA32,TMB-H_10,Endometrial,586,188,32.082,14.178
+TCGA32,TMB-H_10,Ovarian,585,4,0.684,0.302
+TCGA32,TMB-H_10,Cervical,297,30,10.101,2.262
+TCGA32,TMB-H_10,Esophagogastric,622,108,17.363,8.145
+TCGA32,TMB-H_10,Small Intestine,0,0,0.0,0.0
+TCGA32,TMB-H_10,Pancreatic,184,1,0.543,0.075
+TCGA32,TMB-H_10,Hepatobiliary,408,10,2.451,0.754
+TCGA32,TMB-H_10,Bladder / Urothelial,411,107,26.034,8.069
+TCGA32,TMB-H_10,Prostate,494,4,0.81,0.302
+TCGA32,TMB-H_10,Renal,860,9,1.047,0.679
+TCGA32,TMB-H_10,CNS / Glioma,1106,15,1.356,1.131
+TCGA32,TMB-H_10,Soft Tissue / Bone Sarcoma,255,12,4.706,0.905
+TCGA32,TMB-H_10,Thyroid,500,2,0.4,0.151
+TCGA32,TMB-H_10,Melanoma,528,286,54.167,21.569
+TCGA32,TMB-H_10,Non-Melanoma Skin,0,0,0.0,0.0
+TCGA32,TMB-H_10,Salivary Gland,0,0,0.0,0.0
+TCGA32,TMB-H_10,Head & Neck (Non-Salivary),523,67,12.811,5.053
+TCGA32,TMB-H_10,Neuroendocrine,178,0,0.0,0.0
+TCGA32,TMB-H_10,Cancer of Unknown Primary,0,0,0.0,0.0
+TCGA32,TMB-H_10,Anal,0,0,0.0,0.0
+TCGA32,TMB-H_10,Vulvar / Vaginal,0,0,0.0,0.0
+TCGA32,TMB-H_10,Mesothelioma,87,0,0.0,0.0
+TCGA32,TMB-H_10,Adrenocortical,92,5,5.435,0.377
+TCGA32,TMB-H_10,Germ Cell Tumor,149,0,0.0,0.0
+TCGA32,TMB-H_10,Neuroblastoma / PNS,0,0,0.0,0.0
+TCGA32,TMB-H_10,Thymic,123,1,0.813,0.075
+TCGA32,TMB-H_10,Other Rare / Unspecified Solid,0,0,0.0,0.0
+TCGA32,TMB-H_13,NSCLC,1053,228,21.652,22.574
+TCGA32,TMB-H_13,SCLC,0,0,0.0,0.0
+TCGA32,TMB-H_13,Colorectal,594,80,13.468,7.921
+TCGA32,TMB-H_13,Breast,1084,22,2.03,2.178
+TCGA32,TMB-H_13,Endometrial,586,167,28.498,16.535
+TCGA32,TMB-H_13,Ovarian,585,3,0.513,0.297
+TCGA32,TMB-H_13,Cervical,297,20,6.734,1.98
+TCGA32,TMB-H_13,Esophagogastric,622,96,15.434,9.505
+TCGA32,TMB-H_13,Small Intestine,0,0,0.0,0.0
+TCGA32,TMB-H_13,Pancreatic,184,1,0.543,0.099
+TCGA32,TMB-H_13,Hepatobiliary,408,7,1.716,0.693
+TCGA32,TMB-H_13,Bladder / Urothelial,411,71,17.275,7.03
+TCGA32,TMB-H_13,Prostate,494,4,0.81,0.396
+TCGA32,TMB-H_13,Renal,860,7,0.814,0.693
+TCGA32,TMB-H_13,CNS / Glioma,1106,9,0.814,0.891
+TCGA32,TMB-H_13,Soft Tissue / Bone Sarcoma,255,7,2.745,0.693
+TCGA32,TMB-H_13,Thyroid,500,1,0.2,0.099
+TCGA32,TMB-H_13,Melanoma,528,244,46.212,24.158
+TCGA32,TMB-H_13,Non-Melanoma Skin,0,0,0.0,0.0
+TCGA32,TMB-H_13,Salivary Gland,0,0,0.0,0.0
+TCGA32,TMB-H_13,Head & Neck (Non-Salivary),523,38,7.266,3.762
+TCGA32,TMB-H_13,Neuroendocrine,178,0,0.0,0.0
+TCGA32,TMB-H_13,Cancer of Unknown Primary,0,0,0.0,0.0
+TCGA32,TMB-H_13,Anal,0,0,0.0,0.0
+TCGA32,TMB-H_13,Vulvar / Vaginal,0,0,0.0,0.0
+TCGA32,TMB-H_13,Mesothelioma,87,0,0.0,0.0
+TCGA32,TMB-H_13,Adrenocortical,92,4,4.348,0.396
+TCGA32,TMB-H_13,Germ Cell Tumor,149,0,0.0,0.0
+TCGA32,TMB-H_13,Neuroblastoma / PNS,0,0,0.0,0.0
+TCGA32,TMB-H_13,Thymic,123,1,0.813,0.099
+TCGA32,TMB-H_13,Other Rare / Unspecified Solid,0,0,0.0,0.0
+TCGA32,ERBB2_amp2,NSCLC,1053,21,1.994,5.801
+TCGA32,ERBB2_amp2,SCLC,0,0,0.0,0.0
+TCGA32,ERBB2_amp2,Colorectal,594,20,3.367,5.525
+TCGA32,ERBB2_amp2,Breast,1084,123,11.347,33.978
+TCGA32,ERBB2_amp2,Endometrial,586,32,5.461,8.84
+TCGA32,ERBB2_amp2,Ovarian,585,13,2.222,3.591
+TCGA32,ERBB2_amp2,Cervical,297,16,5.387,4.42
+TCGA32,ERBB2_amp2,Esophagogastric,622,86,13.826,23.757
+TCGA32,ERBB2_amp2,Small Intestine,0,0,0.0,0.0
+TCGA32,ERBB2_amp2,Pancreatic,184,9,4.891,2.486
+TCGA32,ERBB2_amp2,Hepatobiliary,408,3,0.735,0.829
+TCGA32,ERBB2_amp2,Bladder / Urothelial,411,22,5.353,6.077
+TCGA32,ERBB2_amp2,Prostate,494,2,0.405,0.552
+TCGA32,ERBB2_amp2,Renal,860,1,0.116,0.276
+TCGA32,ERBB2_amp2,CNS / Glioma,1106,0,0.0,0.0
+TCGA32,ERBB2_amp2,Soft Tissue / Bone Sarcoma,255,0,0.0,0.0
+TCGA32,ERBB2_amp2,Thyroid,500,1,0.2,0.276
+TCGA32,ERBB2_amp2,Melanoma,528,1,0.189,0.276
+TCGA32,ERBB2_amp2,Non-Melanoma Skin,0,0,0.0,0.0
+TCGA32,ERBB2_amp2,Salivary Gland,0,0,0.0,0.0
+TCGA32,ERBB2_amp2,Head & Neck (Non-Salivary),523,11,2.103,3.039
+TCGA32,ERBB2_amp2,Neuroendocrine,178,0,0.0,0.0
+TCGA32,ERBB2_amp2,Cancer of Unknown Primary,0,0,0.0,0.0
+TCGA32,ERBB2_amp2,Anal,0,0,0.0,0.0
+TCGA32,ERBB2_amp2,Vulvar / Vaginal,0,0,0.0,0.0
+TCGA32,ERBB2_amp2,Mesothelioma,87,0,0.0,0.0
+TCGA32,ERBB2_amp2,Adrenocortical,92,0,0.0,0.0
+TCGA32,ERBB2_amp2,Germ Cell Tumor,149,0,0.0,0.0
+TCGA32,ERBB2_amp2,Neuroblastoma / PNS,0,0,0.0,0.0
+TCGA32,ERBB2_amp2,Thymic,123,1,0.813,0.276
+TCGA32,ERBB2_amp2,Other Rare / Unspecified Solid,0,0,0.0,0.0
+TCGA32,NTRK_fusion,NSCLC,1053,1,0.095,2.857
+TCGA32,NTRK_fusion,SCLC,0,0,0.0,0.0
+TCGA32,NTRK_fusion,Colorectal,594,3,0.505,8.571
+TCGA32,NTRK_fusion,Breast,1084,2,0.185,5.714
+TCGA32,NTRK_fusion,Endometrial,586,0,0.0,0.0
+TCGA32,NTRK_fusion,Ovarian,585,0,0.0,0.0
+TCGA32,NTRK_fusion,Cervical,297,1,0.337,2.857
+TCGA32,NTRK_fusion,Esophagogastric,622,0,0.0,0.0
+TCGA32,NTRK_fusion,Small Intestine,0,0,0.0,0.0
+TCGA32,NTRK_fusion,Pancreatic,184,2,1.087,5.714
+TCGA32,NTRK_fusion,Hepatobiliary,408,0,0.0,0.0
+TCGA32,NTRK_fusion,Bladder / Urothelial,411,2,0.487,5.714
+TCGA32,NTRK_fusion,Prostate,494,0,0.0,0.0
+TCGA32,NTRK_fusion,Renal,860,0,0.0,0.0
+TCGA32,NTRK_fusion,CNS / Glioma,1106,6,0.542,17.143
+TCGA32,NTRK_fusion,Soft Tissue / Bone Sarcoma,255,3,1.176,8.571
+TCGA32,NTRK_fusion,Thyroid,500,12,2.4,34.286
+TCGA32,NTRK_fusion,Melanoma,528,1,0.189,2.857
+TCGA32,NTRK_fusion,Non-Melanoma Skin,0,0,0.0,0.0
+TCGA32,NTRK_fusion,Salivary Gland,0,0,0.0,0.0
+TCGA32,NTRK_fusion,Head & Neck (Non-Salivary),523,2,0.382,5.714
+TCGA32,NTRK_fusion,Neuroendocrine,178,0,0.0,0.0
+TCGA32,NTRK_fusion,Cancer of Unknown Primary,0,0,0.0,0.0
+TCGA32,NTRK_fusion,Anal,0,0,0.0,0.0
+TCGA32,NTRK_fusion,Vulvar / Vaginal,0,0,0.0,0.0
+TCGA32,NTRK_fusion,Mesothelioma,87,0,0.0,0.0
+TCGA32,NTRK_fusion,Adrenocortical,92,0,0.0,0.0
+TCGA32,NTRK_fusion,Germ Cell Tumor,149,0,0.0,0.0
+TCGA32,NTRK_fusion,Neuroblastoma / PNS,0,0,0.0,0.0
+TCGA32,NTRK_fusion,Thymic,123,0,0.0,0.0
+TCGA32,NTRK_fusion,Other Rare / Unspecified Solid,0,0,0.0,0.0
+TCGA32,BRAF_V600E,NSCLC,1053,9,0.855,1.765
+TCGA32,BRAF_V600E,SCLC,0,0,0.0,0.0
+TCGA32,BRAF_V600E,Colorectal,594,48,8.081,9.412
+TCGA32,BRAF_V600E,Breast,1084,0,0.0,0.0
+TCGA32,BRAF_V600E,Endometrial,586,0,0.0,0.0
+TCGA32,BRAF_V600E,Ovarian,585,0,0.0,0.0
+TCGA32,BRAF_V600E,Cervical,297,0,0.0,0.0
+TCGA32,BRAF_V600E,Esophagogastric,622,0,0.0,0.0
+TCGA32,BRAF_V600E,Small Intestine,0,0,0.0,0.0
+TCGA32,BRAF_V600E,Pancreatic,184,0,0.0,0.0
+TCGA32,BRAF_V600E,Hepatobiliary,408,1,0.245,0.196
+TCGA32,BRAF_V600E,Bladder / Urothelial,411,1,0.243,0.196
+TCGA32,BRAF_V600E,Prostate,494,0,0.0,0.0
+TCGA32,BRAF_V600E,Renal,860,2,0.233,0.392
+TCGA32,BRAF_V600E,CNS / Glioma,1106,6,0.542,1.176
+TCGA32,BRAF_V600E,Soft Tissue / Bone Sarcoma,255,0,0.0,0.0
+TCGA32,BRAF_V600E,Thyroid,500,284,56.8,55.686
+TCGA32,BRAF_V600E,Melanoma,528,158,29.924,30.98
+TCGA32,BRAF_V600E,Non-Melanoma Skin,0,0,0.0,0.0
+TCGA32,BRAF_V600E,Salivary Gland,0,0,0.0,0.0
+TCGA32,BRAF_V600E,Head & Neck (Non-Salivary),523,1,0.191,0.196
+TCGA32,BRAF_V600E,Neuroendocrine,178,0,0.0,0.0
+TCGA32,BRAF_V600E,Cancer of Unknown Primary,0,0,0.0,0.0
+TCGA32,BRAF_V600E,Anal,0,0,0.0,0.0
+TCGA32,BRAF_V600E,Vulvar / Vaginal,0,0,0.0,0.0
+TCGA32,BRAF_V600E,Mesothelioma,87,0,0.0,0.0
+TCGA32,BRAF_V600E,Adrenocortical,92,0,0.0,0.0
+TCGA32,BRAF_V600E,Germ Cell Tumor,149,0,0.0,0.0
+TCGA32,BRAF_V600E,Neuroblastoma / PNS,0,0,0.0,0.0
+TCGA32,BRAF_V600E,Thymic,123,0,0.0,0.0
+TCGA32,BRAF_V600E,Other Rare / Unspecified Solid,0,0,0.0,0.0
+TCGA32,RET_fusion,NSCLC,1053,2,0.19,5.263
+TCGA32,RET_fusion,SCLC,0,0,0.0,0.0
+TCGA32,RET_fusion,Colorectal,594,1,0.168,2.632
+TCGA32,RET_fusion,Breast,1084,1,0.092,2.632
+TCGA32,RET_fusion,Endometrial,586,0,0.0,0.0
+TCGA32,RET_fusion,Ovarian,585,1,0.171,2.632
+TCGA32,RET_fusion,Cervical,297,0,0.0,0.0
+TCGA32,RET_fusion,Esophagogastric,622,0,0.0,0.0
+TCGA32,RET_fusion,Small Intestine,0,0,0.0,0.0
+TCGA32,RET_fusion,Pancreatic,184,0,0.0,0.0
+TCGA32,RET_fusion,Hepatobiliary,408,0,0.0,0.0
+TCGA32,RET_fusion,Bladder / Urothelial,411,0,0.0,0.0
+TCGA32,RET_fusion,Prostate,494,0,0.0,0.0
+TCGA32,RET_fusion,Renal,860,0,0.0,0.0
+TCGA32,RET_fusion,CNS / Glioma,1106,0,0.0,0.0
+TCGA32,RET_fusion,Soft Tissue / Bone Sarcoma,255,0,0.0,0.0
+TCGA32,RET_fusion,Thyroid,500,33,6.6,86.842
+TCGA32,RET_fusion,Melanoma,528,0,0.0,0.0
+TCGA32,RET_fusion,Non-Melanoma Skin,0,0,0.0,0.0
+TCGA32,RET_fusion,Salivary Gland,0,0,0.0,0.0
+TCGA32,RET_fusion,Head & Neck (Non-Salivary),523,0,0.0,0.0
+TCGA32,RET_fusion,Neuroendocrine,178,0,0.0,0.0
+TCGA32,RET_fusion,Cancer of Unknown Primary,0,0,0.0,0.0
+TCGA32,RET_fusion,Anal,0,0,0.0,0.0
+TCGA32,RET_fusion,Vulvar / Vaginal,0,0,0.0,0.0
+TCGA32,RET_fusion,Mesothelioma,87,0,0.0,0.0
+TCGA32,RET_fusion,Adrenocortical,92,0,0.0,0.0
+TCGA32,RET_fusion,Germ Cell Tumor,149,0,0.0,0.0
+TCGA32,RET_fusion,Neuroblastoma / PNS,0,0,0.0,0.0
+TCGA32,RET_fusion,Thymic,123,0,0.0,0.0
+TCGA32,RET_fusion,Other Rare / Unspecified Solid,0,0,0.0,0.0
+TCGA32,NRG1_fusion,NSCLC,1053,3,0.285,21.429
+TCGA32,NRG1_fusion,SCLC,0,0,0.0,0.0
+TCGA32,NRG1_fusion,Colorectal,594,0,0.0,0.0
+TCGA32,NRG1_fusion,Breast,1084,1,0.092,7.143
+TCGA32,NRG1_fusion,Endometrial,586,1,0.171,7.143
+TCGA32,NRG1_fusion,Ovarian,585,1,0.171,7.143
+TCGA32,NRG1_fusion,Cervical,297,0,0.0,0.0
+TCGA32,NRG1_fusion,Esophagogastric,622,1,0.161,7.143
+TCGA32,NRG1_fusion,Small Intestine,0,0,0.0,0.0
+TCGA32,NRG1_fusion,Pancreatic,184,2,1.087,14.286
+TCGA32,NRG1_fusion,Hepatobiliary,408,1,0.245,7.143
+TCGA32,NRG1_fusion,Bladder / Urothelial,411,0,0.0,0.0
+TCGA32,NRG1_fusion,Prostate,494,1,0.202,7.143
+TCGA32,NRG1_fusion,Renal,860,1,0.116,7.143
+TCGA32,NRG1_fusion,CNS / Glioma,1106,0,0.0,0.0
+TCGA32,NRG1_fusion,Soft Tissue / Bone Sarcoma,255,0,0.0,0.0
+TCGA32,NRG1_fusion,Thyroid,500,0,0.0,0.0
+TCGA32,NRG1_fusion,Melanoma,528,0,0.0,0.0
+TCGA32,NRG1_fusion,Non-Melanoma Skin,0,0,0.0,0.0
+TCGA32,NRG1_fusion,Salivary Gland,0,0,0.0,0.0
+TCGA32,NRG1_fusion,Head & Neck (Non-Salivary),523,2,0.382,14.286
+TCGA32,NRG1_fusion,Neuroendocrine,178,0,0.0,0.0
+TCGA32,NRG1_fusion,Cancer of Unknown Primary,0,0,0.0,0.0
+TCGA32,NRG1_fusion,Anal,0,0,0.0,0.0
+TCGA32,NRG1_fusion,Vulvar / Vaginal,0,0,0.0,0.0
+TCGA32,NRG1_fusion,Mesothelioma,87,0,0.0,0.0
+TCGA32,NRG1_fusion,Adrenocortical,92,0,0.0,0.0
+TCGA32,NRG1_fusion,Germ Cell Tumor,149,0,0.0,0.0
+TCGA32,NRG1_fusion,Neuroblastoma / PNS,0,0,0.0,0.0
+TCGA32,NRG1_fusion,Thymic,123,0,0.0,0.0
+TCGA32,NRG1_fusion,Other Rare / Unspecified Solid,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,NSCLC,84,5,5.952,2.857
+PCAWG,ERBB2_amp2,SCLC,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Colorectal,52,4,7.692,2.286
+PCAWG,ERBB2_amp2,Breast,213,38,17.84,21.714
+PCAWG,ERBB2_amp2,Endometrial,44,8,18.182,4.571
+PCAWG,ERBB2_amp2,Ovarian,131,2,1.527,1.143
+PCAWG,ERBB2_amp2,Cervical,20,2,10.0,1.143
+PCAWG,ERBB2_amp2,Esophagogastric,165,37,22.424,21.143
+PCAWG,ERBB2_amp2,Small Intestine,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Pancreatic,390,37,9.487,21.143
+PCAWG,ERBB2_amp2,Hepatobiliary,358,8,2.235,4.571
+PCAWG,ERBB2_amp2,Bladder / Urothelial,23,3,13.043,1.714
+PCAWG,ERBB2_amp2,Prostate,275,1,0.364,0.571
+PCAWG,ERBB2_amp2,Renal,235,4,1.702,2.286
+PCAWG,ERBB2_amp2,CNS / Glioma,291,20,6.873,11.429
+PCAWG,ERBB2_amp2,Soft Tissue / Bone Sarcoma,95,0,0.0,0.0
+PCAWG,ERBB2_amp2,Thyroid,48,0,0.0,0.0
+PCAWG,ERBB2_amp2,Melanoma,107,4,3.738,2.286
+PCAWG,ERBB2_amp2,Non-Melanoma Skin,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Salivary Gland,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Head & Neck (Non-Salivary),56,2,3.571,1.143
+PCAWG,ERBB2_amp2,Neuroendocrine,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Cancer of Unknown Primary,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Anal,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Vulvar / Vaginal,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Mesothelioma,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Adrenocortical,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Germ Cell Tumor,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Neuroblastoma / PNS,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Thymic,0,0,0.0,0.0
+PCAWG,ERBB2_amp2,Other Rare / Unspecified Solid,75,0,0.0,0.0
+PCAWG,TMB-H_10,NSCLC,84,26,30.952,19.549
+PCAWG,TMB-H_10,SCLC,0,0,0.0,0.0
+PCAWG,TMB-H_10,Colorectal,52,10,19.231,7.519
+PCAWG,TMB-H_10,Breast,213,4,1.878,3.008
+PCAWG,TMB-H_10,Endometrial,44,5,11.364,3.759
+PCAWG,TMB-H_10,Ovarian,131,1,0.763,0.752
+PCAWG,TMB-H_10,Cervical,20,0,0.0,0.0
+PCAWG,TMB-H_10,Esophagogastric,165,8,4.848,6.015
+PCAWG,TMB-H_10,Small Intestine,0,0,0.0,0.0
+PCAWG,TMB-H_10,Pancreatic,390,1,0.256,0.752
+PCAWG,TMB-H_10,Hepatobiliary,358,4,1.117,3.008
+PCAWG,TMB-H_10,Bladder / Urothelial,23,5,21.739,3.759
+PCAWG,TMB-H_10,Prostate,275,0,0.0,0.0
+PCAWG,TMB-H_10,Renal,235,1,0.426,0.752
+PCAWG,TMB-H_10,CNS / Glioma,291,1,0.344,0.752
+PCAWG,TMB-H_10,Soft Tissue / Bone Sarcoma,95,0,0.0,0.0
+PCAWG,TMB-H_10,Thyroid,48,0,0.0,0.0
+PCAWG,TMB-H_10,Melanoma,107,62,57.944,46.617
+PCAWG,TMB-H_10,Non-Melanoma Skin,0,0,0.0,0.0
+PCAWG,TMB-H_10,Salivary Gland,0,0,0.0,0.0
+PCAWG,TMB-H_10,Head & Neck (Non-Salivary),56,5,8.929,3.759
+PCAWG,TMB-H_10,Neuroendocrine,0,0,0.0,0.0
+PCAWG,TMB-H_10,Cancer of Unknown Primary,0,0,0.0,0.0
+PCAWG,TMB-H_10,Anal,0,0,0.0,0.0
+PCAWG,TMB-H_10,Vulvar / Vaginal,0,0,0.0,0.0
+PCAWG,TMB-H_10,Mesothelioma,0,0,0.0,0.0
+PCAWG,TMB-H_10,Adrenocortical,0,0,0.0,0.0
+PCAWG,TMB-H_10,Germ Cell Tumor,0,0,0.0,0.0
+PCAWG,TMB-H_10,Neuroblastoma / PNS,0,0,0.0,0.0
+PCAWG,TMB-H_10,Thymic,0,0,0.0,0.0
+PCAWG,TMB-H_10,Other Rare / Unspecified Solid,75,0,0.0,0.0
+PCAWG,TMB-H_13,NSCLC,84,11,13.095,11.957
+PCAWG,TMB-H_13,SCLC,0,0,0.0,0.0
+PCAWG,TMB-H_13,Colorectal,52,9,17.308,9.783
+PCAWG,TMB-H_13,Breast,213,3,1.408,3.261
+PCAWG,TMB-H_13,Endometrial,44,3,6.818,3.261
+PCAWG,TMB-H_13,Ovarian,131,0,0.0,0.0
+PCAWG,TMB-H_13,Cervical,20,0,0.0,0.0
+PCAWG,TMB-H_13,Esophagogastric,165,6,3.636,6.522
+PCAWG,TMB-H_13,Small Intestine,0,0,0.0,0.0
+PCAWG,TMB-H_13,Pancreatic,390,1,0.256,1.087
+PCAWG,TMB-H_13,Hepatobiliary,358,2,0.559,2.174
+PCAWG,TMB-H_13,Bladder / Urothelial,23,3,13.043,3.261
+PCAWG,TMB-H_13,Prostate,275,0,0.0,0.0
+PCAWG,TMB-H_13,Renal,235,0,0.0,0.0
+PCAWG,TMB-H_13,CNS / Glioma,291,1,0.344,1.087
+PCAWG,TMB-H_13,Soft Tissue / Bone Sarcoma,95,0,0.0,0.0
+PCAWG,TMB-H_13,Thyroid,48,0,0.0,0.0
+PCAWG,TMB-H_13,Melanoma,107,50,46.729,54.348
+PCAWG,TMB-H_13,Non-Melanoma Skin,0,0,0.0,0.0
+PCAWG,TMB-H_13,Salivary Gland,0,0,0.0,0.0
+PCAWG,TMB-H_13,Head & Neck (Non-Salivary),56,3,5.357,3.261
+PCAWG,TMB-H_13,Neuroendocrine,0,0,0.0,0.0
+PCAWG,TMB-H_13,Cancer of Unknown Primary,0,0,0.0,0.0
+PCAWG,TMB-H_13,Anal,0,0,0.0,0.0
+PCAWG,TMB-H_13,Vulvar / Vaginal,0,0,0.0,0.0
+PCAWG,TMB-H_13,Mesothelioma,0,0,0.0,0.0
+PCAWG,TMB-H_13,Adrenocortical,0,0,0.0,0.0
+PCAWG,TMB-H_13,Germ Cell Tumor,0,0,0.0,0.0
+PCAWG,TMB-H_13,Neuroblastoma / PNS,0,0,0.0,0.0
+PCAWG,TMB-H_13,Thymic,0,0,0.0,0.0
+PCAWG,TMB-H_13,Other Rare / Unspecified Solid,75,0,0.0,0.0
+PCAWG,BRAF_V600E,NSCLC,84,0,0.0,0.0
+PCAWG,BRAF_V600E,SCLC,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Colorectal,52,1,1.923,2.174
+PCAWG,BRAF_V600E,Breast,213,0,0.0,0.0
+PCAWG,BRAF_V600E,Endometrial,44,0,0.0,0.0
+PCAWG,BRAF_V600E,Ovarian,131,0,0.0,0.0
+PCAWG,BRAF_V600E,Cervical,20,0,0.0,0.0
+PCAWG,BRAF_V600E,Esophagogastric,165,0,0.0,0.0
+PCAWG,BRAF_V600E,Small Intestine,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Pancreatic,390,0,0.0,0.0
+PCAWG,BRAF_V600E,Hepatobiliary,358,0,0.0,0.0
+PCAWG,BRAF_V600E,Bladder / Urothelial,23,0,0.0,0.0
+PCAWG,BRAF_V600E,Prostate,275,0,0.0,0.0
+PCAWG,BRAF_V600E,Renal,235,0,0.0,0.0
+PCAWG,BRAF_V600E,CNS / Glioma,291,3,1.031,6.522
+PCAWG,BRAF_V600E,Soft Tissue / Bone Sarcoma,95,0,0.0,0.0
+PCAWG,BRAF_V600E,Thyroid,48,10,20.833,21.739
+PCAWG,BRAF_V600E,Melanoma,107,32,29.907,69.565
+PCAWG,BRAF_V600E,Non-Melanoma Skin,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Salivary Gland,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Head & Neck (Non-Salivary),56,0,0.0,0.0
+PCAWG,BRAF_V600E,Neuroendocrine,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Cancer of Unknown Primary,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Anal,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Vulvar / Vaginal,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Mesothelioma,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Adrenocortical,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Germ Cell Tumor,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Neuroblastoma / PNS,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Thymic,0,0,0.0,0.0
+PCAWG,BRAF_V600E,Other Rare / Unspecified Solid,75,0,0.0,0.0
+POG570,BRAF_V600E,NSCLC,61,0,0.0,0.0
+POG570,BRAF_V600E,SCLC,2,0,0.0,0.0
+POG570,BRAF_V600E,Colorectal,79,5,6.329,55.556
+POG570,BRAF_V600E,Breast,148,0,0.0,0.0
+POG570,BRAF_V600E,Endometrial,15,0,0.0,0.0
+POG570,BRAF_V600E,Ovarian,28,1,3.571,11.111
+POG570,BRAF_V600E,Cervical,5,0,0.0,0.0
+POG570,BRAF_V600E,Esophagogastric,18,1,5.556,11.111
+POG570,BRAF_V600E,Small Intestine,1,0,0.0,0.0
+POG570,BRAF_V600E,Pancreatic,43,1,2.326,11.111
+POG570,BRAF_V600E,Hepatobiliary,15,0,0.0,0.0
+POG570,BRAF_V600E,Bladder / Urothelial,1,0,0.0,0.0
+POG570,BRAF_V600E,Prostate,3,0,0.0,0.0
+POG570,BRAF_V600E,Renal,5,0,0.0,0.0
+POG570,BRAF_V600E,CNS / Glioma,16,1,6.25,11.111
+POG570,BRAF_V600E,Soft Tissue / Bone Sarcoma,47,0,0.0,0.0
+POG570,BRAF_V600E,Thyroid,4,0,0.0,0.0
+POG570,BRAF_V600E,Melanoma,20,0,0.0,0.0
+POG570,BRAF_V600E,Non-Melanoma Skin,7,0,0.0,0.0
+POG570,BRAF_V600E,Salivary Gland,7,0,0.0,0.0
+POG570,BRAF_V600E,Head & Neck (Non-Salivary),5,0,0.0,0.0
+POG570,BRAF_V600E,Neuroendocrine,3,0,0.0,0.0
+POG570,BRAF_V600E,Cancer of Unknown Primary,1,0,0.0,0.0
+POG570,BRAF_V600E,Anal,6,0,0.0,0.0
+POG570,BRAF_V600E,Vulvar / Vaginal,2,0,0.0,0.0
+POG570,BRAF_V600E,Mesothelioma,6,0,0.0,0.0
+POG570,BRAF_V600E,Adrenocortical,4,0,0.0,0.0
+POG570,BRAF_V600E,Germ Cell Tumor,1,0,0.0,0.0
+POG570,BRAF_V600E,Neuroblastoma / PNS,0,0,0.0,0.0
+POG570,BRAF_V600E,Thymic,4,0,0.0,0.0
+POG570,BRAF_V600E,Other Rare / Unspecified Solid,2,0,0.0,0.0
+POG570,TMB-H_10,NSCLC,61,5,8.197,18.519
+POG570,TMB-H_10,SCLC,2,0,0.0,0.0
+POG570,TMB-H_10,Colorectal,79,2,2.532,7.407
+POG570,TMB-H_10,Breast,148,3,2.027,11.111
+POG570,TMB-H_10,Endometrial,15,2,13.333,7.407
+POG570,TMB-H_10,Ovarian,28,0,0.0,0.0
+POG570,TMB-H_10,Cervical,5,1,20.0,3.704
+POG570,TMB-H_10,Esophagogastric,18,1,5.556,3.704
+POG570,TMB-H_10,Small Intestine,1,0,0.0,0.0
+POG570,TMB-H_10,Pancreatic,43,1,2.326,3.704
+POG570,TMB-H_10,Hepatobiliary,15,0,0.0,0.0
+POG570,TMB-H_10,Bladder / Urothelial,1,0,0.0,0.0
+POG570,TMB-H_10,Prostate,3,0,0.0,0.0
+POG570,TMB-H_10,Renal,5,0,0.0,0.0
+POG570,TMB-H_10,CNS / Glioma,16,0,0.0,0.0
+POG570,TMB-H_10,Soft Tissue / Bone Sarcoma,47,1,2.128,3.704
+POG570,TMB-H_10,Thyroid,4,0,0.0,0.0
+POG570,TMB-H_10,Melanoma,20,7,35.0,25.926
+POG570,TMB-H_10,Non-Melanoma Skin,7,3,42.857,11.111
+POG570,TMB-H_10,Salivary Gland,7,0,0.0,0.0
+POG570,TMB-H_10,Head & Neck (Non-Salivary),5,0,0.0,0.0
+POG570,TMB-H_10,Neuroendocrine,3,0,0.0,0.0
+POG570,TMB-H_10,Cancer of Unknown Primary,1,0,0.0,0.0
+POG570,TMB-H_10,Anal,6,1,16.667,3.704
+POG570,TMB-H_10,Vulvar / Vaginal,2,0,0.0,0.0
+POG570,TMB-H_10,Mesothelioma,6,0,0.0,0.0
+POG570,TMB-H_10,Adrenocortical,4,0,0.0,0.0
+POG570,TMB-H_10,Germ Cell Tumor,1,0,0.0,0.0
+POG570,TMB-H_10,Neuroblastoma / PNS,0,0,0.0,0.0
+POG570,TMB-H_10,Thymic,4,0,0.0,0.0
+POG570,TMB-H_10,Other Rare / Unspecified Solid,2,0,0.0,0.0
+POG570,TMB-H_13,NSCLC,61,4,6.557,19.048
+POG570,TMB-H_13,SCLC,2,0,0.0,0.0
+POG570,TMB-H_13,Colorectal,79,2,2.532,9.524
+POG570,TMB-H_13,Breast,148,2,1.351,9.524
+POG570,TMB-H_13,Endometrial,15,2,13.333,9.524
+POG570,TMB-H_13,Ovarian,28,0,0.0,0.0
+POG570,TMB-H_13,Cervical,5,1,20.0,4.762
+POG570,TMB-H_13,Esophagogastric,18,1,5.556,4.762
+POG570,TMB-H_13,Small Intestine,1,0,0.0,0.0
+POG570,TMB-H_13,Pancreatic,43,0,0.0,0.0
+POG570,TMB-H_13,Hepatobiliary,15,0,0.0,0.0
+POG570,TMB-H_13,Bladder / Urothelial,1,0,0.0,0.0
+POG570,TMB-H_13,Prostate,3,0,0.0,0.0
+POG570,TMB-H_13,Renal,5,0,0.0,0.0
+POG570,TMB-H_13,CNS / Glioma,16,0,0.0,0.0
+POG570,TMB-H_13,Soft Tissue / Bone Sarcoma,47,1,2.128,4.762
+POG570,TMB-H_13,Thyroid,4,0,0.0,0.0
+POG570,TMB-H_13,Melanoma,20,6,30.0,28.571
+POG570,TMB-H_13,Non-Melanoma Skin,7,2,28.571,9.524
+POG570,TMB-H_13,Salivary Gland,7,0,0.0,0.0
+POG570,TMB-H_13,Head & Neck (Non-Salivary),5,0,0.0,0.0
+POG570,TMB-H_13,Neuroendocrine,3,0,0.0,0.0
+POG570,TMB-H_13,Cancer of Unknown Primary,1,0,0.0,0.0
+POG570,TMB-H_13,Anal,6,0,0.0,0.0
+POG570,TMB-H_13,Vulvar / Vaginal,2,0,0.0,0.0
+POG570,TMB-H_13,Mesothelioma,6,0,0.0,0.0
+POG570,TMB-H_13,Adrenocortical,4,0,0.0,0.0
+POG570,TMB-H_13,Germ Cell Tumor,1,0,0.0,0.0
+POG570,TMB-H_13,Neuroblastoma / PNS,0,0,0.0,0.0
+POG570,TMB-H_13,Thymic,4,0,0.0,0.0
+POG570,TMB-H_13,Other Rare / Unspecified Solid,2,0,0.0,0.0
+POG570,NTRK_fusion,NSCLC,61,0,0.0,0.0
+POG570,NTRK_fusion,SCLC,2,0,0.0,0.0
+POG570,NTRK_fusion,Colorectal,79,2,2.532,25.0
+POG570,NTRK_fusion,Breast,148,2,1.351,25.0
+POG570,NTRK_fusion,Endometrial,15,0,0.0,0.0
+POG570,NTRK_fusion,Ovarian,28,0,0.0,0.0
+POG570,NTRK_fusion,Cervical,5,0,0.0,0.0
+POG570,NTRK_fusion,Esophagogastric,18,1,5.556,12.5
+POG570,NTRK_fusion,Small Intestine,1,0,0.0,0.0
+POG570,NTRK_fusion,Pancreatic,43,0,0.0,0.0
+POG570,NTRK_fusion,Hepatobiliary,15,0,0.0,0.0
+POG570,NTRK_fusion,Bladder / Urothelial,1,0,0.0,0.0
+POG570,NTRK_fusion,Prostate,3,0,0.0,0.0
+POG570,NTRK_fusion,Renal,5,0,0.0,0.0
+POG570,NTRK_fusion,CNS / Glioma,16,0,0.0,0.0
+POG570,NTRK_fusion,Soft Tissue / Bone Sarcoma,47,3,6.383,37.5
+POG570,NTRK_fusion,Thyroid,4,0,0.0,0.0
+POG570,NTRK_fusion,Melanoma,20,0,0.0,0.0
+POG570,NTRK_fusion,Non-Melanoma Skin,7,0,0.0,0.0
+POG570,NTRK_fusion,Salivary Gland,7,0,0.0,0.0
+POG570,NTRK_fusion,Head & Neck (Non-Salivary),5,0,0.0,0.0
+POG570,NTRK_fusion,Neuroendocrine,3,0,0.0,0.0
+POG570,NTRK_fusion,Cancer of Unknown Primary,1,0,0.0,0.0
+POG570,NTRK_fusion,Anal,6,0,0.0,0.0
+POG570,NTRK_fusion,Vulvar / Vaginal,2,0,0.0,0.0
+POG570,NTRK_fusion,Mesothelioma,6,0,0.0,0.0
+POG570,NTRK_fusion,Adrenocortical,4,0,0.0,0.0
+POG570,NTRK_fusion,Germ Cell Tumor,1,0,0.0,0.0
+POG570,NTRK_fusion,Neuroblastoma / PNS,0,0,0.0,0.0
+POG570,NTRK_fusion,Thymic,4,0,0.0,0.0
+POG570,NTRK_fusion,Other Rare / Unspecified Solid,2,0,0.0,0.0
+POG570,MSI-H/dMMR,NSCLC,61,1,1.639,12.5
+POG570,MSI-H/dMMR,SCLC,2,0,0.0,0.0
+POG570,MSI-H/dMMR,Colorectal,79,1,1.266,12.5
+POG570,MSI-H/dMMR,Breast,148,0,0.0,0.0
+POG570,MSI-H/dMMR,Endometrial,15,2,13.333,25.0
+POG570,MSI-H/dMMR,Ovarian,28,1,3.571,12.5
+POG570,MSI-H/dMMR,Cervical,5,0,0.0,0.0
+POG570,MSI-H/dMMR,Esophagogastric,18,1,5.556,12.5
+POG570,MSI-H/dMMR,Small Intestine,1,0,0.0,0.0
+POG570,MSI-H/dMMR,Pancreatic,43,1,2.326,12.5
+POG570,MSI-H/dMMR,Hepatobiliary,15,0,0.0,0.0
+POG570,MSI-H/dMMR,Bladder / Urothelial,1,0,0.0,0.0
+POG570,MSI-H/dMMR,Prostate,3,0,0.0,0.0
+POG570,MSI-H/dMMR,Renal,5,0,0.0,0.0
+POG570,MSI-H/dMMR,CNS / Glioma,16,0,0.0,0.0
+POG570,MSI-H/dMMR,Soft Tissue / Bone Sarcoma,47,1,2.128,12.5
+POG570,MSI-H/dMMR,Thyroid,4,0,0.0,0.0
+POG570,MSI-H/dMMR,Melanoma,20,0,0.0,0.0
+POG570,MSI-H/dMMR,Non-Melanoma Skin,7,0,0.0,0.0
+POG570,MSI-H/dMMR,Salivary Gland,7,0,0.0,0.0
+POG570,MSI-H/dMMR,Head & Neck (Non-Salivary),5,0,0.0,0.0
+POG570,MSI-H/dMMR,Neuroendocrine,3,0,0.0,0.0
+POG570,MSI-H/dMMR,Cancer of Unknown Primary,1,0,0.0,0.0
+POG570,MSI-H/dMMR,Anal,6,0,0.0,0.0
+POG570,MSI-H/dMMR,Vulvar / Vaginal,2,0,0.0,0.0
+POG570,MSI-H/dMMR,Mesothelioma,6,0,0.0,0.0
+POG570,MSI-H/dMMR,Adrenocortical,4,0,0.0,0.0
+POG570,MSI-H/dMMR,Germ Cell Tumor,1,0,0.0,0.0
+POG570,MSI-H/dMMR,Neuroblastoma / PNS,0,0,0.0,0.0
+POG570,MSI-H/dMMR,Thymic,4,0,0.0,0.0
+POG570,MSI-H/dMMR,Other Rare / Unspecified Solid,2,0,0.0,0.0
+POG570,ERBB2_amp2,NSCLC,61,2,3.279,9.091
+POG570,ERBB2_amp2,SCLC,2,0,0.0,0.0
+POG570,ERBB2_amp2,Colorectal,79,2,2.532,9.091
+POG570,ERBB2_amp2,Breast,148,11,7.432,50.0
+POG570,ERBB2_amp2,Endometrial,15,0,0.0,0.0
+POG570,ERBB2_amp2,Ovarian,28,3,10.714,13.636
+POG570,ERBB2_amp2,Cervical,5,0,0.0,0.0
+POG570,ERBB2_amp2,Esophagogastric,18,1,5.556,4.545
+POG570,ERBB2_amp2,Small Intestine,1,0,0.0,0.0
+POG570,ERBB2_amp2,Pancreatic,43,0,0.0,0.0
+POG570,ERBB2_amp2,Hepatobiliary,15,1,6.667,4.545
+POG570,ERBB2_amp2,Bladder / Urothelial,1,1,100.0,4.545
+POG570,ERBB2_amp2,Prostate,3,0,0.0,0.0
+POG570,ERBB2_amp2,Renal,5,0,0.0,0.0
+POG570,ERBB2_amp2,CNS / Glioma,16,0,0.0,0.0
+POG570,ERBB2_amp2,Soft Tissue / Bone Sarcoma,47,0,0.0,0.0
+POG570,ERBB2_amp2,Thyroid,4,0,0.0,0.0
+POG570,ERBB2_amp2,Melanoma,20,0,0.0,0.0
+POG570,ERBB2_amp2,Non-Melanoma Skin,7,0,0.0,0.0
+POG570,ERBB2_amp2,Salivary Gland,7,0,0.0,0.0
+POG570,ERBB2_amp2,Head & Neck (Non-Salivary),5,0,0.0,0.0
+POG570,ERBB2_amp2,Neuroendocrine,3,0,0.0,0.0
+POG570,ERBB2_amp2,Cancer of Unknown Primary,1,0,0.0,0.0
+POG570,ERBB2_amp2,Anal,6,0,0.0,0.0
+POG570,ERBB2_amp2,Vulvar / Vaginal,2,1,50.0,4.545
+POG570,ERBB2_amp2,Mesothelioma,6,0,0.0,0.0
+POG570,ERBB2_amp2,Adrenocortical,4,0,0.0,0.0
+POG570,ERBB2_amp2,Germ Cell Tumor,1,0,0.0,0.0
+POG570,ERBB2_amp2,Neuroblastoma / PNS,0,0,0.0,0.0
+POG570,ERBB2_amp2,Thymic,4,0,0.0,0.0
+POG570,ERBB2_amp2,Other Rare / Unspecified Solid,2,0,0.0,0.0
+POG570,NRG1_fusion,NSCLC,61,1,1.639,12.5
+POG570,NRG1_fusion,SCLC,2,0,0.0,0.0
+POG570,NRG1_fusion,Colorectal,79,1,1.266,12.5
+POG570,NRG1_fusion,Breast,148,3,2.027,37.5
+POG570,NRG1_fusion,Endometrial,15,0,0.0,0.0
+POG570,NRG1_fusion,Ovarian,28,0,0.0,0.0
+POG570,NRG1_fusion,Cervical,5,0,0.0,0.0
+POG570,NRG1_fusion,Esophagogastric,18,0,0.0,0.0
+POG570,NRG1_fusion,Small Intestine,1,0,0.0,0.0
+POG570,NRG1_fusion,Pancreatic,43,2,4.651,25.0
+POG570,NRG1_fusion,Hepatobiliary,15,1,6.667,12.5
+POG570,NRG1_fusion,Bladder / Urothelial,1,0,0.0,0.0
+POG570,NRG1_fusion,Prostate,3,0,0.0,0.0
+POG570,NRG1_fusion,Renal,5,0,0.0,0.0
+POG570,NRG1_fusion,CNS / Glioma,16,0,0.0,0.0
+POG570,NRG1_fusion,Soft Tissue / Bone Sarcoma,47,0,0.0,0.0
+POG570,NRG1_fusion,Thyroid,4,0,0.0,0.0
+POG570,NRG1_fusion,Melanoma,20,0,0.0,0.0
+POG570,NRG1_fusion,Non-Melanoma Skin,7,0,0.0,0.0
+POG570,NRG1_fusion,Salivary Gland,7,0,0.0,0.0
+POG570,NRG1_fusion,Head & Neck (Non-Salivary),5,0,0.0,0.0
+POG570,NRG1_fusion,Neuroendocrine,3,0,0.0,0.0
+POG570,NRG1_fusion,Cancer of Unknown Primary,1,0,0.0,0.0
+POG570,NRG1_fusion,Anal,6,0,0.0,0.0
+POG570,NRG1_fusion,Vulvar / Vaginal,2,0,0.0,0.0
+POG570,NRG1_fusion,Mesothelioma,6,0,0.0,0.0
+POG570,NRG1_fusion,Adrenocortical,4,0,0.0,0.0
+POG570,NRG1_fusion,Germ Cell Tumor,1,0,0.0,0.0
+POG570,NRG1_fusion,Neuroblastoma / PNS,0,0,0.0,0.0
+POG570,NRG1_fusion,Thymic,4,0,0.0,0.0
+POG570,NRG1_fusion,Other Rare / Unspecified Solid,2,0,0.0,0.0
+POG570,RET_fusion,NSCLC,61,2,3.279,50.0
+POG570,RET_fusion,SCLC,2,0,0.0,0.0
+POG570,RET_fusion,Colorectal,79,0,0.0,0.0
+POG570,RET_fusion,Breast,148,1,0.676,25.0
+POG570,RET_fusion,Endometrial,15,0,0.0,0.0
+POG570,RET_fusion,Ovarian,28,0,0.0,0.0
+POG570,RET_fusion,Cervical,5,0,0.0,0.0
+POG570,RET_fusion,Esophagogastric,18,0,0.0,0.0
+POG570,RET_fusion,Small Intestine,1,0,0.0,0.0
+POG570,RET_fusion,Pancreatic,43,0,0.0,0.0
+POG570,RET_fusion,Hepatobiliary,15,1,6.667,25.0
+POG570,RET_fusion,Bladder / Urothelial,1,0,0.0,0.0
+POG570,RET_fusion,Prostate,3,0,0.0,0.0
+POG570,RET_fusion,Renal,5,0,0.0,0.0
+POG570,RET_fusion,CNS / Glioma,16,0,0.0,0.0
+POG570,RET_fusion,Soft Tissue / Bone Sarcoma,47,0,0.0,0.0
+POG570,RET_fusion,Thyroid,4,0,0.0,0.0
+POG570,RET_fusion,Melanoma,20,0,0.0,0.0
+POG570,RET_fusion,Non-Melanoma Skin,7,0,0.0,0.0
+POG570,RET_fusion,Salivary Gland,7,0,0.0,0.0
+POG570,RET_fusion,Head & Neck (Non-Salivary),5,0,0.0,0.0
+POG570,RET_fusion,Neuroendocrine,3,0,0.0,0.0
+POG570,RET_fusion,Cancer of Unknown Primary,1,0,0.0,0.0
+POG570,RET_fusion,Anal,6,0,0.0,0.0
+POG570,RET_fusion,Vulvar / Vaginal,2,0,0.0,0.0
+POG570,RET_fusion,Mesothelioma,6,0,0.0,0.0
+POG570,RET_fusion,Adrenocortical,4,0,0.0,0.0
+POG570,RET_fusion,Germ Cell Tumor,1,0,0.0,0.0
+POG570,RET_fusion,Neuroblastoma / PNS,0,0,0.0,0.0
+POG570,RET_fusion,Thymic,4,0,0.0,0.0
+POG570,RET_fusion,Other Rare / Unspecified Solid,2,0,0.0,0.0

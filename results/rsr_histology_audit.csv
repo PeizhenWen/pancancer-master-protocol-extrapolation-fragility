@@ -1,0 +1,800 @@
+program_id,drug_label,cohort_id,canonical_histology,trial_n,trial_r,trial_orr_pct,w_trial,genomic_pos_n,w_genomic,rsr,crude_orr_pct,novel_crude_orr_pct
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,SCLC,6,2,33.33,0.012371134020618556,5,0.003946329913180742,3.135,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Colorectal,124,42,33.87,0.2556701030927835,565,0.44593528018942385,0.573,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Breast,13,1,7.69,0.026804123711340205,11,0.008681925808997633,3.087,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Endometrial,94,47,50.0,0.19381443298969073,364,0.287292817679558,0.675,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Ovarian,25,8,32.0,0.05154639175257732,21,0.016574585635359115,3.11,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Cervical,11,1,9.09,0.02268041237113402,4,0.0031570639305445935,7.184,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Esophagogastric,51,20,39.22,0.10515463917525773,104,0.08208366219415943,1.281,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Small Intestine,27,16,59.26,0.05567010309278351,6,0.004735595895816891,11.756,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Pancreatic,22,4,18.18,0.04536082474226804,14,0.011049723756906077,4.105,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Hepatobiliary,22,9,40.91,0.04536082474226804,17,0.013417521704814523,3.381,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Prostate,8,1,12.5,0.016494845360824743,64,0.050513022888713496,0.327,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Renal,4,1,25.0,0.008247422680412371,3,0.0023677979479084454,3.483,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,CNS / Glioma,27,1,3.7,0.05567010309278351,9,0.007103393843725336,7.837,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Soft Tissue / Bone Sarcoma,14,3,21.43,0.0288659793814433,8,0.006314127861089187,4.572,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Thyroid,7,1,14.29,0.01443298969072165,11,0.008681925808997633,1.662,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Non-Melanoma Skin,0,0,0.0,0.0,14,0.011049723756906077,0.0,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Salivary Gland,5,2,40.0,0.010309278350515464,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Neuroendocrine,11,1,9.09,0.02268041237113402,2,0.0015785319652722968,14.368,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Cancer of Unknown Primary,0,0,0.0,0.0,35,0.027624309392265192,0.0,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Anal,0,0,0.0,0.0,1,0.0007892659826361484,0.0,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Mesothelioma,7,0,0.0,0.01443298969072165,3,0.0023677979479084454,6.096,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Adrenocortical,7,1,14.29,0.01443298969072165,1,0.0007892659826361484,18.287,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Germ Cell Tumor,0,0,0.0,0.0,3,0.0023677979479084454,0.0,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Thymic,0,0,0.0,0.0,1,0.0007892659826361484,0.0,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),MSK50K,Other Rare / Unspecified Solid,0,0,0.0,0.0,1,0.0007892659826361484,0.0,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,SCLC,6,2,33.33,0.012371134020618556,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Colorectal,124,42,33.87,0.2556701030927835,89,0.22305764411027568,1.146,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Breast,13,1,7.69,0.026804123711340205,16,0.040100250626566414,0.668,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Endometrial,94,47,50.0,0.19381443298969073,170,0.42606516290726815,0.455,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Ovarian,25,8,32.0,0.05154639175257732,7,0.017543859649122806,2.938,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Cervical,11,1,9.09,0.02268041237113402,8,0.020050125313283207,1.131,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Esophagogastric,51,20,39.22,0.10515463917525773,86,0.21553884711779447,0.488,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Small Intestine,27,16,59.26,0.05567010309278351,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Pancreatic,22,4,18.18,0.04536082474226804,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Hepatobiliary,22,9,40.91,0.04536082474226804,3,0.007518796992481203,6.033,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Prostate,8,1,12.5,0.016494845360824743,3,0.007518796992481203,2.194,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Renal,4,1,25.0,0.008247422680412371,5,0.012531328320802004,0.658,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,CNS / Glioma,27,1,3.7,0.05567010309278351,3,0.007518796992481203,7.404,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Soft Tissue / Bone Sarcoma,14,3,21.43,0.0288659793814433,2,0.005012531328320802,5.759,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Thyroid,7,1,14.29,0.01443298969072165,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Salivary Gland,5,2,40.0,0.010309278350515464,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Neuroendocrine,11,1,9.09,0.02268041237113402,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Cancer of Unknown Primary,0,0,0.0,0.0,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Anal,0,0,0.0,0.0,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Mesothelioma,7,0,0.0,0.01443298969072165,2,0.005012531328320802,2.879,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Adrenocortical,7,1,14.29,0.01443298969072165,4,0.010025062656641603,1.44,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Thymic,0,0,0.0,0.0,1,0.002506265664160401,0.0,33.4012,33.1959
+pembro_msih,Pembrolizumab (MSI-H/dMMR),TCGA32,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,33.4012,33.1959
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,SCLC,25,9,36.0,0.13227513227513227,92,0.03202227636616777,4.131,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Colorectal,10,1,10.0,0.05291005291005291,744,0.25896275670031327,0.204,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Breast,18,7,38.89,0.09523809523809523,272,0.09467455621301775,1.006,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Endometrial,19,10,52.63,0.10052910052910052,649,0.22589627567003132,0.445,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Ovarian,0,0,0.0,0.0,42,0.01461886529759833,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Cervical,28,11,39.29,0.14814814814814814,28,0.009745910198398886,15.201,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Esophagogastric,6,2,33.33,0.031746031746031744,166,0.05777932474765054,0.549,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Small Intestine,0,0,0.0,0.0,12,0.004176818656456666,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Pancreatic,0,0,0.0,0.0,39,0.013574660633484163,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Hepatobiliary,8,2,25.0,0.042328042328042326,54,0.018795683954054995,2.252,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Prostate,0,0,0.0,0.0,100,0.03480682213713888,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Renal,0,0,0.0,0.0,11,0.0038287504350852765,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,CNS / Glioma,0,0,0.0,0.0,97,0.03376261747302471,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Soft Tissue / Bone Sarcoma,8,2,25.0,0.042328042328042326,63,0.021928297946397494,1.93,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Thyroid,0,0,0.0,0.0,17,0.005917159763313609,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Non-Melanoma Skin,14,7,50.0,0.07407407407407407,186,0.06474068917507832,1.144,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Salivary Gland,5,3,60.0,0.026455026455026454,11,0.0038287504350852765,6.91,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Neuroendocrine,17,8,47.06,0.08994708994708994,5,0.001740341106856944,51.684,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Cancer of Unknown Primary,5,2,40.0,0.026455026455026454,232,0.0807518273581622,0.328,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Anal,11,2,18.18,0.0582010582010582,18,0.006265227984684998,9.29,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Vulvar / Vaginal,15,5,33.33,0.07936507936507936,4,0.0013922728854855553,57.004,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Mesothelioma,0,0,0.0,0.0,6,0.002088409328228333,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Adrenocortical,0,0,0.0,0.0,10,0.003480682213713888,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Germ Cell Tumor,0,0,0.0,0.0,4,0.0013922728854855553,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Neuroblastoma / PNS,0,0,0.0,0.0,1,0.0003480682213713888,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Thymic,0,0,0.0,0.0,1,0.0003480682213713888,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),MSK50K,Other Rare / Unspecified Solid,0,0,0.0,0.0,9,0.003132613992342499,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,SCLC,25,9,36.0,0.13227513227513227,0,0.0,,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Colorectal,10,1,10.0,0.05291005291005291,80,0.1864801864801865,0.284,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Breast,18,7,38.89,0.09523809523809523,22,0.05128205128205128,1.857,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Endometrial,19,10,52.63,0.10052910052910052,167,0.38927738927738925,0.258,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Ovarian,0,0,0.0,0.0,3,0.006993006993006993,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Cervical,28,11,39.29,0.14814814814814814,20,0.046620046620046623,3.178,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Esophagogastric,6,2,33.33,0.031746031746031744,96,0.22377622377622378,0.142,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Small Intestine,0,0,0.0,0.0,0,0.0,,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Pancreatic,0,0,0.0,0.0,1,0.002331002331002331,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Hepatobiliary,8,2,25.0,0.042328042328042326,7,0.016317016317016316,2.594,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Prostate,0,0,0.0,0.0,4,0.009324009324009324,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Renal,0,0,0.0,0.0,7,0.016317016317016316,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,CNS / Glioma,0,0,0.0,0.0,9,0.02097902097902098,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Soft Tissue / Bone Sarcoma,8,2,25.0,0.042328042328042326,7,0.016317016317016316,2.594,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Thyroid,0,0,0.0,0.0,1,0.002331002331002331,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Non-Melanoma Skin,14,7,50.0,0.07407407407407407,0,0.0,,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Salivary Gland,5,3,60.0,0.026455026455026454,0,0.0,,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Neuroendocrine,17,8,47.06,0.08994708994708994,0,0.0,,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Cancer of Unknown Primary,5,2,40.0,0.026455026455026454,0,0.0,,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Anal,11,2,18.18,0.0582010582010582,0,0.0,,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Vulvar / Vaginal,15,5,33.33,0.07936507936507936,0,0.0,,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Mesothelioma,0,0,0.0,0.0,0,0.0,,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Adrenocortical,0,0,0.0,0.0,4,0.009324009324009324,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Thymic,0,0,0.0,0.0,1,0.002331002331002331,0.0,37.1859,37.5661
+pembro_tmbh,Pembrolizumab (TMB-H ≥13),TCGA32,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,37.1859,37.5661
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,NSCLC,0,0,0.0,0.0,21,0.021450459652706845,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,SCLC,0,0,0.0,0.0,5,0.005107252298263534,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Colorectal,69,25,36.23,0.6571428571428571,565,0.5771195097037793,1.139,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Breast,1,1,100.0,0.009523809523809525,11,0.011235955056179775,0.848,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Ovarian,2,1,50.0,0.01904761904761905,21,0.021450459652706845,0.888,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Cervical,0,0,0.0,0.0,4,0.0040858018386108275,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Esophagogastric,9,3,33.33,0.08571428571428572,104,0.1062308478038815,0.807,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Small Intestine,12,4,33.33,0.11428571428571428,6,0.006128702757916241,18.648,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Pancreatic,4,0,0.0,0.0380952380952381,14,0.014300306435137897,2.664,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Hepatobiliary,4,3,75.0,0.0380952380952381,17,0.017364657814096015,2.194,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Bladder / Urothelial,0,0,0.0,0.0,49,0.05005107252298264,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Prostate,0,0,0.0,0.0,64,0.06537282941777324,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Renal,1,0,0.0,0.009523809523809525,3,0.0030643513789581204,3.108,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,CNS / Glioma,0,0,0.0,0.0,9,0.009193054136874362,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Soft Tissue / Bone Sarcoma,0,0,0.0,0.0,8,0.008171603677221655,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Thyroid,0,0,0.0,0.0,11,0.011235955056179775,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Melanoma,0,0,0.0,0.0,1,0.0010214504596527069,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Non-Melanoma Skin,0,0,0.0,0.0,14,0.014300306435137897,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Salivary Gland,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Head & Neck (Non-Salivary),0,0,0.0,0.0,5,0.005107252298263534,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Neuroendocrine,0,0,0.0,0.0,2,0.0020429009193054137,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Cancer of Unknown Primary,1,1,100.0,0.009523809523809525,35,0.03575076608784474,0.266,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Anal,0,0,0.0,0.0,1,0.0010214504596527069,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Mesothelioma,1,1,100.0,0.009523809523809525,3,0.0030643513789581204,3.108,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Adrenocortical,1,1,100.0,0.009523809523809525,1,0.0010214504596527069,9.324,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Germ Cell Tumor,0,0,0.0,0.0,3,0.0030643513789581204,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Thymic,0,0,0.0,0.0,1,0.0010214504596527069,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),MSK50K,Other Rare / Unspecified Solid,0,0,0.0,0.0,1,0.0010214504596527069,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,NSCLC,0,0,0.0,0.0,6,0.024793388429752067,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,SCLC,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Colorectal,69,25,36.23,0.6571428571428571,89,0.3677685950413223,1.787,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Breast,1,1,100.0,0.009523809523809525,16,0.06611570247933884,0.144,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Ovarian,2,1,50.0,0.01904761904761905,7,0.028925619834710745,0.659,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Cervical,0,0,0.0,0.0,8,0.03305785123966942,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Esophagogastric,9,3,33.33,0.08571428571428572,86,0.35537190082644626,0.241,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Small Intestine,12,4,33.33,0.11428571428571428,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Pancreatic,4,0,0.0,0.0380952380952381,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Hepatobiliary,4,3,75.0,0.0380952380952381,3,0.012396694214876033,3.073,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Bladder / Urothelial,0,0,0.0,0.0,3,0.012396694214876033,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Prostate,0,0,0.0,0.0,3,0.012396694214876033,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Renal,1,0,0.0,0.009523809523809525,5,0.02066115702479339,0.461,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,CNS / Glioma,0,0,0.0,0.0,3,0.012396694214876033,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Soft Tissue / Bone Sarcoma,0,0,0.0,0.0,2,0.008264462809917356,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Thyroid,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Melanoma,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Salivary Gland,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Head & Neck (Non-Salivary),0,0,0.0,0.0,4,0.01652892561983471,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Neuroendocrine,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Cancer of Unknown Primary,1,1,100.0,0.009523809523809525,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Anal,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Mesothelioma,1,1,100.0,0.009523809523809525,2,0.008264462809917356,1.152,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Adrenocortical,1,1,100.0,0.009523809523809525,4,0.01652892561983471,0.576,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Thymic,0,0,0.0,0.0,1,0.004132231404958678,0.0,41.6268,38.6792
+dostar_dmmr,Dostarlimab (dMMR),TCGA32,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,41.6268,38.6792
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,NSCLC,30,21,70.0,0.08849557522123894,11,0.051643192488262914,1.714,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,SCLC,0,0,0.0,0.0,1,0.004694835680751174,0.0,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Colorectal,25,11,44.0,0.07374631268436578,18,0.08450704225352113,0.873,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Breast,14,8,57.14,0.04129793510324484,31,0.14553990610328638,0.284,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Endometrial,1,0,0.0,0.0029498525073746312,7,0.03286384976525822,0.09,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Ovarian,0,0,0.0,0.0,6,0.028169014084507043,0.0,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Cervical,1,0,0.0,0.0029498525073746312,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Esophagogastric,4,0,0.0,0.011799410029498525,14,0.06572769953051644,0.18,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Small Intestine,1,0,0.0,0.0029498525073746312,2,0.009389671361502348,0.314,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Pancreatic,7,1,14.29,0.02064896755162242,13,0.06103286384976526,0.338,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Hepatobiliary,5,0,0.0,0.014749262536873156,7,0.03286384976525822,0.449,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Bladder / Urothelial,1,0,0.0,0.0029498525073746312,8,0.03755868544600939,0.079,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Prostate,2,0,0.0,0.0058997050147492625,8,0.03755868544600939,0.157,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Renal,2,2,100.0,0.0058997050147492625,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,CNS / Glioma,49,13,26.53,0.14454277286135694,11,0.051643192488262914,2.799,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Soft Tissue / Bone Sarcoma,127,100,78.74,0.3746312684365782,25,0.11737089201877934,3.192,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Thyroid,30,19,63.33,0.08849557522123894,16,0.07511737089201878,1.178,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Melanoma,11,5,45.45,0.032448377581120944,6,0.028169014084507043,1.152,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Salivary Gland,25,21,84.0,0.07374631268436578,22,0.10328638497652583,0.714,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Head & Neck (Non-Salivary),1,1,100.0,0.0029498525073746312,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Neuroendocrine,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Cancer of Unknown Primary,2,2,100.0,0.0058997050147492625,4,0.018779342723004695,0.314,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Anal,0,0,0.0,0.0,1,0.004694835680751174,0.0,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Mesothelioma,0,0,0.0,0.0,2,0.009389671361502348,0.0,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Adrenocortical,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Thymic,1,0,0.0,0.0029498525073746312,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),MSK50K,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,NSCLC,30,21,70.0,0.08849557522123894,1,0.02857142857142857,3.097,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,SCLC,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Colorectal,25,11,44.0,0.07374631268436578,3,0.08571428571428572,0.86,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Breast,14,8,57.14,0.04129793510324484,2,0.05714285714285714,0.723,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Endometrial,1,0,0.0,0.0029498525073746312,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Ovarian,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Cervical,1,0,0.0,0.0029498525073746312,1,0.02857142857142857,0.103,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Esophagogastric,4,0,0.0,0.011799410029498525,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Small Intestine,1,0,0.0,0.0029498525073746312,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Pancreatic,7,1,14.29,0.02064896755162242,2,0.05714285714285714,0.361,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Hepatobiliary,5,0,0.0,0.014749262536873156,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Bladder / Urothelial,1,0,0.0,0.0029498525073746312,2,0.05714285714285714,0.052,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Prostate,2,0,0.0,0.0058997050147492625,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Renal,2,2,100.0,0.0058997050147492625,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,CNS / Glioma,49,13,26.53,0.14454277286135694,6,0.17142857142857143,0.843,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Soft Tissue / Bone Sarcoma,127,100,78.74,0.3746312684365782,3,0.08571428571428572,4.371,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Thyroid,30,19,63.33,0.08849557522123894,12,0.34285714285714286,0.258,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Melanoma,11,5,45.45,0.032448377581120944,1,0.02857142857142857,1.136,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Salivary Gland,25,21,84.0,0.07374631268436578,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Head & Neck (Non-Salivary),1,1,100.0,0.0029498525073746312,2,0.05714285714285714,0.052,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Neuroendocrine,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Cancer of Unknown Primary,2,2,100.0,0.0058997050147492625,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Anal,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Mesothelioma,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Adrenocortical,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Thymic,1,0,0.0,0.0029498525073746312,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),TCGA32,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,NSCLC,30,21,70.0,0.08849557522123894,11,0.12790697674418605,0.692,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,SCLC,0,0,0.0,0.0,4,0.046511627906976744,0.0,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Colorectal,25,11,44.0,0.07374631268436578,10,0.11627906976744186,0.634,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Breast,14,8,57.14,0.04129793510324484,3,0.03488372093023256,1.184,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Endometrial,1,0,0.0,0.0029498525073746312,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Ovarian,0,0,0.0,0.0,3,0.03488372093023256,0.0,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Cervical,1,0,0.0,0.0029498525073746312,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Esophagogastric,4,0,0.0,0.011799410029498525,13,0.1511627906976744,0.078,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Small Intestine,1,0,0.0,0.0029498525073746312,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Pancreatic,7,1,14.29,0.02064896755162242,2,0.023255813953488372,0.888,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Hepatobiliary,5,0,0.0,0.014749262536873156,11,0.12790697674418605,0.115,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Bladder / Urothelial,1,0,0.0,0.0029498525073746312,1,0.011627906976744186,0.254,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Prostate,2,0,0.0,0.0058997050147492625,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Renal,2,2,100.0,0.0058997050147492625,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,CNS / Glioma,49,13,26.53,0.14454277286135694,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Soft Tissue / Bone Sarcoma,127,100,78.74,0.3746312684365782,24,0.27906976744186046,1.342,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Thyroid,30,19,63.33,0.08849557522123894,1,0.011627906976744186,7.611,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Melanoma,11,5,45.45,0.032448377581120944,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Salivary Gland,25,21,84.0,0.07374631268436578,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Head & Neck (Non-Salivary),1,1,100.0,0.0029498525073746312,2,0.023255813953488372,0.127,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Neuroendocrine,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Cancer of Unknown Primary,2,2,100.0,0.0058997050147492625,1,0.011627906976744186,0.507,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Anal,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Mesothelioma,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Adrenocortical,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Thymic,1,0,0.0,0.0029498525073746312,0,0.0,,60.177,60.177
+laro_ntrk,Larotrectinib (NTRK fusion),OrigiMed,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,60.177,60.177
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,NSCLC,10,6,60.0,0.19230769230769232,11,0.051643192488262914,3.724,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,SCLC,0,0,0.0,0.0,1,0.004694835680751174,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Colorectal,4,1,25.0,0.07692307692307693,18,0.08450704225352113,0.91,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Breast,6,5,83.33,0.11538461538461539,31,0.14553990610328638,0.793,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Endometrial,0,0,0.0,0.0,7,0.03286384976525822,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Ovarian,0,0,0.0,0.0,6,0.028169014084507043,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Cervical,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Esophagogastric,0,0,0.0,0.0,14,0.06572769953051644,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Small Intestine,0,0,0.0,0.0,2,0.009389671361502348,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Pancreatic,3,2,66.67,0.057692307692307696,13,0.06103286384976526,0.945,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Hepatobiliary,1,1,100.0,0.019230769230769232,7,0.03286384976525822,0.585,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Bladder / Urothelial,0,0,0.0,0.0,8,0.03755868544600939,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Prostate,0,0,0.0,0.0,8,0.03755868544600939,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Renal,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,CNS / Glioma,0,0,0.0,0.0,11,0.051643192488262914,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Soft Tissue / Bone Sarcoma,13,6,46.15,0.25,25,0.11737089201877934,2.13,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Thyroid,5,3,60.0,0.09615384615384616,16,0.07511737089201878,1.28,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Melanoma,0,0,0.0,0.0,6,0.028169014084507043,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Salivary Gland,7,6,85.71,0.1346153846153846,22,0.10328638497652583,1.303,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Head & Neck (Non-Salivary),0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Neuroendocrine,3,1,33.33,0.057692307692307696,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Cancer of Unknown Primary,0,0,0.0,0.0,4,0.018779342723004695,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Anal,0,0,0.0,0.0,1,0.004694835680751174,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Mesothelioma,0,0,0.0,0.0,2,0.009389671361502348,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Adrenocortical,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Thymic,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),MSK50K,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,NSCLC,10,6,60.0,0.19230769230769232,1,0.02857142857142857,6.731,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,SCLC,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Colorectal,4,1,25.0,0.07692307692307693,3,0.08571428571428572,0.897,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Breast,6,5,83.33,0.11538461538461539,2,0.05714285714285714,2.019,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Endometrial,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Ovarian,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Cervical,0,0,0.0,0.0,1,0.02857142857142857,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Esophagogastric,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Small Intestine,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Pancreatic,3,2,66.67,0.057692307692307696,2,0.05714285714285714,1.01,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Hepatobiliary,1,1,100.0,0.019230769230769232,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Bladder / Urothelial,0,0,0.0,0.0,2,0.05714285714285714,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Prostate,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Renal,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,CNS / Glioma,0,0,0.0,0.0,6,0.17142857142857143,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Soft Tissue / Bone Sarcoma,13,6,46.15,0.25,3,0.08571428571428572,2.917,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Thyroid,5,3,60.0,0.09615384615384616,12,0.34285714285714286,0.28,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Melanoma,0,0,0.0,0.0,1,0.02857142857142857,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Salivary Gland,7,6,85.71,0.1346153846153846,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Head & Neck (Non-Salivary),0,0,0.0,0.0,2,0.05714285714285714,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Neuroendocrine,3,1,33.33,0.057692307692307696,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Cancer of Unknown Primary,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Anal,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Mesothelioma,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Adrenocortical,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Thymic,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),TCGA32,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,NSCLC,10,6,60.0,0.19230769230769232,11,0.12790697674418605,1.503,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,SCLC,0,0,0.0,0.0,4,0.046511627906976744,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Colorectal,4,1,25.0,0.07692307692307693,10,0.11627906976744186,0.662,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Breast,6,5,83.33,0.11538461538461539,3,0.03488372093023256,3.308,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Endometrial,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Ovarian,0,0,0.0,0.0,3,0.03488372093023256,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Cervical,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Esophagogastric,0,0,0.0,0.0,13,0.1511627906976744,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Small Intestine,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Pancreatic,3,2,66.67,0.057692307692307696,2,0.023255813953488372,2.481,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Hepatobiliary,1,1,100.0,0.019230769230769232,11,0.12790697674418605,0.15,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Bladder / Urothelial,0,0,0.0,0.0,1,0.011627906976744186,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Prostate,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Renal,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,CNS / Glioma,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Soft Tissue / Bone Sarcoma,13,6,46.15,0.25,24,0.27906976744186046,0.896,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Thyroid,5,3,60.0,0.09615384615384616,1,0.011627906976744186,8.269,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Melanoma,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Salivary Gland,7,6,85.71,0.1346153846153846,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Head & Neck (Non-Salivary),0,0,0.0,0.0,2,0.023255813953488372,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Neuroendocrine,3,1,33.33,0.057692307692307696,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Cancer of Unknown Primary,0,0,0.0,0.0,1,0.011627906976744186,0.0,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Anal,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Mesothelioma,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Adrenocortical,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Thymic,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+entre_ntrk,Entrectinib (NTRK fusion),OrigiMed,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,59.2593,59.2593
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,NSCLC,21,13,61.9,0.5526315789473685,11,0.051643192488262914,10.701,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,SCLC,0,0,0.0,0.0,1,0.004694835680751174,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Colorectal,1,0,0.0,0.02631578947368421,18,0.08450704225352113,0.311,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Breast,2,0,0.0,0.05263157894736842,31,0.14553990610328638,0.362,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Endometrial,0,0,0.0,0.0,7,0.03286384976525822,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Ovarian,0,0,0.0,0.0,6,0.028169014084507043,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Cervical,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Esophagogastric,0,0,0.0,0.0,14,0.06572769953051644,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Small Intestine,0,0,0.0,0.0,2,0.009389671361502348,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Pancreatic,0,0,0.0,0.0,13,0.06103286384976526,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Hepatobiliary,1,0,0.0,0.02631578947368421,7,0.03286384976525822,0.801,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Bladder / Urothelial,0,0,0.0,0.0,8,0.03755868544600939,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Prostate,0,0,0.0,0.0,8,0.03755868544600939,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Renal,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,CNS / Glioma,1,0,0.0,0.02631578947368421,11,0.051643192488262914,0.51,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Soft Tissue / Bone Sarcoma,4,2,50.0,0.10526315789473684,25,0.11737089201877934,0.897,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Thyroid,5,5,100.0,0.13157894736842105,16,0.07511737089201878,1.752,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Melanoma,0,0,0.0,0.0,6,0.028169014084507043,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Salivary Gland,3,3,100.0,0.07894736842105263,22,0.10328638497652583,0.764,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Head & Neck (Non-Salivary),0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Neuroendocrine,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Cancer of Unknown Primary,0,0,0.0,0.0,4,0.018779342723004695,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Anal,0,0,0.0,0.0,1,0.004694835680751174,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Mesothelioma,0,0,0.0,0.0,2,0.009389671361502348,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Adrenocortical,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Thymic,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),MSK50K,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,NSCLC,21,13,61.9,0.5526315789473685,1,0.02857142857142857,19.342,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,SCLC,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Colorectal,1,0,0.0,0.02631578947368421,3,0.08571428571428572,0.307,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Breast,2,0,0.0,0.05263157894736842,2,0.05714285714285714,0.921,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Endometrial,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Ovarian,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Cervical,0,0,0.0,0.0,1,0.02857142857142857,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Esophagogastric,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Small Intestine,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Pancreatic,0,0,0.0,0.0,2,0.05714285714285714,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Hepatobiliary,1,0,0.0,0.02631578947368421,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Bladder / Urothelial,0,0,0.0,0.0,2,0.05714285714285714,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Prostate,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Renal,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,CNS / Glioma,1,0,0.0,0.02631578947368421,6,0.17142857142857143,0.154,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Soft Tissue / Bone Sarcoma,4,2,50.0,0.10526315789473684,3,0.08571428571428572,1.228,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Thyroid,5,5,100.0,0.13157894736842105,12,0.34285714285714286,0.384,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Melanoma,0,0,0.0,0.0,1,0.02857142857142857,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Salivary Gland,3,3,100.0,0.07894736842105263,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Head & Neck (Non-Salivary),0,0,0.0,0.0,2,0.05714285714285714,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Neuroendocrine,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Cancer of Unknown Primary,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Anal,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Mesothelioma,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Adrenocortical,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Thymic,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),TCGA32,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,NSCLC,21,13,61.9,0.5526315789473685,11,0.12790697674418605,4.321,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,SCLC,0,0,0.0,0.0,4,0.046511627906976744,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Colorectal,1,0,0.0,0.02631578947368421,10,0.11627906976744186,0.226,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Breast,2,0,0.0,0.05263157894736842,3,0.03488372093023256,1.509,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Endometrial,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Ovarian,0,0,0.0,0.0,3,0.03488372093023256,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Cervical,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Esophagogastric,0,0,0.0,0.0,13,0.1511627906976744,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Small Intestine,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Pancreatic,0,0,0.0,0.0,2,0.023255813953488372,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Hepatobiliary,1,0,0.0,0.02631578947368421,11,0.12790697674418605,0.206,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Bladder / Urothelial,0,0,0.0,0.0,1,0.011627906976744186,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Prostate,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Renal,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,CNS / Glioma,1,0,0.0,0.02631578947368421,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Soft Tissue / Bone Sarcoma,4,2,50.0,0.10526315789473684,24,0.27906976744186046,0.377,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Thyroid,5,5,100.0,0.13157894736842105,1,0.011627906976744186,11.316,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Melanoma,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Salivary Gland,3,3,100.0,0.07894736842105263,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Head & Neck (Non-Salivary),0,0,0.0,0.0,2,0.023255813953488372,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Neuroendocrine,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Cancer of Unknown Primary,0,0,0.0,0.0,1,0.011627906976744186,0.0,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Anal,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Mesothelioma,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Adrenocortical,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Thymic,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+repo_ntrk,Repotrectinib (NTRK fusion),OrigiMed,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,60.5263,60.5263
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,SCLC,1,1,100.0,0.007633587786259542,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Breast,0,0,0.0,0.0,7,0.03398058252427184,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Endometrial,0,0,0.0,0.0,2,0.009708737864077669,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Ovarian,6,5,83.33,0.04580152671755725,21,0.10194174757281553,0.449,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Cervical,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Esophagogastric,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Small Intestine,4,2,50.0,0.030534351145038167,3,0.014563106796116505,2.097,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Pancreatic,3,0,0.0,0.022900763358778626,14,0.06796116504854369,0.337,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Hepatobiliary,48,22,45.83,0.366412213740458,18,0.08737864077669903,4.193,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Bladder / Urothelial,0,0,0.0,0.0,3,0.014563106796116505,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Prostate,0,0,0.0,0.0,1,0.0048543689320388345,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Renal,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,CNS / Glioma,62,23,37.1,0.4732824427480916,65,0.3155339805825243,1.5,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Soft Tissue / Bone Sarcoma,1,0,0.0,0.007633587786259542,6,0.02912621359223301,0.262,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Non-Melanoma Skin,0,0,0.0,0.0,3,0.014563106796116505,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Salivary Gland,0,0,0.0,0.0,3,0.014563106796116505,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Head & Neck (Non-Salivary),1,1,100.0,0.007633587786259542,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Neuroendocrine,4,0,0.0,0.030534351145038167,10,0.04854368932038835,0.629,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Cancer of Unknown Primary,0,0,0.0,0.0,40,0.1941747572815534,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Anal,1,0,0.0,0.007633587786259542,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Mesothelioma,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Adrenocortical,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Germ Cell Tumor,0,0,0.0,0.0,1,0.0048543689320388345,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Neuroblastoma / PNS,0,0,0.0,0.0,6,0.02912621359223301,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Thymic,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),MSK50K,Other Rare / Unspecified Solid,0,0,0.0,0.0,3,0.014563106796116505,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,SCLC,1,1,100.0,0.007633587786259542,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Breast,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Endometrial,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Ovarian,6,5,83.33,0.04580152671755725,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Cervical,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Esophagogastric,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Small Intestine,4,2,50.0,0.030534351145038167,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Pancreatic,3,0,0.0,0.022900763358778626,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Hepatobiliary,48,22,45.83,0.366412213740458,1,0.09090909090909091,4.031,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Bladder / Urothelial,0,0,0.0,0.0,1,0.09090909090909091,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Prostate,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Renal,0,0,0.0,0.0,2,0.18181818181818182,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,CNS / Glioma,62,23,37.1,0.4732824427480916,6,0.5454545454545454,0.868,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Soft Tissue / Bone Sarcoma,1,0,0.0,0.007633587786259542,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Salivary Gland,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Head & Neck (Non-Salivary),1,1,100.0,0.007633587786259542,1,0.09090909090909091,0.084,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Neuroendocrine,4,0,0.0,0.030534351145038167,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Cancer of Unknown Primary,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Anal,1,0,0.0,0.007633587786259542,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Mesothelioma,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Adrenocortical,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Thymic,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),TCGA32,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,SCLC,1,1,100.0,0.007633587786259542,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Breast,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Endometrial,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Ovarian,6,5,83.33,0.04580152671755725,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Cervical,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Esophagogastric,0,0,0.0,0.0,2,0.1111111111111111,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Small Intestine,4,2,50.0,0.030534351145038167,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Pancreatic,3,0,0.0,0.022900763358778626,1,0.05555555555555555,0.412,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Hepatobiliary,48,22,45.83,0.366412213740458,11,0.6111111111111112,0.6,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Bladder / Urothelial,0,0,0.0,0.0,1,0.05555555555555555,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Prostate,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Renal,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,CNS / Glioma,62,23,37.1,0.4732824427480916,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Soft Tissue / Bone Sarcoma,1,0,0.0,0.007633587786259542,2,0.1111111111111111,0.069,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Salivary Gland,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Head & Neck (Non-Salivary),1,1,100.0,0.007633587786259542,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Neuroendocrine,4,0,0.0,0.030534351145038167,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Cancer of Unknown Primary,0,0,0.0,0.0,1,0.05555555555555555,0.0,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Anal,1,0,0.0,0.007633587786259542,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Mesothelioma,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Adrenocortical,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Thymic,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+dabtram_braf,Dabrafenib + Trametinib (BRAF V600E),OrigiMed,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,41.2214,41.2214
+selper_ret,Selpercatinib (RET fusion),MSK50K,SCLC,1,0,0.0,0.013513513513513514,1,0.023809523809523808,0.568,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Colorectal,22,10,45.45,0.2972972972972973,11,0.2619047619047619,1.135,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Breast,2,2,100.0,0.02702702702702703,6,0.14285714285714285,0.189,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Endometrial,0,0,0.0,0.0,1,0.023809523809523808,0.0,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Ovarian,1,1,100.0,0.013513513513513514,0,0.0,,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Cervical,0,0,0.0,0.0,0,0.0,,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Esophagogastric,2,0,0.0,0.02702702702702703,4,0.09523809523809523,0.284,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Small Intestine,1,1,100.0,0.013513513513513514,0,0.0,,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Pancreatic,18,9,50.0,0.24324324324324326,2,0.047619047619047616,5.108,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Hepatobiliary,5,2,40.0,0.06756756756756757,2,0.047619047619047616,1.419,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Bladder / Urothelial,0,0,0.0,0.0,2,0.047619047619047616,0.0,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Prostate,0,0,0.0,0.0,4,0.09523809523809523,0.0,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Renal,0,0,0.0,0.0,1,0.023809523809523808,0.0,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,CNS / Glioma,0,0,0.0,0.0,1,0.023809523809523808,0.0,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Soft Tissue / Bone Sarcoma,7,2,28.57,0.0945945945945946,2,0.047619047619047616,1.986,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Melanoma,0,0,0.0,0.0,0,0.0,,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Non-Melanoma Skin,3,1,33.33,0.04054054054054054,0,0.0,,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Salivary Gland,5,3,60.0,0.06756756756756757,0,0.0,,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Head & Neck (Non-Salivary),0,0,0.0,0.0,1,0.023809523809523808,0.0,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Neuroendocrine,4,3,75.0,0.05405405405405406,1,0.023809523809523808,2.27,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Cancer of Unknown Primary,3,1,33.33,0.04054054054054054,2,0.047619047619047616,0.851,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Anal,0,0,0.0,0.0,0,0.0,,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Mesothelioma,0,0,0.0,0.0,0,0.0,,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Adrenocortical,0,0,0.0,0.0,0,0.0,,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Neuroblastoma / PNS,0,0,0.0,0.0,1,0.023809523809523808,0.0,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Thymic,0,0,0.0,0.0,0,0.0,,46.6667,47.2973
+selper_ret,Selpercatinib (RET fusion),MSK50K,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,46.6667,47.2973
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,NSCLC,17,9,52.94,0.08994708994708994,129,0.13796791443850268,0.652,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,SCLC,0,0,0.0,0.0,1,0.0010695187165775401,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Colorectal,64,30,46.88,0.3386243386243386,159,0.17005347593582887,1.991,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Endometrial,16,9,56.25,0.08465608465608465,140,0.1497326203208556,0.565,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Ovarian,15,10,66.67,0.07936507936507936,80,0.0855614973262032,0.928,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Cervical,10,7,70.0,0.05291005291005291,15,0.016042780748663103,3.298,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Small Intestine,0,0,0.0,0.0,4,0.0042780748663101605,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Pancreatic,5,0,0.0,0.026455026455026454,29,0.031016042780748664,0.853,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Hepatobiliary,22,10,45.45,0.1164021164021164,53,0.05668449197860963,2.054,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Bladder / Urothelial,27,10,37.04,0.14285714285714285,184,0.19679144385026737,0.726,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Prostate,0,0,0.0,0.0,7,0.0074866310160427805,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Renal,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,CNS / Glioma,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Soft Tissue / Bone Sarcoma,0,0,0.0,0.0,3,0.0032085561497326204,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Thyroid,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Melanoma,0,0,0.0,0.0,9,0.009625668449197862,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Non-Melanoma Skin,1,1,100.0,0.005291005291005291,10,0.0106951871657754,0.495,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Salivary Gland,9,6,66.67,0.047619047619047616,34,0.03636363636363636,1.31,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Head & Neck (Non-Salivary),2,1,50.0,0.010582010582010581,10,0.0106951871657754,0.989,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Neuroendocrine,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Cancer of Unknown Primary,0,0,0.0,0.0,56,0.059893048128342244,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Anal,0,0,0.0,0.0,1,0.0010695187165775401,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Vulvar / Vaginal,1,1,100.0,0.005291005291005291,1,0.0010695187165775401,4.947,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Mesothelioma,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Adrenocortical,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Germ Cell Tumor,0,0,0.0,0.0,1,0.0010695187165775401,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Neuroblastoma / PNS,0,0,0.0,0.0,9,0.009625668449197862,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Thymic,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),MSK50K,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,NSCLC,17,9,52.94,0.08994708994708994,21,0.13725490196078433,0.655,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,SCLC,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Colorectal,64,30,46.88,0.3386243386243386,20,0.13071895424836602,2.59,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Endometrial,16,9,56.25,0.08465608465608465,32,0.20915032679738563,0.405,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Ovarian,15,10,66.67,0.07936507936507936,13,0.08496732026143791,0.934,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Cervical,10,7,70.0,0.05291005291005291,16,0.10457516339869281,0.506,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Small Intestine,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Pancreatic,5,0,0.0,0.026455026455026454,9,0.058823529411764705,0.45,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Hepatobiliary,22,10,45.45,0.1164021164021164,3,0.0196078431372549,5.937,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Bladder / Urothelial,27,10,37.04,0.14285714285714285,22,0.1437908496732026,0.994,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Prostate,0,0,0.0,0.0,2,0.013071895424836602,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Renal,0,0,0.0,0.0,1,0.006535947712418301,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,CNS / Glioma,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Soft Tissue / Bone Sarcoma,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Thyroid,0,0,0.0,0.0,1,0.006535947712418301,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Melanoma,0,0,0.0,0.0,1,0.006535947712418301,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Non-Melanoma Skin,1,1,100.0,0.005291005291005291,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Salivary Gland,9,6,66.67,0.047619047619047616,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Head & Neck (Non-Salivary),2,1,50.0,0.010582010582010581,11,0.0718954248366013,0.147,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Neuroendocrine,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Cancer of Unknown Primary,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Anal,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Vulvar / Vaginal,1,1,100.0,0.005291005291005291,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Mesothelioma,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Adrenocortical,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Thymic,0,0,0.0,0.0,1,0.006535947712418301,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),TCGA32,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,NSCLC,17,9,52.94,0.08994708994708994,27,0.18620689655172415,0.483,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,SCLC,0,0,0.0,0.0,3,0.020689655172413793,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Colorectal,64,30,46.88,0.3386243386243386,30,0.20689655172413793,1.637,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Endometrial,16,9,56.25,0.08465608465608465,5,0.034482758620689655,2.455,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Ovarian,15,10,66.67,0.07936507936507936,5,0.034482758620689655,2.302,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Cervical,10,7,70.0,0.05291005291005291,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Small Intestine,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Pancreatic,5,0,0.0,0.026455026455026454,4,0.027586206896551724,0.959,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Hepatobiliary,22,10,45.45,0.1164021164021164,52,0.3586206896551724,0.325,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Bladder / Urothelial,27,10,37.04,0.14285714285714285,8,0.05517241379310345,2.589,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Prostate,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Renal,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,CNS / Glioma,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Soft Tissue / Bone Sarcoma,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Thyroid,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Melanoma,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Non-Melanoma Skin,1,1,100.0,0.005291005291005291,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Salivary Gland,9,6,66.67,0.047619047619047616,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Head & Neck (Non-Salivary),2,1,50.0,0.010582010582010581,3,0.020689655172413793,0.511,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Neuroendocrine,0,0,0.0,0.0,1,0.006896551724137931,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Cancer of Unknown Primary,0,0,0.0,0.0,6,0.041379310344827586,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Anal,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Vulvar / Vaginal,1,1,100.0,0.005291005291005291,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Mesothelioma,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Adrenocortical,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Thymic,0,0,0.0,0.0,1,0.006896551724137931,0.0,50.0,50.0
+tdxd_her2,Trastuzumab Deruxtecan (HER2 IHC 3+),OrigiMed,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,50.0,50.0
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,NSCLC,64,21,32.81,0.5663716814159292,8,0.5,1.133,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,SCLC,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Colorectal,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Breast,0,0,0.0,0.0,4,0.25,0.0,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Endometrial,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Ovarian,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Cervical,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Esophagogastric,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Small Intestine,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Pancreatic,30,12,40.0,0.26548672566371684,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Hepatobiliary,19,7,36.84,0.168141592920354,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Bladder / Urothelial,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Prostate,0,0,0.0,0.0,2,0.125,0.0,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Renal,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,CNS / Glioma,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Soft Tissue / Bone Sarcoma,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Thyroid,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Melanoma,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Salivary Gland,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Head & Neck (Non-Salivary),0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Neuroendocrine,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Cancer of Unknown Primary,0,0,0.0,0.0,2,0.125,0.0,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Anal,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Mesothelioma,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Adrenocortical,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Thymic,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),MSK50K,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,NSCLC,64,21,32.81,0.5663716814159292,3,0.21428571428571427,2.643,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,SCLC,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Colorectal,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Breast,0,0,0.0,0.0,1,0.07142857142857142,0.0,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Endometrial,0,0,0.0,0.0,1,0.07142857142857142,0.0,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Ovarian,0,0,0.0,0.0,1,0.07142857142857142,0.0,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Cervical,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Esophagogastric,0,0,0.0,0.0,1,0.07142857142857142,0.0,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Small Intestine,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Pancreatic,30,12,40.0,0.26548672566371684,2,0.14285714285714285,1.858,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Hepatobiliary,19,7,36.84,0.168141592920354,1,0.07142857142857142,2.354,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Bladder / Urothelial,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Prostate,0,0,0.0,0.0,1,0.07142857142857142,0.0,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Renal,0,0,0.0,0.0,1,0.07142857142857142,0.0,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,CNS / Glioma,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Soft Tissue / Bone Sarcoma,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Thyroid,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Melanoma,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Salivary Gland,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Head & Neck (Non-Salivary),0,0,0.0,0.0,2,0.14285714285714285,0.0,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Neuroendocrine,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Cancer of Unknown Primary,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Anal,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Mesothelioma,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Adrenocortical,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Thymic,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+zeno_nrg1_restricted,Zenocutuzumab (NRG1 — Restricted Multi-Histology),TCGA32,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,35.3982,35.3982
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,NSCLC,62,23,37.1,0.5254237288135594,88,0.0625,8.407,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,SCLC,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Colorectal,10,0,0.0,0.0847457627118644,414,0.2940340909090909,0.288,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Breast,0,0,0.0,0.0,7,0.004971590909090909,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Endometrial,0,0,0.0,0.0,2,0.0014204545454545455,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Ovarian,4,2,50.0,0.03389830508474576,21,0.014914772727272728,2.273,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Cervical,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Esophagogastric,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Small Intestine,0,0,0.0,0.0,3,0.002130681818181818,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Pancreatic,0,0,0.0,0.0,14,0.009943181818181818,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Hepatobiliary,9,2,22.22,0.07627118644067797,18,0.01278409090909091,5.966,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Bladder / Urothelial,0,0,0.0,0.0,3,0.002130681818181818,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Prostate,0,0,0.0,0.0,1,0.0007102272727272727,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Renal,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,CNS / Glioma,21,5,23.81,0.17796610169491525,65,0.04616477272727273,3.855,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Soft Tissue / Bone Sarcoma,0,0,0.0,0.0,6,0.004261363636363636,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Thyroid,12,3,25.0,0.1016949152542373,358,0.25426136363636365,0.4,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Melanoma,0,0,0.0,0.0,342,0.24289772727272727,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Non-Melanoma Skin,0,0,0.0,0.0,3,0.002130681818181818,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Salivary Gland,0,0,0.0,0.0,3,0.002130681818181818,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Head & Neck (Non-Salivary),0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Neuroendocrine,0,0,0.0,0.0,10,0.007102272727272727,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Cancer of Unknown Primary,0,0,0.0,0.0,40,0.028409090909090908,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Anal,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Mesothelioma,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Adrenocortical,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Germ Cell Tumor,0,0,0.0,0.0,1,0.0007102272727272727,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Neuroblastoma / PNS,0,0,0.0,0.0,6,0.004261363636363636,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Thymic,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),MSK50K,Other Rare / Unspecified Solid,0,0,0.0,0.0,3,0.002130681818181818,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,NSCLC,62,23,37.1,0.5254237288135594,9,0.01764705882352941,29.774,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,SCLC,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Colorectal,10,0,0.0,0.0847457627118644,48,0.09411764705882353,0.9,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Breast,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Endometrial,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Ovarian,4,2,50.0,0.03389830508474576,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Cervical,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Esophagogastric,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Small Intestine,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Pancreatic,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Hepatobiliary,9,2,22.22,0.07627118644067797,1,0.00196078431372549,38.898,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Bladder / Urothelial,0,0,0.0,0.0,1,0.00196078431372549,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Prostate,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Renal,0,0,0.0,0.0,2,0.00392156862745098,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,CNS / Glioma,21,5,23.81,0.17796610169491525,6,0.011764705882352941,15.127,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Soft Tissue / Bone Sarcoma,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Thyroid,12,3,25.0,0.1016949152542373,284,0.5568627450980392,0.183,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Melanoma,0,0,0.0,0.0,158,0.30980392156862746,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Salivary Gland,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Head & Neck (Non-Salivary),0,0,0.0,0.0,1,0.00196078431372549,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Neuroendocrine,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Cancer of Unknown Primary,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Anal,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Mesothelioma,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Adrenocortical,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Thymic,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),TCGA32,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,NSCLC,62,23,37.1,0.5254237288135594,19,0.16666666666666666,3.153,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,SCLC,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Colorectal,10,0,0.0,0.0847457627118644,54,0.47368421052631576,0.179,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Breast,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Endometrial,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Ovarian,4,2,50.0,0.03389830508474576,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Cervical,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Esophagogastric,0,0,0.0,0.0,2,0.017543859649122806,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Small Intestine,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Pancreatic,0,0,0.0,0.0,1,0.008771929824561403,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Hepatobiliary,9,2,22.22,0.07627118644067797,11,0.09649122807017543,0.79,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Bladder / Urothelial,0,0,0.0,0.0,1,0.008771929824561403,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Prostate,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Renal,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,CNS / Glioma,21,5,23.81,0.17796610169491525,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Soft Tissue / Bone Sarcoma,0,0,0.0,0.0,2,0.017543859649122806,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Thyroid,12,3,25.0,0.1016949152542373,15,0.13157894736842105,0.773,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Melanoma,0,0,0.0,0.0,8,0.07017543859649122,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Non-Melanoma Skin,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Salivary Gland,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Head & Neck (Non-Salivary),0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Neuroendocrine,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Cancer of Unknown Primary,0,0,0.0,0.0,1,0.008771929824561403,0.0,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Anal,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Vulvar / Vaginal,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Mesothelioma,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Adrenocortical,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Germ Cell Tumor,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Neuroblastoma / PNS,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Thymic,0,0,0.0,0.0,0,0.0,,34.6405,35.4167
+vebasket_braf_neg,Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),OrigiMed,Other Rare / Unspecified Solid,0,0,0.0,0.0,0,0.0,,34.6405,35.4167

@@ -1,0 +1,161 @@
+program_id,histology_raw,canonical_histology,n,responders,obs_orr_pct,source_raw_cell,drug_label,biomarker,approval_year,regulatory_class,is_pooled_other,include_in_meta
+pembro_msih,CRC,Colorectal,124,42,33.87,42 (34%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Endometrial cancer,Endometrial,94,47,50.0,47 (50%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Gastric or GE junction cancer,Esophagogastric,51,20,39.22,20 (39%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Small intestinal cancer,Small Intestine,27,16,59.26,16 (59%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Brain cancer,CNS / Glioma,27,1,3.7,"1 (4%) In addition to the 1 adult responder, 1 pediatric pat",Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Ovarian cancer,Ovarian,25,8,32.0,8 (32%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Biliary cancer,Hepatobiliary,22,9,40.91,9 (41%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Pancreatic cancer,Pancreatic,22,4,18.18,4 (18%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Sarcoma,Soft Tissue / Bone Sarcoma,14,3,21.43,3 (21%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Breast cancer,Breast,13,1,7.69,1 (8%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Other,Other Rare / Unspecified Solid,13,4,30.77,4 (31%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,1,0
+pembro_msih,Cervical cancer,Cervical,11,1,9.09,1 (9%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Neuroendocrine cancer,Neuroendocrine,11,1,9.09,1 (9%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Prostate cancer,Prostate,8,1,12.5,1 (13%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Adrenocortical cancer,Adrenocortical,7,1,14.29,1 (14%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Mesothelioma,Mesothelioma,7,0,0.0,0 (0%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Thyroid cancer,Thyroid,7,1,14.29,1 (14%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Small cell lung cancer,SCLC,6,2,33.33,2 (33%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Bladder cancer,Bladder / Urothelial,6,3,50.0,3 (50%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Salivary cancer,Salivary Gland,5,2,40.0,2 (40%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_msih,Renal cell cancer,Renal,4,1,25.0,1 (25%),Pembrolizumab (MSI-H/dMMR),MSI-H/dMMR,2017,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Cervical cancer,Cervical,28,11,39.29,11 (39%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Small cell lung cancer,SCLC,25,9,36.0,9 (36%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Other (pooled),Other Rare / Unspecified Solid,21,5,23.81,5 (24%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,1,0
+pembro_tmbh,Endometrial cancer,Endometrial,19,10,52.63,10 (53%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Breast cancer,Breast,18,7,38.89,7 (39%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Neuroendocrine cancer,Neuroendocrine,17,8,47.06,8 (47%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Vulvar cancer,Vulvar / Vaginal,15,5,33.33,5 (33%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Anal cancer,Anal,11,2,18.18,2 (18%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Colorectal cancer,Colorectal,10,1,10.0,1 (10%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Urothelial cancer,Bladder / Urothelial,10,3,30.0,3 (30%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Cholangiosarcoma,Hepatobiliary,8,2,25.0,2 (25%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Soft tissue sarcoma,Soft Tissue / Bone Sarcoma,8,2,25.0,2 (25%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Skin squamous cell carcinoma,Non-Melanoma Skin,8,6,75.0,6 (75%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Basal cell carcinoma,Non-Melanoma Skin,6,1,16.67,1 (17%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Esophageal SCC,Esophagogastric,6,2,33.33,2 (33%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Carcinoma of unknown primary,Cancer of Unknown Primary,5,2,40.0,2 (40%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+pembro_tmbh,Salivary cancer,Salivary Gland,5,3,60.0,3 (60%),Pembrolizumab (TMB-H ≥13),TMB-H_13,2020,FDA Tissue-Agnostic,0,1
+dostar_dmmr,EC,Endometrial,103,46,44.66,46 (44.7),Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,CRC,Colorectal,69,25,36.23,25 (36.2),Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Small intestinal cancer,Small Intestine,12,4,33.33,4 (33.3),Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Gastric cancers,Esophagogastric,8,3,37.5,3 (37.5),Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Pancreatic carcinoma,Pancreatic,4,0,0.0,0 (0.0),Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Biliary neoplasm,Hepatobiliary,2,2,100.0,"CR, CR",Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Liver cancer,Hepatobiliary,2,1,50.0,"PR, PD",Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Ovarian cancer,Ovarian,2,1,50.0,"PR, SD",Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Adrenal cortical,Adrenocortical,1,1,100.0,PR,Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Breast cancer,Breast,1,1,100.0,CR,Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Esophageal cancer,Esophagogastric,1,0,0.0,PD,Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Genital neoplasm malignant female,Other Rare / Unspecified Solid,1,1,100.0,PR,Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Pleural,Mesothelioma,1,1,100.0,PR,Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Renal cell carcinoma,Renal,1,0,0.0,SD,Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+dostar_dmmr,Unknown origin,Cancer of Unknown Primary,1,1,100.0,PR,Dostarlimab (dMMR),MSI-H/dMMR,2021,FDA Tissue-Agnostic,0,1
+laro_ntrk,Soft tissue sarcoma,Soft Tissue / Bone Sarcoma,70,49,70.0,70%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Infantile fibrosarcoma,Soft Tissue / Bone Sarcoma,49,46,93.88,94%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Primary CNS,CNS / Glioma,49,13,26.53,27%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Lung,NSCLC,30,21,70.0,70%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Thyroid,Thyroid,30,19,63.33,63%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Salivary gland,Salivary Gland,25,21,84.0,84%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Colorectal,Colorectal,24,11,45.83,46%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Breast,Breast,14,8,57.14,57%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Melanoma,Melanoma,11,5,45.45,45%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Pancreas,Pancreatic,7,1,14.29,14%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Gastrointestinal stromal tumor,Soft Tissue / Bone Sarcoma,5,4,80.0,80%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Cholangiocarcinoma,Hepatobiliary,4,0,0.0,"2 SD, 2 NE",Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Bone sarcoma,Soft Tissue / Bone Sarcoma,3,1,33.33,33%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Gastric,Esophagogastric,3,0,0.0,"2 PD, NE",Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Cancer of unknown primary,Cancer of Unknown Primary,2,2,100.0,100%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Congenital mesoblastic nephroma,Renal,2,2,100.0,100%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Prostate,Prostate,2,0,0.0,"SD, PD",Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Appendix,Colorectal,1,0,0.0,SD,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Cervix,Cervical,1,0,0.0,SD,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Duodenal,Small Intestine,1,0,0.0,PD,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Esophageal,Esophagogastric,1,0,0.0,PD,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,External auditory canal,Head & Neck (Non-Salivary),1,1,100.0,100%,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Hepatic,Hepatobiliary,1,0,0.0,NE,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Thymus,Thymic,1,0,0.0,PD,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Urothelial,Bladder / Urothelial,1,0,0.0,PD,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+laro_ntrk,Uterus,Endometrial,1,0,0.0,NE,Larotrectinib (NTRK fusion),NTRK_fusion,2018,FDA Tissue-Agnostic,0,1
+entre_ntrk,Sarcoma,Soft Tissue / Bone Sarcoma,13,6,46.15,46%,Entrectinib (NTRK fusion),NTRK_fusion,2019,FDA Tissue-Agnostic,0,1
+entre_ntrk,Non-small cell lung cancer,NSCLC,10,6,60.0,60%,Entrectinib (NTRK fusion),NTRK_fusion,2019,FDA Tissue-Agnostic,0,1
+entre_ntrk,Salivary (MASC),Salivary Gland,7,6,85.71,86%,Entrectinib (NTRK fusion),NTRK_fusion,2019,FDA Tissue-Agnostic,0,1
+entre_ntrk,Breast cancer,Breast,6,5,83.33,83%,Entrectinib (NTRK fusion),NTRK_fusion,2019,FDA Tissue-Agnostic,0,1
+entre_ntrk,Thyroid cancer,Thyroid,5,3,60.0,60%,Entrectinib (NTRK fusion),NTRK_fusion,2019,FDA Tissue-Agnostic,0,1
+entre_ntrk,Colorectal cancer,Colorectal,4,1,25.0,25%,Entrectinib (NTRK fusion),NTRK_fusion,2019,FDA Tissue-Agnostic,0,1
+entre_ntrk,Neuroendocrine cancers,Neuroendocrine,3,1,33.33,CR,Entrectinib (NTRK fusion),NTRK_fusion,2019,FDA Tissue-Agnostic,0,1
+entre_ntrk,Pancreatic cancer,Pancreatic,3,2,66.67,"PR, PR",Entrectinib (NTRK fusion),NTRK_fusion,2019,FDA Tissue-Agnostic,0,1
+entre_ntrk,Gynecological cancers,Other Rare / Unspecified Solid,2,1,50.0,PR,Entrectinib (NTRK fusion),NTRK_fusion,2019,FDA Tissue-Agnostic,0,1
+entre_ntrk,Cholangiocarcinoma,Hepatobiliary,1,1,100.0,PR,Entrectinib (NTRK fusion),NTRK_fusion,2019,FDA Tissue-Agnostic,0,1
+repo_ntrk,NSCLC,NSCLC,21,13,61.9,13 (62),Repotrectinib (NTRK fusion),NTRK_fusion,2024,FDA Tissue-Agnostic,0,1
+repo_ntrk,Thyroid Cancer,Thyroid,5,5,100.0,5 (100),Repotrectinib (NTRK fusion),NTRK_fusion,2024,FDA Tissue-Agnostic,0,1
+repo_ntrk,Salivary Gland Cancer,Salivary Gland,3,3,100.0,3 (100.0),Repotrectinib (NTRK fusion),NTRK_fusion,2024,FDA Tissue-Agnostic,0,1
+repo_ntrk,"Sarcoma, Soft tissue",Soft Tissue / Bone Sarcoma,3,1,33.33,1 (33),Repotrectinib (NTRK fusion),NTRK_fusion,2024,FDA Tissue-Agnostic,0,1
+repo_ntrk,Breast Cancer (adenocarcinoma),Breast,2,0,0.0,"PD, PD",Repotrectinib (NTRK fusion),NTRK_fusion,2024,FDA Tissue-Agnostic,0,1
+repo_ntrk,Other*,Other Rare / Unspecified Solid,2,0,0.0,"SD, SD",Repotrectinib (NTRK fusion),NTRK_fusion,2024,FDA Tissue-Agnostic,1,0
+repo_ntrk,Glioblastoma,CNS / Glioma,1,0,0.0,SD,Repotrectinib (NTRK fusion),NTRK_fusion,2024,FDA Tissue-Agnostic,0,1
+repo_ntrk,Cholangiocarcinoma,Hepatobiliary,1,0,0.0,PD,Repotrectinib (NTRK fusion),NTRK_fusion,2024,FDA Tissue-Agnostic,0,1
+repo_ntrk,Colorectal cancer,Colorectal,1,0,0.0,SD,Repotrectinib (NTRK fusion),NTRK_fusion,2024,FDA Tissue-Agnostic,0,1
+repo_ntrk,Peripheral Nerve Sheath Tumor,Soft Tissue / Bone Sarcoma,1,1,100.0,PR,Repotrectinib (NTRK fusion),NTRK_fusion,2024,FDA Tissue-Agnostic,0,1
+dabtram_braf,Biliary tract cancer,Hepatobiliary,48,22,45.83,46,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+dabtram_braf,High-grade glioma,CNS / Glioma,48,16,33.33,33,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+dabtram_braf,Low-grade glioma,CNS / Glioma,14,7,50.0,50,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+dabtram_braf,Low-grade serous ovarian carcinoma,Ovarian,5,4,80.0,80,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+dabtram_braf,Adenocarcinoma small intestine,Small Intestine,4,2,50.0,50,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+dabtram_braf,Adenocarcinoma pancreas,Pancreatic,3,0,0.0,0,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+dabtram_braf,Mixed ductal/adenoneuroendocrine carcinoma,Neuroendocrine,2,0,0.0,0,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+dabtram_braf,Neuroendocrine carcinoma of colon,Neuroendocrine,2,0,0.0,0,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+dabtram_braf,Ameloblastoma of mandible,Head & Neck (Non-Salivary),1,1,100.0,PR,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+dabtram_braf,Combined small cell-squamous carcinoma of lung,SCLC,1,1,100.0,PR,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+dabtram_braf,Mucinous-papillary serous adenocarcinoma of peritoneum,Ovarian,1,1,100.0,PR,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+dabtram_braf,Adenocarcinoma of anus,Anal,1,0,0.0,0,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+dabtram_braf,Gastrointestinal stromal tumor,Soft Tissue / Bone Sarcoma,1,0,0.0,0,Dabrafenib + Trametinib (BRAF V600E),BRAF_V600E,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Colorectal,Colorectal,22,10,45.45,10 (45%),Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Pancreatic adenocarcinoma,Pancreatic,18,9,50.0,9 (50%),Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Salivary,Salivary Gland,5,3,60.0,3 (60%),Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Sarcoma (soft tissue),Soft Tissue / Bone Sarcoma,5,2,40.0,2 (40%),Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Cholangiocarcinoma,Hepatobiliary,5,2,40.0,2 (40%),Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Carcinoma of the skin,Non-Melanoma Skin,3,1,33.33,1 (33%),Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Unknown primary,Cancer of Unknown Primary,3,1,33.33,1 (33%),Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Breast,Breast,2,2,100.0,"PR, CR",Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Xanthogranuloma,Soft Tissue / Bone Sarcoma,2,0,0.0,"NE, NE",Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Carcinoid (bronchial),Neuroendocrine,1,1,100.0,PR,Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Gastroesophageal junction,Esophagogastric,1,0,0.0,SD,Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Neuroendocrine,Neuroendocrine,1,1,100.0,PR,Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Ovarian,Ovarian,1,1,100.0,PR,Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Pancreatic neuroendocrine,Neuroendocrine,1,1,100.0,PR,Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Pulmonary carcinosarcoma,NSCLC,1,0,0.0,NE,Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Rectal neuroendocrine,Neuroendocrine,1,0,0.0,NE,Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Small cell lung cancer,SCLC,1,0,0.0,SD,Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Small intestine,Small Intestine,1,1,100.0,CR,Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+selper_ret,Stomach,Esophagogastric,1,0,0.0,SD,Selpercatinib (RET fusion),RET_fusion,2022,FDA Tissue-Agnostic,0,1
+tdxd_her2,Colorectal Cancer,Colorectal,64,30,46.88,"46.9 (34.3, 59.8)",Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Bladder Cancer,Bladder / Urothelial,27,10,37.04,"37.0 (19.4, 57.6)",Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Biliary Tract Cancer,Hepatobiliary,22,10,45.45,"45.5 (24.4, 67.8)",Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,NSCLC,NSCLC,17,9,52.94,"52.9 (27.8, 77.0)",Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Endometrial Cancer,Endometrial,16,9,56.25,"56.3 (29.9, 80.2)",Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Ovarian Cancer,Ovarian,15,10,66.67,"66.7 (38.4, 88.2)",Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Cervical Cancer,Cervical,10,7,70.0,"70.0 (34.8, 93.3)",Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Salivary Gland Cancer,Salivary Gland,9,6,66.67,"66.7 (29.9,92.5)",Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Pancreatic Cancer,Pancreatic,5,0,0.0,"0 (0, 52.2)",Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Oropharyngeal Neoplasm,Head & Neck (Non-Salivary),1,1,100.0,PR,Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Vulvar Cancer,Vulvar / Vaginal,1,1,100.0,PR,Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Extramammary Paget's Disease,Non-Melanoma Skin,1,1,100.0,PR,Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Lacrimal Gland Cancer,Other Rare / Unspecified Solid,1,1,100.0,PR,Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Lip and/or Oral Cavity Cancer,Head & Neck (Non-Salivary),1,0,0.0,SD,Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Esophageal Adenocarcinoma,Esophagogastric,1,1,100.0,PR,Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+tdxd_her2,Esophageal Squamous Cell Carcinoma,Esophagogastric,1,0,0.0,PD,Trastuzumab Deruxtecan (HER2 IHC 3+),ERBB2_amp2,2024,FDA Tissue-Agnostic,0,1
+zeno_nrg1_restricted,NSCLC (eNRGy Approved Cohort),NSCLC,64,21,32.81,33.0% (n=64),Zenocutuzumab (NRG1 — Restricted Multi-Histology),NRG1_fusion,2024,Restricted Multi-Histology Basket (Non-Agnostic),0,1
+zeno_nrg1_restricted,Pancreatic Adenocarcinoma (eNRGy Approved Cohort),Pancreatic,30,12,40.0,40.0% (n=30),Zenocutuzumab (NRG1 — Restricted Multi-Histology),NRG1_fusion,2024,Restricted Multi-Histology Basket (Non-Agnostic),0,1
+zeno_nrg1_restricted,Cholangiocarcinoma (eNRGy Approved Cohort),Hepatobiliary,19,7,36.84,36.8% (n=19),Zenocutuzumab (NRG1 — Restricted Multi-Histology),NRG1_fusion,2024,Restricted Multi-Histology Basket (Non-Agnostic),0,1
+vebasket_braf_neg,Non-Small Cell Lung Cancer (NSCLC),NSCLC,62,23,37.1,"37.1% (N=62, CT.gov NCT01524978)",Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),BRAF_V600E,2015,Negative / Heterogeneous Basket Comparator,0,1
+vebasket_braf_neg,Ovarian Cancer,Ovarian,4,2,50.0,"50.0% (N=4, CT.gov NCT01524978)",Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),BRAF_V600E,2015,Negative / Heterogeneous Basket Comparator,0,1
+vebasket_braf_neg,Colorectal Cancer,Colorectal,10,0,0.0,"0.0% (N=10, CT.gov NCT01524978)",Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),BRAF_V600E,2015,Negative / Heterogeneous Basket Comparator,0,1
+vebasket_braf_neg,Cholangiocarcinoma,Hepatobiliary,9,2,22.22,"22.2% (N=9, CT.gov NCT01524978)",Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),BRAF_V600E,2015,Negative / Heterogeneous Basket Comparator,0,1
+vebasket_braf_neg,Multiple Myeloma,Hematologic,9,2,22.22,"22.2% (N=9, CT.gov NCT01524978)",Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),BRAF_V600E,2015,Negative / Heterogeneous Basket Comparator,0,1
+vebasket_braf_neg,ECD/LCH,Other Rare / Unspecified Solid,26,16,61.54,"61.5% (N=26, CT.gov NCT01524978)",Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),BRAF_V600E,2015,Negative / Heterogeneous Basket Comparator,0,1
+vebasket_braf_neg,Anaplastic Thyroid Cancer,Thyroid,12,3,25.0,"25.0% (N=12, CT.gov NCT01524978)",Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),BRAF_V600E,2015,Negative / Heterogeneous Basket Comparator,0,1
+vebasket_braf_neg,Advanced Stage Astrocytoma,CNS / Glioma,12,2,16.67,"16.7% (N=12, CT.gov NCT01524978)",Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),BRAF_V600E,2015,Negative / Heterogeneous Basket Comparator,0,1
+vebasket_braf_neg,Early Stage Astrocytoma,CNS / Glioma,9,3,33.33,"33.3% (N=9, CT.gov NCT01524978)",Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),BRAF_V600E,2015,Negative / Heterogeneous Basket Comparator,0,1
+vebasket_braf_neg,Other BRAF V600-positive Tumors,Other Rare / Unspecified Solid,28,5,17.86,"17.9% (N=28, CT.gov NCT01524978)",Vemurafenib (VE-BASKET BRAF V600E — Negative/Heterog.),BRAF_V600E,2015,Negative / Heterogeneous Basket Comparator,1,0

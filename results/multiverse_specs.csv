@@ -1,0 +1,23 @@
+spec_id,category,specification,n_programs,primary_metric,estimate,interpretation
+S01,Genomic Reference Cohort,"Primary: MSK-IMPACT 50K (Western Metastatic, N=54,331; Unrep=10%)",9,Median ΔORR (pp),-8.84,Primary Western metastatic benchmark
+S02,Genomic Reference Cohort,"External Non-MSK Primary: TCGA PanCanAtlas 32 Studies (N=10,967; Unrep=10%)",8,Median ΔORR (pp),-4.38,Zero MSK overlap; confirms primary-tumor robustness
+S03,Genomic Reference Cohort,"External East Asian: China Pan-OrigiMed (N=10,194; BRAF/ERBB2/NTRK/RET; Unrep=10%)",5,Median ΔORR (pp),-15.06,Cross-ancestry East Asian replication (no MSI-H)
+S04,Genomic Reference Cohort,"External Global WGS: PCAWG (N=2,997; TMB/BRAF/ERBB2; Unrep=10%)",2,Median ΔORR (pp),-20.7,WGS primary-tumor sensitivity
+S05,Genomic Reference Cohort,External Metastatic WGS: BCGSC POG570 (N=570; Unrep=10%),2,Median ΔORR (pp),3.73,Independent non-MSK metastatic WGS
+S06,Zero-Enrolled Imputation,Observed-Histology Reweighting Only (Assumes Zero-Enrolled = Enrolled Mean),9,Median ΔORR (pp),-1.29,Best-case bound ignoring unrepresented lineages
+S07,Zero-Enrolled Imputation,Conservative Zero-Enrolled Imputation (ORR_unrep = 5%),9,Median ΔORR (pp),-10.15,Refractory-lineage stress bound
+S08,Zero-Enrolled Imputation,Moderate Zero-Enrolled Imputation (ORR_unrep = 15%),9,Median ΔORR (pp),-7.53,Moderate unrepresented efficacy bound
+S09,Zero-Enrolled Imputation,Bayesian EXNEX-50 Posterior Predictive Imputation for Zero-Enrolled,9,Median ΔORR (pp),-0.8,Model-based hierarchical shrinkage for n=0
+S10,Heterogeneity Estimator,Primary: DerSimonian-Laird Logit RE (cc = 0.50; IntHout t-PI),9,Median Lower 95% PI (%),34.78,2/9 programs cross <15% futility
+S11,Heterogeneity Estimator,Exact Binomial-Normal GLMM (R lme4::glmer nAGQ=10; ZERO continuity corr.),9,Median Lower 95% PI (%),32.18,3/9 programs cross <15% futility
+S12,Heterogeneity Estimator,DerSimonian-Laird Logit RE with Reduced Continuity Correction (cc = 0.25),9,Median Lower 95% PI (%),34.4,Insensitive to zero-cell continuity correction
+S13,Heterogeneity Estimator,Including Pooled 'Other' Rows in Random-Effects Meta-Analysis,9,Median Lower 95% PI (%),32.76,Robust to retaining heterogeneous Other rows
+S14,Biomarker Cutoff,"Pembrolizumab TMB-H: 2020 Cutoff (≥10 mut/Mb, Novel-Only MSK-50K) vs 2026 SPL (≥13)",1,Zero-Enrolled Gap (%),12.01,≥10: 12.0% vs ≥13: 12.1% novel-scope gap
+S15,Unadjusted Pan-Solid,T-DXd HER2 Unadjusted Full Pan-Solid (Incl. Prior Breast/Gastric; MSK-50K),1,Zero-Enrolled Gap (%),44.43,Unadj 44.4% vs primary novel-only 9.7%
+S16,Unadjusted Pan-Solid,Dabrafenib+Trametinib Non-CRC Pan-Solid (Incl. Prior Melanoma/NSCLC/Thyroid),1,Zero-Enrolled Gap (%),86.22,Unadj 86.2% vs primary novel-only 33.5%
+S17,Unadjusted Pan-Solid,Pembrolizumab TMB-H Unadjusted Full Pan-Solid (Incl. Prior NSCLC/Melanoma),1,Zero-Enrolled Gap (%),41.36,Unadj 41.4% vs primary novel-only 12.1%
+S18,EXNEX Prior Sensitivity,EXNEX p_EX = 0.25 (Skeptical Borrowing) — Refractory n≥3 Overestimation,9,Median Naive − EXNEX (pp),28.66,Strong protection against false extrapolation
+S19,EXNEX Prior Sensitivity,EXNEX p_EX = 0.50 (Primary Balanced) — Refractory n≥3 Overestimation,9,Median Naive − EXNEX (pp),25.46,Primary Neuenschwander (2016) specification
+S20,EXNEX Prior Sensitivity,EXNEX p_EX = 0.75 (Optimistic Borrowing) — Refractory n≥3 Overestimation,9,Median Naive − EXNEX (pp),22.02,Substantial false-extrapolation correction persists
+S21,Boundary Comparator,"Zenocutuzumab (Bizengri NRG1 — Restricted Multi-Histology, k=3, N=113)",1,Lower 95% PI (%),4.29,Tight heterogeneity (I²=0%) across 3 approved histologies; NOT blanket agnostic
+S22,Negative Comparator,"Vemurafenib VE-BASKET Monotherapy (BRAF V600E, k=9, N=153 excl. Other)",1,Lower 95% PI (%),11.25,"High heterogeneity (I²=42.0%, CRC 0/10 vs ECD 16/26)"

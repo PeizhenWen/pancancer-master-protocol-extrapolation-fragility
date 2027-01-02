@@ -1,0 +1,51 @@
+nct_id,architecture,reg_old29,has_oa_fulltext,pmids,oa_pmcids,pub_tier,hier_hits,bayes_hits,adapt_hits,simon_hits,hier_ctx,bayes_ctx,reg_expanded,reg_tier_expanded
+NCT02399943,Basket / Tissue-Agnostic,0,0,34417144,,none,,,,,,,0,none
+NCT02451982,Platform / Master Protocol,0,1,37339979,PMC10281953,none,,,,,,,0,none
+NCT02509507,Basket / Tissue-Agnostic,0,1,40156118,PMC11953022,none,,,,,,,0,none
+NCT02559492,Platform / Master Protocol,0,1,35288468,PMC8921936,none,,,,,,,0,none
+NCT02646748,Platform / Master Protocol,1,1,38115208,PMC10729644,simon_twostage,,,,simon two-stage,,,1,simon_two_stage
+NCT02785952,Platform / Master Protocol,0,1,37084329;34264316,PMC8283667,none,,,,,,,0,none
+NCT02811497,Basket / Tissue-Agnostic,0,0,32753546,,none,,,,,,,0,none
+NCT03013998,Platform / Master Protocol,0,1,40557912;40504618,PMC12257073;PMC12316144,simon_twostage,,,,simon optimal two-stage;simon two-stage,,,0,none
+NCT03093116,Platform / Master Protocol,0,1,41639379;40341199;38197815,PMC12920079,none,,,,,,,0,none
+NCT03193190,Umbrella,0,1,39707623;36940261,PMC11924154;PMC10243783,hier_borrowing,bayesian hierarchical;borrow information;borrowing information;commensurate prior;information borrowing,bayesian;posterior probab,,,"-control data, Cox model with control arm-specific frailty, and Bayesian analysis using a commensurate prior-were assessed. Overall survival was similar between the treatment arms. The direction and magnitude of hazard ratios (HRs) from the multipl",,0,none
+NCT03292250,Umbrella,0,0,41527715;37699162,,none,,,,,,,0,none
+NCT03334617,Umbrella,0,1,38351187,PMC10957481,none,,,,,,,0,none
+NCT03373760,Platform / Master Protocol,0,1,34429332,PMC8386207,none,,,,,,,0,none
+NCT03386721,Basket / Tissue-Agnostic,0,1,39395231;38709220,PMC11663756,bayesian_other,,posterior probab,,,,"8% chance under the assumption that the true ORR was 5%, based on the posterior probability for ORR to be below 10% with a 70% confidence level. After clearing the futility boundary, the protocol ",0,none
+NCT03574753,Platform / Master Protocol,0,0,33221175,,none,,,,,,,0,none
+NCT03794544,Platform / Master Protocol,0,1,37707791,PMC10618740,none,,,,,,,0,none
+NCT03822351,Platform / Master Protocol,0,0,40663352;35452273,,none,,,,,,,0,none
+NCT03869190,Umbrella,0,0,37651261,,none,,,,,,,0,none
+NCT03899337,Platform / Master Protocol,0,0,33206936,,none,,,,,,,0,none
+NCT03903835,Platform / Master Protocol,1,1,40263079;39164518;35317973,PMC11564108,bayesian_other,,bayesian;posterior probab,adaptive design;adaptive platform;adaptive randomiz,,,"cally benefiting (NLCB) and overall survival (OS) were assessed using Bayesian survival models, with results reported as survival time ratios (STRs). Dose-response relationships were estim",1,bayesian_or_crm
+NCT03944772,Platform / Master Protocol,0,0,42361644;41780641;41130408,,none,,,,,,,0,none
+NCT03970447,Platform / Master Protocol,1,1,41980234;38773224,PMC11109328,bayesian_other,,bayesian,adaptive platform,,,in Newly Diagnosed and Recurrent Glioblastoma: GBM AGILE Phase II/III Bayesian Randomized Platform Trial. <h4>Purpose</h4>GBM AGILE (ClinicalTrials.gov identifier: NCT03970447) is a phase ,1,bayesian_or_crm
+NCT04072107,Umbrella,0,0,41813900,,none,,,,,,,0,none
+NCT04126200,Platform / Master Protocol,0,0,33730360;33682447,,none,,,,,,,0,none
+NCT04161248,Platform / Master Protocol,0,1,42255257,PMC13240737,none,,,,,,,0,none
+NCT04215003,Umbrella,1,1,39754712,PMC11999884,bayesian_other,,bayesian,,,,"uvant treatment was recorded at baseline.2.3.OutcomesAccording to the Bayesian approach, the primary endpoint was to observe whether the pCR rate in group C (switching to ET plus immunothe",1,bayesian_or_crm
+NCT04229004,Platform / Master Protocol,1,1,35204752,PMC8869303,none,,,,,,,1,bayesian_or_crm
+NCT04303169,Umbrella,0,1,39775043,PMC11750705,none,,,,,,,0,none
+NCT04307576,Platform / Master Protocol,0,1,35501736,PMC9063225,none,,,,,,,0,none
+NCT04357873,Basket / Tissue-Agnostic,0,1,41468684;40588522,PMC12804039;PMC12380617,none,,,,,,,0,none
+NCT04395989,Umbrella,0,0,38211606,,none,,,,,,,0,none
+NCT04439240,Platform / Master Protocol,0,0,32463741,,none,,,,,,,0,none
+NCT04447755,Basket / Tissue-Agnostic,0,1,34562750,PMC8477142,bayesian_other,,continual reassessment;crm,,simon's optimal 2-stage,,"-4, progression free survival at 4 months; RD, recommended dose; TiTE-CRM, time to event continual reassessment method.a The phase I part of this study also included a dose-finding co",0,none
+NCT04524871,Umbrella,0,0,39855251,,none,,,,,,,0,none
+NCT04541108,Platform / Master Protocol,0,1,36923556,PMC10010323,none,,,,,,,0,none
+NCT04550104,Platform / Master Protocol,1,1,36446040,PMC9812638,bayesian_other,,bayesian;continual reassessment;crm;posterior probab,,,,dical thoracic RT. Time-to-event continuous reassessment method (TiTE-CRM) methodology will inform dose escalation individually for each different DNA damage response inhibitor-RT com,1,bayesian_or_crm
+NCT04579380,Basket / Tissue-Agnostic,0,1,39825152;37751561,PMC11922774,none,,,,,,,0,none
+NCT04589845,Basket / Tissue-Agnostic,0,0,41213248;40086048,,none,,,,,,,0,none
+NCT04626479,Umbrella,0,0,41115468,,none,,,,,,,0,none
+NCT04931342,Platform / Master Protocol,0,0,40022843,,none,,,,,,,0,none
+NCT05009992,Platform / Master Protocol,1,0,37195023;35157764,,none,,,,,,,1,adaptive_or_mams
+NCT05123482,Platform / Master Protocol,0,1,39392424,PMC11503519,none,,,,,,,0,none
+NCT05327530,Umbrella,0,1,39929671;37671748,PMC11815413,bayesian_other,,bayesian;continual reassessment,,,," according to recommendations of the SMC, supported by results from a Bayesian two-parameter logistic regression model.16 RDEs were declared by the SMC based on the totality of available p",0,none
+NCT05469893,Platform / Master Protocol,0,1,42728379,PMC13668702,none,,,,,,,0,none
+NCT05694013,Platform / Master Protocol,0,1,37076159,PMC10124208,none,,,,,,,0,none
+NCT05994690,Platform / Master Protocol,0,1,42321916,PMC13528083,none,,,,,,,0,none
+NCT06136897,Platform / Master Protocol,0,0,38433347,,none,,,,,,,0,none
+NCT06262438,Platform / Master Protocol,0,1,42321916,PMC13528083,none,,,,,,,0,none
+NCT06445062,Platform / Master Protocol,0,1,40056080,PMC13726386,none,,,,,,,0,none
+NCT07058012,Platform / Master Protocol,0,0,42345857,,simon_twostage,,,,simon two-stage,,,0,none

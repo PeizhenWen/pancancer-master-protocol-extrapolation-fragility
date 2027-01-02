@@ -1,0 +1,149 @@
+{
+  "total_files": 19,
+  "code_files": 7,
+  "results_files": 12,
+  "files": [
+    {
+      "path": "code/00_step0_probe.py",
+      "bytes": 4607,
+      "sha256": "157cb31afd994ac4fb240db0a99dba8fc8bdf32914edf80d92ac2815f09452c3"
+    },
+    {
+      "path": "code/01_download_full_data.py",
+      "bytes": 23139,
+      "sha256": "69949bc2e8a75841307cbbbe507c5dbf6723db3c31decd84602d7e36fdf6719b"
+    },
+    {
+      "path": "code/02_analyze_master_protocols.py",
+      "bytes": 108800,
+      "sha256": "73ee221e64338a1f42794097fb3f8cfcdb87b521438ecf3491a8c1d6c444733e"
+    },
+    {
+      "path": "code/02b_r_glmm_exnex.R",
+      "bytes": 17465,
+      "sha256": "7e02f495177526cafd2123b6073ac3b25f29b759ce419fd156e22f0c21b23b1c"
+    },
+    {
+      "path": "code/02c_extended_sensitivities.py",
+      "bytes": 38460,
+      "sha256": "5100e6c2a2ae034f6bebdd6646ea58561a0e98345217a10fec042cfa16c05ab0"
+    },
+    {
+      "path": "code/02d_layerA_publication_validation.py",
+      "bytes": 5400,
+      "sha256": "0213744b0ce7d5b79ac51bf1d6f68ee5a02bce7decb0de2b127e371cd999c2ce"
+    },
+    {
+      "path": "code/04_make_figures.py",
+      "bytes": 43752,
+      "sha256": "f8aef0aafda769355aead46feb45ed887e0e02a249d3afa6b6d6431ff00a308b"
+    },
+    {
+      "path": "results/basket_cohort_audit.csv",
+      "bytes": 22058,
+      "sha256": "fc7a919f12563e2848567b3c3a70f1bb6317a6e6d1721996e0b8ba32ac73e5ba"
+    },
+    {
+      "path": "results/cbioportal_5cohort_prevalence.csv",
+      "bytes": 52264,
+      "sha256": "650d716d8e904ee3747593be4b376b1cd934066e79984c8e7ca628f74a5aebcb"
+    },
+    {
+      "path": "results/extended_sensitivities.json",
+      "bytes": 43553,
+      "sha256": "6a949452003e1719fd3438cf09b978f4b8a439ad09cd5f11b626bb67ea3ba6e5"
+    },
+    {
+      "path": "results/layerA_50trial_publication_validation.csv",
+      "bytes": 6257,
+      "sha256": "9b4bd4b9d74338b6152decde6eb50bc70f304f5ecdeba5b3060aa0923b13af37"
+    },
+    {
+      "path": "results/layerA_master_protocols.csv",
+      "bytes": 73836,
+      "sha256": "494da45d8997ea1278dbb84b37e48fc7e7dc266466e6f3e36e9470f4ae749f3a"
+    },
+    {
+      "path": "results/master_results.json",
+      "bytes": 219790,
+      "sha256": "7f9dbb4d8035a2006932e601c8479bfa467361b6994a5fab69010b974ae5602c"
+    },
+    {
+      "path": "results/multiverse_specs.csv",
+      "bytes": 3853,
+      "sha256": "2a9fd1303f1801ac8b2df7285b670e5a1e81482d96722b76b8ff1547a0d5ec0f"
+    },
+    {
+      "path": "results/py_exnex_basket_posteriors.csv",
+      "bytes": 25316,
+      "sha256": "57de03792c2f1c03b194d57a517f57d2101a1f7212fb9463c4cd79180ed9e860"
+    },
+    {
+      "path": "results/r_cross_verification.json",
+      "bytes": 29349,
+      "sha256": "8b24ff7cedac42d32a06b93ed5eb979d39467f52a23ba594a3f615bfed4dbb1e"
+    },
+    {
+      "path": "results/r_exnex_basket_posteriors.csv",
+      "bytes": 25963,
+      "sha256": "6b8bccd8b0b61fd81fa604ca1b5153579b5ad51544e54266c55667024b6b73e3"
+    },
+    {
+      "path": "results/rsr_histology_audit.csv",
+      "bytes": 95765,
+      "sha256": "6ee6442295b2783ddf14b5ba2af3acbe70bae2344c7a119bd37788eb7d69e498"
+    },
+    {
+      "path": "results/skew_calibration_input.csv",
+      "bytes": 99010,
+      "sha256": "28661bcc7ed7aa1165addb930f48a641bcb8c7e09bcc83d3646d41eb50c78b45"
+    }
+  ],
+  "sealed_raw_archives_sha256": [
+    {
+      "file": "cbioportal_msk_impact_50k_2026.json.gz",
+      "bytes": 1362170,
+      "sha256": "e72a5db532276230983701044ce017c5781e28f8c0b19ad0b3a61134e78e3890"
+    },
+    {
+      "file": "cbioportal_pan_origimed_2020.json.gz",
+      "bytes": 164018,
+      "sha256": "c8676f94f9e87c80f3e4fa86152a5a219c61adc98774ac653eb7a4c113b765b5"
+    },
+    {
+      "file": "cbioportal_pancan_pcawg_2020.json.gz",
+      "bytes": 50185,
+      "sha256": "fd1ad01b01cfd83b7c860693754e243a4a0f7abaf54743622aaa21927fe4506a"
+    },
+    {
+      "file": "cbioportal_pog570_bcgsc_2020.json.gz",
+      "bytes": 15129,
+      "sha256": "eb635f2fd731e6e3b763054d132064b09cbdfae51f7c393070177d559216ccd4"
+    },
+    {
+      "file": "cbioportal_tcga_32_pancan_2018.json.gz",
+      "bytes": 229917,
+      "sha256": "ce3c9aa02e837d593bd6f78f00dfaef58a8dd7b7d27bba305f516e953300bcd5"
+    },
+    {
+      "file": "ctgov_v2_landmark_basket_results.json.gz",
+      "bytes": 264883,
+      "sha256": "69e6b55adad4f78e113d48df9bbae18fae32b162186d7be2abaaf58657e905f6"
+    },
+    {
+      "file": "ctgov_v2_master_protocols_2010_2026.jsonl.gz",
+      "bytes": 6241640,
+      "sha256": "22ba0689a2f11c1bff5f5be52b6f1a7a181bc568513a93929b07dfae896b3af7"
+    },
+    {
+      "file": "openfda_tissue_agnostic_spl_labels.json.gz",
+      "bytes": 136193,
+      "sha256": "9dd21906ea42d9ac0b60c7678a1f811a39cbc5ff8d2a4da435166a7a2f37e6d8"
+    },
+    {
+      "file": "pubmed_basket_outcomes_xml.gz",
+      "bytes": 1120879,
+      "sha256": "eac621a64e8bb8e132b404297126874c612dee71dc7ddf31fee8ab66b9846e0e"
+    }
+  ]
+}
